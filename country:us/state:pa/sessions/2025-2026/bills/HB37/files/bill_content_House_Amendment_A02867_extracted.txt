@@ -1,0 +1,10 @@
+Title: Amendment 2867 to House Bill 37 P.N. 0016, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02867
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2867 to House Bill 37 P.N. 0016, Regular Session 2025-2026 H0037B0016A02867 SFR:JMT 04/10/26 #90 A02867AMENDMENTS TO HOUSE BILL NO. 37Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 16Amend Bill, page 2, line 19, by striking out the bracket before "(1)"Amend Bill, page 2, line 19, by inserting a bracket before "at"Amend Bill, page 2, line 19, by inserting after "at"] no later thanAmend Bill, page 2, line 20, by inserting after "interruption" from 7 a.m. on election dayAmend Bill, page 2, line 21, by inserting after "ballot" where it occurs the second time timelyAmend Bill, page 2, line 21, by inserting a bracket before "by"Amend Bill, page 2, line 22, by inserting after "pre-canvassed.]" is pre-canvassed.2026/90SFR/HB0037A02867 - 1 -1234567891011121314151617 See A02867 in the context of HB37
