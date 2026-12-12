@@ -1,0 +1,10 @@
+Title: Amendment 37 to House Bill 183 P.N. 0130, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00037
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 37 to House Bill 183 P.N. 0130, Regular Session 2025-2026 H0183B0130A00037 SFR:JMT 01/31/25 #90 A00037AMENDMENTS TO HOUSE BILL NO. 183Sponsor: REPRESENTATIVE DAWKINSPrinter's No. 130Amend Bill, page 2, lines 12 and 13, by striking out "injuries sustained on or after the effective date" in line 12 and all of line 13 and inserting permanently disfiguring injuries for which permanent disfigurement is reached on or after the effective date of this section, regardless of when the original injury occurred.2025/90SFR/HB0183A00037 - 1 -123456 See A00037 in the context of HB183

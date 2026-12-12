@@ -1,0 +1,10 @@
+Title: Amendment 4405 to Senate Bill 416 P.N. 1979, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04405
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4405 to Senate Bill 416 P.N. 1979, Regular Session 2025-2026 S0416B1979A04405 MSP:JMT 09/30/26 #90 A04405AMENDMENTS TO SENATE BILL NO. 416Sponsor: REPRESENTATIVE MUSTELLOPrinter's No. 1979Amend Bill, page 1, line 9, by inserting after "payment" and further providing for prize limitsAmend Bill, page 2, by inserting between lines 21 and 22Section 2. Section 302(b) of the act is amended to read:Section 302. Prize limits.* * *(b) Aggregate prize limit.--No more than [$35,000] $60,000 in prizes shall be awarded from games of chance by a licensed eligible organization in any seven-day period.* * *Amend Bill, page 2, line 22, by striking out "2" and inserting 3Amend Bill, page 2, line 25, by striking out "3" and inserting 42026/90MSP/SB0416A04405 - 1 -12345678910111213141516 See A04405 in the context of SB416

@@ -1,0 +1,10 @@
+Title: Amendment 3272 to Senate Bill 1294 P.N. 1682, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03272
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3272 to Senate Bill 1294 P.N. 1682, Regular Session 2025-2026 S1294B1682A03272 NAD:CMH 05/06/26 #90 A03272AMENDMENTS TO SENATE BILL NO. 1294Sponsor: SENATOR J. WARDPrinter's No. 1682Amend Bill, page 2, lines 10 through 18, by striking out all of said lines and inserting (b.1) Unlicensed commercial driving schools.--In addition to any other penalty provided in this act, the board may, by a majority vote of its statutorily authorized membership, levy a civil penalty of up to $25,000 on any person who provides entry level driver training as required by 49 CFR Pt. 380 Subpt. F (relating to entry level driver training requirements on and after February 7, 2022) without being properly licensed under this act. A civil penalty may only be assessed once per violation. Prior to the collection of the penalty, the person shall have access to the hearing procedure provided in Title 2 of the Pennsylvania Consolidated Statutes.2026/90NAD/SB1294A03272 - 1 -12345678910111213 See A03272 in the context of SB1294

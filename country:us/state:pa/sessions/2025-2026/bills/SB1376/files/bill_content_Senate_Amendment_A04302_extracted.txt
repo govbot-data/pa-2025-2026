@@ -1,0 +1,10 @@
+Title: Amendment 4302 to Senate Bill 1376 P.N. 1794, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A04302
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4302 to Senate Bill 1376 P.N. 1794, Regular Session 2025-2026 S1376B1794A04302 NES:CMH 09/25/26 #90 A04302AMENDMENTS TO SENATE BILL NO. 1376Sponsor: SENATOR MARTINPrinter's No. 1794Amend Bill, page 12, line 20, by striking out "biannually" and inserting biennially2026/90NES/SB1376A04302 - 1 -123 See A04302 in the context of SB1376

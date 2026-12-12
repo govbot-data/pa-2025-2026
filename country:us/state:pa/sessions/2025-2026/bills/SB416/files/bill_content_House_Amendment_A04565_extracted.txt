@@ -1,0 +1,10 @@
+Title: Amendment 4565 to Senate Bill 416 P.N. 1979, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04565
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4565 to Senate Bill 416 P.N. 1979, Regular Session 2025-2026 S0416B1979A04565 NES:CDM 10/06/26 #90 A04565AMENDMENTS TO SENATE BILL NO. 416Sponsor: REPRESENTATIVE KLUNKPrinter's No. 1979Amend Bill, page 1, line 9, by inserting after "payment" and further providing for raffle salesAmend Bill, page 2, by inserting between lines 21 and 22Section 2. Section 303.1 of the act is amended to read:Section 303.1. Raffle sales.(a) Entering a raffle.--Nothing in this act shall prohibit the sale of a raffle ticket available to an individual who lawfully may enter the raffle. Tickets may be issued in accordance with the following:(1) Issued at a discounted price.(2) Issued as part of the sale of other tickets.(3) Issued free of charge or as part of the sale of other tickets.(4) Issued as bonus tickets as part of the sale of other tickets.(5) Issued as prizes, including prizes at auctions.(b) Conducting a raffle over the Internet.--An eligible organization that holds a valid small games of chance license issued under this chapter may conduct a raffle over the Internet.Amend Bill, page 2, line 22, by striking out "2" and inserting 3Amend Bill, page 2, line 25, by striking out "3" and inserting 42026/90NES/SB0416A04565 - 1 -1234567891011121314151617181920212223242526 See A04565 in the context of SB416

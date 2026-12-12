@@ -1,0 +1,10 @@
+Title: Amendment 4308 to Senate Bill 416 P.N. 0403, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04308
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4308 to Senate Bill 416 P.N. 0403, Regular Session 2025-2026 S0416B0403A04308 AJB:JMT 09/25/26 #90 A04308AMENDMENTS TO SENATE BILL NO. 416Sponsor: REPRESENTATIVE HARKINSPrinter's No. 403Amend Bill, page 2, line 6, by striking out "and"Amend Bill, page 2, line 9, by striking out the period after "gambling)" and inserting ; and(iii) employs a method to verify that the individual who buys a raffle ticket is located within this Commonwealth at the time of sale. The organization may not accept payment from an individual who is located outside this Commonwealth at the time of sale.2026/90AJB/SB0416A04308 - 1 -123456789 See A04308 in the context of SB416
