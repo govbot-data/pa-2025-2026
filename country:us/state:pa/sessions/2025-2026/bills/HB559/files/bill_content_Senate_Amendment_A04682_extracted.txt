@@ -1,0 +1,10 @@
+Title: Amendment 4682 to House Bill 559 P.N. 1697, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A04682
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4682 to House Bill 559 P.N. 1697, Regular Session 2025-2026 H0559B1697A04682 MSP:EJH 10/18/26 #90 A04682AMENDMENTS TO HOUSE BILL NO. 559Sponsor: SENATOR BOSCOLAPrinter's No. 1697Amend Bill, page 1, line 23, by striking out "and" where it occurs the second time and inserting a commaAmend Bill, page 1, line 24, by inserting after "licenses" and for limiting number of retail licenses to be issued in each countyAmend Bill, page 2, line 20, by striking out "and" where it occurs the second time and inserting a commaAmend Bill, page 2, line 21, by inserting after "(e)" and 461(b.1)(6)Amend Bill, page 14, by inserting between lines 2 and 3Section 461. Limiting Number of Retail Licenses To Be Issued In Each County.--* * *(b.1) The board may issue restaurant and eating place retail dispenser licenses and renew licenses issued under this subsection without regard to the quota restrictions set forth in subsection (a) for the purpose of economic development in a municipality under the following conditions:* * *(6) A license issued under this subsection [and a provisional license issued under subsection (b.2) shall be nontransferable with regard to ownership or location.] may be transferred with regard to ownership in accordance with sections 468 and 469. A license issued under this subsection may not be transferred with regard to location. A transferee shall be subject to all requirements and conditions applicable to the license under this subsection. A provisional license issued under subsection (b.2) shall be nontransferable with regard to ownership or location.* * *2026/90MSP/HB0559A04682 - 1 -1234567891011121314151617181920212223242526272829 See A04682 in the context of HB559

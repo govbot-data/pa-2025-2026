@@ -1,0 +1,10 @@
+Title: Amendment 954 to House Bill 956 P.N. 1030, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00954
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 954 to House Bill 956 P.N. 1030, Regular Session 2025-2026 H0956B1030A00954 NAD:CMH 06/07/25 #90 A00954AMENDMENTS TO HOUSE BILL NO. 956Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 1030Amend Bill, page 1, line 16, by striking out "or" and inserting a commaAmend Bill, page 1, line 16, by inserting after "municipality" where it occurs the second time or municipal authority2025/90NAD/HB0956A00954 - 1 -12345 See A00954 in the context of HB956

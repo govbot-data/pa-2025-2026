@@ -1,0 +1,10 @@
+Title: Amendment 649 to House Bill 561 P.N. 1297, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00649
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 649 to House Bill 561 P.N. 1297, Regular Session 2025-2026 H0561B1297A00649 SFR:EJH 05/09/25 #90 A00649AMENDMENTS TO HOUSE BILL NO. 561Sponsor: REPRESENTATIVE HEFFLEYPrinter's No. 1297Amend Bill, page 5, line 18, by striking out all of said line and inserting (b) Limitation on grant awards.--[Grant](1) Except as provided in paragraph (2), grant awards shall be atAmend Bill, page 5, by inserting between lines 21 and 22(2) Notwithstanding paragraph (1):(i) In awarding grants under the program, the commission shall prioritize applications requesting funds for nonnarcotic medication-assisted treatment.(ii) The commission shall make all reasonable efforts to commit the full amounts annually appropriated for the purposes of the program by the end of the fiscal year for which the amounts were appropriated.(iii) Grant money allocated through the program shall be used to supplement and not supplant existing funding. Nothing in this section shall be construed to prohibit a county from making an application to receive a grant award under the program in a subsequent year for the same purpose and amount in the prior year.2025/90SFR/HB0561A00649 - 1 -1234567891011121314151617181920 See A00649 in the context of HB561

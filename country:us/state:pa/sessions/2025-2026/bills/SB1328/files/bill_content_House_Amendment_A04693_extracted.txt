@@ -1,0 +1,10 @@
+Title: Amendment 4693 to Senate Bill 1328 P.N. 1983, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04693
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4693 to Senate Bill 1328 P.N. 1983, Regular Session 2025-2026 S1328B1983A04693 NAD:MAC 10/19/26 #90 A04693AMENDMENTS TO SENATE BILL NO. 1328Sponsor: REPRESENTATIVE GLEIMPrinter's No. 1983Amend Bill, page 4, line 30; page 5, lines 1 and 2; by striking out all of said lines on said pagesAmend Bill, page 10, line 19, by striking out "Unites" and inserting UnitedAmend Bill, page 11, line 11, by striking out "60 days" and inserting one year2026/90NAD/SB1328A04693 - 1 -12345678 See A04693 in the context of SB1328

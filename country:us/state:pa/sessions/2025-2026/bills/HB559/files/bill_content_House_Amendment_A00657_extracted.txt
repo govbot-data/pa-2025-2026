@@ -1,0 +1,10 @@
+Title: Amendment 657 to House Bill 559 P.N. 0563, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00657
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 657 to House Bill 559 P.N. 0563, Regular Session 2025-2026 H0559B0563A00657 MAB:AAS 05/09/25 #90 A00657AMENDMENTS TO HOUSE BILL NO. 559Sponsor: REPRESENTATIVE DEASYPrinter's No. 563Amend Bill, page 2, lines 5 through 11, by striking out "location that:" in line 5 and all of lines 6 through 11 and inserting location:(1) at which a restaurant, hotel, club, retail dispenser, importing distributor or distributor license has never been issued; or(2) at which a restaurant, hotel, club, retail dispenser, importing distributor or distributor license has not been used within the previous three years preceding the application.2025/90MAB/HB0559A00657 - 1 -12345678910 See A00657 in the context of HB559

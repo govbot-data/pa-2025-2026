@@ -1,0 +1,10 @@
+Title: Amendment 1374 to House Bill 956 P.N. 1975, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01374
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1374 to House Bill 956 P.N. 1975, Regular Session 2025-2026 H0956B1975A01374 PWK:EJH 06/26/25 #90 A01374AMENDMENTS TO HOUSE BILL NO. 956Sponsor: REPRESENTATIVE HAMMPrinter's No. 1975Amend Bill, page 1, line 7, by striking out "a paragraph" and inserting paragraphsAmend Bill, page 2, by inserting between lines 1 and 2(41) An employee of United States Immigration and Customs Enforcement.2025/90PWK/HB0956A01374 - 1 -123456 See A01374 in the context of HB956

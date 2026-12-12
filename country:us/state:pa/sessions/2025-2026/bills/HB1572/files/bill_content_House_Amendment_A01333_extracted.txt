@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - House Amendment A01333
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+H1572B1885A01333 PWK:JMT 06/25/25 #90 A01333
+AMENDMENTS TO HOUSE BILL NO. 1572
+Sponsor: REPRESENTATIVE KEPHART
+Printer's No. 1885
+1 Amend Bill, page 1, line 10, by inserting after "credit,"
+2 providing for tax credit,
+3 Amend Bill, page 1, line 11, by striking out the period after
+4 "certificates" and inserting
+5 and providing for independent fiscal office review.
+6 Amend Bill, page 1, lines 14 through 16, by striking out all
+7 of said lines and inserting
+8 Section 1. Article XVII-H of the act of March 4, 1971
+9 (P.L.6, No.2), known as the Tax Reform Code of 1971, is amended
+10 by adding a subarticle to read:
+11 SUBARTICLE A
+12 TAX CREDIT
+13 Section 2. Section 1703-H(b)(5) of the act is amended to
+14 read:
+15 Amend Bill, page 2, by inserting between lines 13 and 14
+16 Section 3. Article XVII-H of the act is amended by adding a
+17 subarticle to read:
+18 SUBARTICLE B
+19 INDEPENDENT FISCAL OFFICE REVIEW
+20 Section 1721-H. Definitions.
+21 The following words and phrases when used in this subarticle
+22 shall have the meanings given to them in this section unless the
+23 context clearly indicates otherwise:
+24 "Office." The Independent Fiscal Office.
+25 "Tax credit program." The Historic Preservation Tax Credit
+26 created under Subarticle A.
+27 Section 1722-H. Review of tax credit program.
+28 (a) Reviews.--Except for a tax credit program which has
+29 expired under section 1724-H, no earlier than January 1, 2031,
+30 and at least once every five years thereafter, the office shall
+31 conduct a review of the tax credit program and shall use
+32 performance measures under subsection (b).
+33 (b) Performance measures.--As determined by the office to be
+2025/90PWK/HB1572A01333 - 1 -
+
+1 applicable, performance measures shall include outcome-based
+2 measures, including efficiency measures, measures of status
+3 improvements of recipient populations, economic outcomes or
+4 performance benchmarks against similar State programs or similar
+5 programs of other states or jurisdictions.
+6 (c) Reports of reviews.--The office shall submit a report of
+7 a review made under this section to each member of the General
+8 Assembly. The office shall publish a report of a review under
+9 this subsection on the office's publicly accessible Internet
+10 website.
+11 (d) Report contents.--A report of a review under subsection
+12 (c) shall include all of the following contents:
+13 (1) The purpose for which the tax credit program was
+14 established.
+15 (2) Any policy weaknesses or proposed reforms that are
+16 recommended for the General Assembly to consider, including
+17 the termination of a tax credit program under this article
+18 due to ineffective implementation.
+19 (3) Any alternative methods or processes which will make
+20 the tax credit more efficient, if necessary.
+21 (4) The costs of providing the tax credit, including the
+22 administrative costs to the Commonwealth and the lost
+23 revenues to the Commonwealth and local government entities
+24 within this Commonwealth.
+25 Section 1723-H. Public hearings.
+26 No later than 60 days after the issuance of a report under
+27 section 1722-H, the Appropriations Committee of the Senate and
+28 the Appropriations Committee of the House of Representatives
+29 shall hold at least one public hearing to review the report on
+30 the tax credit program, which shall include a presentation by
+31 the office. The Appropriations Committee of the Senate and the
+32 Appropriations Committee of the House of Representatives may
+33 hold hearings under this section jointly with one or more
+34 standing committees of the Senate or the House of
+35 Representatives.
+36 Section 1724-H. Expiration and extension.
+37 (a) Expiration.--Except as provided under subsection (b),
+38 for fiscal years beginning no less than 12 months after the
+39 issuance of a report under section 1722-H for a tax credit
+40 program, an agency may not award a tax credit under the tax
+41 credit program.
+42 (b) Extension.--The General Assembly may extend the
+43 authorization for the awarding of a tax credit under this tax
+44 credit program through the enactment of a statute or by
+45 concurrent resolution, which shall be presented to the Governor
+46 in accordance with section 9 of Article III of the Constitution
+47 of Pennsylvania.
+48 Amend Bill, page 2, line 14, by striking out "2" and
+49 inserting
+2025/90PWK/HB1572A01333 - 2 -
+
+1 4
+2 Amend Bill, page 2, line 16, by striking out "3" and
+3 inserting
+4 5
+2025/90PWK/HB1572A01333 - 3 -

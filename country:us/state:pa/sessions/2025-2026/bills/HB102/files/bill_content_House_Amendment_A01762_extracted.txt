@@ -1,0 +1,10 @@
+Title: Amendment 1762 to House Bill 102 P.N. 1943, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01762
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1762 to House Bill 102 P.N. 1943, Regular Session 2025-2026 H0102B1943A01762 MAB:EJH 09/26/25 #90 A01762AMENDMENTS TO HOUSE BILL NO. 102Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 1943Amend Bill, page 1, lines 3 and 4, by striking out "AND PROVIDING FOR THE OFFENSE OF HARASSMENT OF SPORTS OFFICIAL"Amend Bill, page 2, lines 23 through 30; page 3, lines 1 through 11; by striking out all of said lines on said pagesAmend Bill, page 3, line 12, by striking out "3" and inserting 22025/90MAB/HB0102A01762 - 1 -1234567 See A01762 in the context of HB102

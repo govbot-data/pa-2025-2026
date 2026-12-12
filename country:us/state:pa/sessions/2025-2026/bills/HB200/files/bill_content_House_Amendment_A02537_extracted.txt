@@ -1,0 +1,10 @@
+Title: Amendment 2537 to House Bill 200 P.N. 2920, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02537
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2537 to House Bill 200 P.N. 2920, Regular Session 2025-2026 CORRECTIVE REPRINT TO A01159H0200B2920A02537 IBD:CDM 02/24/26 #90 A02537AMENDMENTS TO HOUSE BILL NO. 200Sponsor: REPRESENTATIVE GAYDOSPrinter's No. 2920Amend Bill, page 7, line 25, by striking out the period after "Act" and inserting , except that the term shall not include an entity that employs less than the equivalent of 50 full-time employees to be calculated on a 40-hour workweek.2026/90IBD/HB0200A02537 - 1 -12345 See A02537 in the context of HB200

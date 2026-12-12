@@ -1,0 +1,10 @@
+Title: Amendment 3736 to House Bill 2219 P.N. 3612, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03736
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3736 to House Bill 2219 P.N. 3612, Regular Session 2025-2026 H2219B3612A03736 DMS:EJH 06/18/26 #90 A03736AMENDMENTS TO HOUSE BILL NO. 2219Sponsor: REPRESENTATIVE NEILSONPrinter's No. 3612Amend Bill, page 1, line 14, by inserting after "FUNDS;" and,Amend Bill, page 1, lines 16 through 19, by striking out "; AND," in line 16, all of lines 17 and 18 and "AUTHORITIES" in line 19Amend Bill, page 11, lines 19 through 29, by striking out all of lines 19 through 28 and "SECTION 10" in line 29 and inserting Section 92026/90DMS/HB2219A03736 - 1 -12345678 See A03736 in the context of HB2219
