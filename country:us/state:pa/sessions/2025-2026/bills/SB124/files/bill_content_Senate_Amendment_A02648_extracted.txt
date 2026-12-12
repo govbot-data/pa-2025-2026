@@ -1,0 +1,10 @@
+Title: Amendment 2648 to Senate Bill 124 P.N. 0074, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02648
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2648 to Senate Bill 124 P.N. 0074, Regular Session 2025-2026 S0124B0074A02648 MAB:CMH 03/17/26 #90 A02648AMENDMENTS TO SENATE BILL NO. 124Sponsor: SENATOR HUTCHINSONPrinter's No. 74Amend Bill, page 2, line 12, by striking out "only"Amend Bill, page 2, line 14, by inserting after "occurred" or the tax year in which the taxpayer incurs any expenses under paragraph (1)Amend Bill, page 2, line 21, by striking out "2024" and inserting 20252026/90MAB/SB0124A02648 - 1 -1234567 See A02648 in the context of SB124

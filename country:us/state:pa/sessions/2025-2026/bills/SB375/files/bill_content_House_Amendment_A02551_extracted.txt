@@ -1,0 +1,10 @@
+Title: Amendment 2551 to Senate Bill 375 P.N. 1427, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02551
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2551 to Senate Bill 375 P.N. 1427, Regular Session 2025-2026 S0375B1427A02551 MSP:EJH 03/02/26 #90 A02551AMENDMENTS TO SENATE BILL NO. 375Sponsor: REPRESENTATIVE BRENNANPrinter's No. 1427Amend Bill, page 3, line 18, by striking out "1423.1(F)" and inserting 1423.1(g) 2026/90MSP/SB0375A02551 - 1 -123 See A02551 in the context of SB375

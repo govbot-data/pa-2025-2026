@@ -1,0 +1,10 @@
+Title: Amendment 1013 to Senate Bill 375 P.N. 0912, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01013
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1013 to Senate Bill 375 P.N. 0912, Regular Session 2025-2026 S0375B0912A01013 NAD:CMH 06/09/25 #90 A01013AMENDMENTS TO SENATE BILL NO. 375Sponsor: SENATOR CULVERPrinter's No. 912Amend Bill, page 3, line 4, by striking out "in the fund" and inserting appropriated to the fund in that fiscal yearAmend Bill, page 3, line 13, by striking out "in the fund" and inserting appropriated to the fund in that fiscal yearAmend Bill, page 9, line 21, by inserting after "entity" and nonpublic school2025/90NAD/SB0375A01013 - 1 -12345678 See A01013 in the context of SB375

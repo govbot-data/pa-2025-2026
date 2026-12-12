@@ -1,0 +1,10 @@
+Title: Amendment 3920 to Senate Resolution 326 P.N. 1743, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03920
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3920 to Senate Resolution 326 P.N. 1743, Regular Session 2025-2026 S0326R1743A03920 NAD:JMT 06/24/26 #90 A03920AMENDMENTS TO SENATE RESOLUTION NO. 326Sponsor: SENATOR MASTRIANOPrinter's No. 1743Amend Resolution, page 1, line 4, by striking out "award" and inserting recommend awardingAmend Resolution, page 2, line 26, by striking out "award" and inserting recommend awarding2026/90NAD/SR0326A03920 - 1 -123456 See A03920 in the context of SR326

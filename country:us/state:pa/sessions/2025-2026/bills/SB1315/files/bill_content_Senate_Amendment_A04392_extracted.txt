@@ -1,0 +1,10 @@
+Title: Amendment 4392 to Senate Bill 1315 P.N. 1736, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A04392
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4392 to Senate Bill 1315 P.N. 1736, Regular Session 2025-2026 S1315B1736A04392 DMS:JMT 10/02/26 #90 A04392AMENDMENTS TO SENATE BILL NO. 1315Sponsor: SENATOR GEBHARDPrinter's No. 1736Amend Bill, page 4, line 30; page 5, line 1; by striking out ". The term includes an impairment of fertility caused" in line 30 on page 4 and "directly or indirectly by" in line 1 on page 5 and inserting , includingAmend Bill, page 5, line 2, by inserting after "treatment" for cancer2026/90DMS/SB1315A04392 - 1 -1234567 See A04392 in the context of SB1315
