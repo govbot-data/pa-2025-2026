@@ -1,0 +1,10 @@
+Title: Amendment 2826 to House Bill 344 P.N. 0299, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02826
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2826 to House Bill 344 P.N. 0299, Regular Session 2025-2026 H0344B0299A02826 AJB:JMT 04/08/26 #90 A02826AMENDMENTS TO HOUSE BILL NO. 344Sponsor: REPRESENTATIVE MARKOSEKPrinter's No. 299Amend Bill, page 1, line 18, by inserting after "fee." A landlord's failure to disclose that parking is provided as specified under this paragraph shall constitute a disclosure that the landlord does not provide parking.Amend Bill, page 2, line 1, by striking out the period after "tenant" and inserting except when parking availability changes or a change occurs in a passthrough parking fee charged by a third-party parking provider . 2026/90AJB/HB0344A02826 - 1 -123456789 See A02826 in the context of HB344

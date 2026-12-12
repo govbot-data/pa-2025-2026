@@ -1,0 +1,10 @@
+Title: Amendment 4350 to Senate Bill 980 P.N. 1969, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A04350
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4350 to Senate Bill 980 P.N. 1969, Regular Session 2025-2026 S0980B1969A04350 DMS:EJH 09/28/26 #90 A04350AMENDMENTS TO SENATE BILL NO. 980Sponsor: SENATOR YAWPrinter's No. 1969Amend Bill, page 2, line 11, by inserting after "substances." The commissioner may grant a waiver authorizing an eligible applicant to use a loan under this subchapter for the purchase of personal protective equipment containing intentionally added PFAS, if the commissioner determines that no viable or reasonable PFAS-free alternative is currently available.Amend Bill, page 5, lines 15 and 16, by striking out "or natural gas terminal, storage facility or" in line 15 and all of line 16 and inserting , combustible liquid or natural gas terminal, storage facility or distribution facility or electric generating facility using natural gas as the facility's primary fuel.2026/90DMS/SB0980A04350 - 1 -12345678910111213 See A04350 in the context of SB980

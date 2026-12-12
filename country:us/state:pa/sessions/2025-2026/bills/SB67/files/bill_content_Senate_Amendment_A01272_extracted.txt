@@ -1,0 +1,10 @@
+Title: Amendment 1272 to Senate Bill 67 P.N. 0312, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01272
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1272 to Senate Bill 67 P.N. 0312, Regular Session 2025-2026 S0067B0312A01272 PWK:CMH 06/23/25 #90 A01272AMENDMENTS TO SENATE BILL NO. 67Sponsor: SENATOR ROTHMANPrinter's No. 312Amend Bill, page 5, lines 25 through 30; page 6, lines 1 through 7; by striking out "that" in line 25 and all of lines 26 through 30 on page 5 and all of lines 1 through 7 on page 62025/90PWK/SB0067A01272 - 1 -123 See A01272 in the context of SB67

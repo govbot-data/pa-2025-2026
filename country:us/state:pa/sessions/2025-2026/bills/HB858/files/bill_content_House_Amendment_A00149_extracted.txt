@@ -1,0 +1,10 @@
+Title: Amendment 149 to House Bill 858 P.N. 0896, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00149
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 149 to House Bill 858 P.N. 0896, Regular Session 2025-2026 H0858B0896A00149 AJB:JSL 03/18/25 #90 A00149AMENDMENTS TO HOUSE BILL NO. 858Sponsor: REPRESENTATIVE REICHARDPrinter's No. 896Amend Bill, page 1, lines 17 and 18, by striking out all of line 17 and "2507" in line 18 and inserting 2506Amend Bill, page 2, line 1, by striking out "2508" and inserting 2507Amend Bill, page 4, line 19, by striking out "2507" and inserting 2506Amend Bill, page 4, line 30; page 5, lines 1 and 2; by striking out all of said lines on said pagesAmend Bill, page 5, line 3, by striking out "2507" and inserting 2506Amend Bill, page 5, line 10, by striking out "2508" and inserting 25072025/90AJB/HB0858A00149 - 1 -1234567891011121314151617 See A00149 in the context of HB858

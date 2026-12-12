@@ -1,0 +1,10 @@
+Title: Amendment 137 to House Bill 858 P.N. 0896, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00137
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 137 to House Bill 858 P.N. 0896, Regular Session 2025-2026 H0858B0896A00137 DMS:AAS 03/17/25 #90 A00137AMENDMENTS TO HOUSE BILL NO. 858Sponsor: REPRESENTATIVE FREEMANPrinter's No. 896Amend Bill, page 5, line 4, by striking out "$1,000" and inserting $5002025/90DMS/HB0858A00137 - 1 -123 See A00137 in the context of HB858

@@ -1,0 +1,10 @@
+Title: Amendment 342 to House Bill 378 P.N. 0334, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00342
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 342 to House Bill 378 P.N. 0334, Regular Session 2025-2026 H0378B0334A00342 SMW:EJH 04/11/25 #90 A00342AMENDMENTS TO HOUSE BILL NO. 378Sponsor: REPRESENTATIVE FLICKPrinter's No. 334Amend Bill, page 1, line 8, by inserting after "amended" and the section is amended by adding a subsectionAmend Bill, page 4, by inserting between lines 17 and 18(d) List of custody factors.--Within 30 days of the receipt of a custody complaint, petition for the modification of custody or petition to intervene in matters relating to custody, the court shall provide all parties named in the complaint or petition with a copy of this section.2025/90SMW/HB0378A00342 - 1 -12345678 See A00342 in the context of HB378

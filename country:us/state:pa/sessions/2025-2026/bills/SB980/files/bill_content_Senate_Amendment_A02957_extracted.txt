@@ -1,0 +1,10 @@
+Title: Amendment 2957 to Senate Bill 980 P.N. 1122, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02957
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2957 to Senate Bill 980 P.N. 1122, Regular Session 2025-2026 S0980B1122A02957 NAD:JMT 04/16/26 #90 A02957AMENDMENTS TO SENATE BILL NO. 980Sponsor: SENATOR MASTRIANOPrinter's No. 1122Amend Bill, page 1, line 14, by striking out "2026" and inserting 2027Amend Bill, page 1, line 19, by striking out "2027" and inserting 2028Amend Bill, page 2, line 9, by striking out "July 1, 2025" and inserting January 1, 20272026/90NAD/SB0980A02957 - 1 -123456789 See A02957 in the context of SB980

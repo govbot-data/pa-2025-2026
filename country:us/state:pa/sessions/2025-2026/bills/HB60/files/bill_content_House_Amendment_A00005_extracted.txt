@@ -1,0 +1,10 @@
+Title: Amendment 5 to House Bill 60 P.N. 0037, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00005
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 5 to House Bill 60 P.N. 0037, Regular Session 2025-2026 H0060B0037A00005 NES:EJH 01/27/25 #90 A00005AMENDMENTS TO HOUSE BILL NO. 60Sponsor: REPRESENTATIVE WALSHPrinter's No. 37Amend Bill, page 1, lines 9 through 11, by striking out all of said lines and inserting Section 1. Section 4(a)(3.1)(i) and (ii) of the act of September 27, 1961 (P.L.1700, No.699), known as the Pharmacy Act, are amended to read:Amend Bill, page 2, line 3, by striking out all of said line and inserting [(i) The prescription is for a drug which is lawfully refillable.]Amend Bill, page 2, line 4, by inserting a bracket before "The"Amend Bill, page 2, lines 4 through 6, by striking out the comma in line 4, all of line 5 and "under Federal law or regulation" in line 6Amend Bill, page 2, line 6, by inserting after "regulation."] The drug is not excluded from being transferred between pharmacies by Federal law or regulation, including 21 CFR 1306.08 (relating to electronic prescriptions).2025/90NES/HB0060A00005 - 1 -123456789101112131415161718 See A00005 in the context of HB60
