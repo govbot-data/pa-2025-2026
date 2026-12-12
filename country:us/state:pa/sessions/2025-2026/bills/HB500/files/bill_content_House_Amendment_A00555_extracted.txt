@@ -1,0 +1,10 @@
+Title: Amendment 555 to House Bill 500 P.N. 1477, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00555
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 555 to House Bill 500 P.N. 1477, Regular Session 2025-2026 H0500B1477A00555 DMS:JSL 05/05/25 #90 A00555AMENDMENTS TO HOUSE BILL NO. 500Sponsor: REPRESENTATIVE SAMUELSONPrinter's No. 1477Amend Bill, page 49, line 21, by striking out "year" and inserting three years2025/90DMS/HB0500A00555 - 1 -123 See A00555 in the context of HB500

@@ -1,0 +1,10 @@
+Title: Amendment 636 to House Bill 500 P.N. 1652, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00636
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 636 to House Bill 500 P.N. 1652, Regular Session 2025-2026 H0500B1652A00636 MAB:CMH 05/08/25 #90 A00636AMENDMENTS TO HOUSE BILL NO. 500Sponsor: REPRESENTATIVE STENDERPrinter's No. 1652Amend Bill, page 33, lines 18 through 23, by striking out all of said lines and inserting "Hundred weight." A unit of weight equal to 100 pounds.Amend Bill, page 34, line 14, by striking out "$50,000,000" and inserting $25,000,000Amend Bill, page 34, line 17, by striking out "100" and inserting 50Amend Bill, page 35, line 11, by striking out "$0.20 per gallon" and inserting $2.30 per hundred weightAmend Bill, page 35, line 18, by striking out "$0.10 per gallon" and inserting $1.15 per hundred weight2025/90MAB/HB0500A00636 - 1 -123456789101112131415 See A00636 in the context of HB500

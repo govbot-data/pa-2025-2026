@@ -1,0 +1,10 @@
+Title: Amendment 2552 to House Bill 2151 P.N. 2778, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02552
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2552 to House Bill 2151 P.N. 2778, Regular Session 2025-2026 H2151B2778A02552 AJB:CMH 02/27/26 #90 A02552AMENDMENTS TO HOUSE BILL NO. 2151Sponsor: REPRESENTATIVE FRIELPrinter's No. 2778Amend Bill, page 2, by inserting between lines 16 and 17(6) A requirement to conduct a water feasibility study, if applicable, demonstrating that proposed water withdrawals and discharges will not adversely affect the quantity or quality of groundwater supplies or surface waters.(7) Documentation of permits for a data center's water supply.(8) Certification from the applicable electric utility that a data center's electric service will be provided and that the necessary electric capacity is available.Amend Bill, page 2, line 17, by striking out "(6)" and inserting (9)Amend Bill, page 2, line 18, by striking out "(7)" and inserting (10)Amend Bill, page 2, line 19, by striking out "(8)" and inserting (11)2026/90AJB/HB2151A02552 - 1 -12345678910111213141516171819 See A02552 in the context of HB2151

@@ -1,0 +1,10 @@
+Title: Amendment 683 to House Bill 500 P.N. 1652, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00683
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 683 to House Bill 500 P.N. 1652, Regular Session 2025-2026 H0500B1652A00683 MAB:CMH 05/10/25 #90 A00683AMENDMENTS TO HOUSE BILL NO. 500Sponsor: REPRESENTATIVE O'NEALPrinter's No. 1652Amend Bill, page 41, lines 29 and 30; page 42, lines 1 through 13; by striking out "Hydrogen produced through a" in line 29, all of line 30 on page 41 and all of lines 1 through 13 on page 42 and inserting Any hydrogen used at a project facility.Amend Bill, page 44, lines 17 and 18, by striking out "the following" in line 17 and all of line 18 and inserting $0.81 perAmend Bill, page 44, line 22, by inserting a period after "taxpayer"Amend Bill, page 44, lines 22 through 28, by striking out the colon in line 22 and all of lines 23 through 282025/90MAB/HB0500A00683 - 1 -123456789101112 See A00683 in the context of HB500

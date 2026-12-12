@@ -1,0 +1,10 @@
+Title: Amendment 4070 to House Bill 2184 P.N. 3673, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04070
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4070 to House Bill 2184 P.N. 3673, Regular Session 2025-2026 H2184B3673A04070 AJB:AAS 06/30/26 #90 A04070AMENDMENTS TO HOUSE BILL NO. 2184Sponsor: REPRESENTATIVE C. WILLIAMSPrinter's No. 3673Amend Bill, page 10, by inserting between lines 28 and 29(g) Review of factors.--No later than five years after the effective date of this subsection and every five years thereafter, the commission shall review the factors under subsections (b), (c), (d) and (e) and submit a report to the General Assembly recommending any addition, deletion or modification to the factors that the commission determines necessary to reflect changes in utility markets, technology or Federal or State law. Nothing in this subsection shall be construed to limit the authority of the General Assembly to amend the factors under subsections (b), (c), (d) and (e).Amend Bill, page 10, line 29, by striking out "(G)" and inserting (h)Amend Bill, page 12, line 5, by striking out "(H)" and inserting (i)Amend Bill, page 12, line 24, by striking out "(I)" and inserting (j)Amend Bill, page 13, line 4, by striking out "(G) AND (H)" and inserting (h) and (i)2026/90AJB/HB2184A04070 - 1 -1234567891011121314151617181920212223 See A04070 in the context of HB2184

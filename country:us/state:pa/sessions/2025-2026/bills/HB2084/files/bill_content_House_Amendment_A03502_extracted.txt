@@ -1,0 +1,10 @@
+Title: Amendment 3502 to House Bill 2084 P.N. 2878, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03502
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3502 to House Bill 2084 P.N. 2878, Regular Session 2025-2026 H2084B2878A03502 SFR:JMT 06/08/26 #90 A03502AMENDMENTS TO HOUSE BILL NO. 2084Sponsor: REPRESENTATIVE EMRICKPrinter's No. 2878Amend Bill, page 16, by inserting between lines 8 and 9Section 2010-N. Notice of tuition increase.(a) Requirement.--In order to receive funding under this article, an institution of higher education shall send notice of tuition increases over the prior academic year electronically and by mail to all enrolled students of the institution of higher education at least 45 days prior to any bill for tuition.(b) Contents.--The notice under subsection (a) must include:(1) The tuition amount for the prior academic year.(2) The current tuition amount.(3) The dollar and percent amount of the tuition increase.Amend Bill, page 16, line 9, by striking out "2010-N" and inserting 2011-N2026/90SFR/HB2084A03502 - 1 -123456789101112131415 See A03502 in the context of HB2084

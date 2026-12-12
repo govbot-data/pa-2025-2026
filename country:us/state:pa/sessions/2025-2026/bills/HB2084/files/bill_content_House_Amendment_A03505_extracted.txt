@@ -1,0 +1,10 @@
+Title: Amendment 3505 to House Bill 2084 P.N. 2878, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03505
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3505 to House Bill 2084 P.N. 2878, Regular Session 2025-2026 H2084B2878A03505 SFR:JSL 06/08/26 #90 A03505AMENDMENTS TO HOUSE BILL NO. 2084Sponsor: REPRESENTATIVE O'NEALPrinter's No. 2878Amend Bill, page 16, by inserting between lines 8 and 9Section 2010-N. Eligibility requirements for certain institutions of higher education.In order to be eligible to receive funding under this article, the graduation rate reported under section 114(a)(1) and (2) for the most recent academic year must be 50% or greater for an independent institution of higher education, State-owned institution or State-related institution.Amend Bill, page 16, line 9, by striking out "2010-N" and inserting 2011-N2026/90SFR/HB2084A03505 - 1 -1234567891011 See A03505 in the context of HB2084

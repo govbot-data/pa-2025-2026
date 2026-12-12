@@ -1,0 +1,10 @@
+Title: Amendment 709 to House Bill 500 P.N. 1652, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00709
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 709 to House Bill 500 P.N. 1652, Regular Session 2025-2026 H0500B1652A00709 SFR:CMH 05/12/25 #90 A00709AMENDMENTS TO HOUSE BILL NO. 500Sponsor: REPRESENTATIVE STENDERPrinter's No. 1652Amend Bill, page 33, lines 18 through 23, by striking out all of said lines and inserting "Hundred weight." A unit of weight equal to 100 pounds.Amend Bill, page 35, line 11, by striking out "$0.20 per gallon" and inserting $2.30 per hundred weightAmend Bill, page 35, line 18, by striking out "$0.10 per gallon" and inserting $1.15 per hundred weight2025/90SFR/HB0500A00709 - 1 -123456789 See A00709 in the context of HB500

@@ -1,0 +1,10 @@
+Title: Amendment 680 to House Bill 500 P.N. 1652, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00680
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 680 to House Bill 500 P.N. 1652, Regular Session 2025-2026 H0500B1652A00680 MAB:CMH 05/10/25 #90 A00680AMENDMENTS TO HOUSE BILL NO. 500Sponsor: REPRESENTATIVE O'NEALPrinter's No. 1652Amend Bill, page 12, line 18, by striking out "clean"Amend Bill, page 12, line 21, by striking out "clean"Amend Bill, page 12, lines 23 through 28, by striking out all of said linesAmend Bill, page 13, line 26, by striking out "clean"Amend Bill, page 15, line 23, by striking out "clean"Amend Bill, page 15, line 28, by striking out "clean"Amend Bill, page 17, line 21, by striking out "clean"Amend Bill, page 20, line 5, by inserting a period after "price"Amend Bill, page 20, lines 5 through 12, by striking out " and verification that electricity produced was below" in line 5 and all of lines 6 through 122025/90MAB/HB0500A00680 - 1 -12345678910111213 See A00680 in the context of HB500

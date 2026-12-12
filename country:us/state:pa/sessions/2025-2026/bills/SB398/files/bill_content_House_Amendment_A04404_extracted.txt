@@ -1,0 +1,10 @@
+Title: Amendment 4404 to Senate Bill 398 P.N. 1978, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04404
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4404 to Senate Bill 398 P.N. 1978, Regular Session 2025-2026 S0398B1978A04404 MSP:JMT 09/30/26 #90 A04404AMENDMENTS TO SENATE BILL NO. 398Sponsor: REPRESENTATIVE MUSTELLOPrinter's No. 1978Amend Bill, page 1, line 8, by inserting after "chance," further providing for prize limits andAmend Bill, page 1, lines 12 through 14, by striking out all of said lines and inserting Section 1. Section 302(b) of the act of December 19, 1988 (P.L.1262, No.156), known as the Local Option Small Games of Chance Act, is amended to read:Section 302. Prize limits.* * *(b) Aggregate prize limit.--No more than [$35,000] $60,000 in prizes shall be awarded from games of chance by a licensed eligible organization in any seven-day period.* * *Section 2. The act is amended by adding a section to read:Amend Bill, page 2, line 26, by striking out "2" and inserting 3Amend Bill, page 2, line 26, by striking out "immediately." and inserting as follows:(1) The amendment of section 302(b) of the act shall take effect in 60 days.(2) The remainder of this act shall take effect immediately.2026/90MSP/SB0398A04404 - 1 -123456789101112131415161718192021222324 See A04404 in the context of SB398

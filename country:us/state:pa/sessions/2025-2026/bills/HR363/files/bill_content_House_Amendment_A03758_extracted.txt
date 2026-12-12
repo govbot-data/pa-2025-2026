@@ -1,0 +1,10 @@
+Title: Amendment 3758 to House Resolution 363 P.N. 3482, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03758
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3758 to House Resolution 363 P.N. 3482, Regular Session 2025-2026 H0363R3482A03758 NAD:JMT 06/19/26 #90 A03758AMENDMENTS TO HOUSE RESOLUTION NO. 363Sponsor: REPRESENTATIVE McNEILLPrinter's No. 3482Amend Resolution, page 3, line 17, by inserting after "PUBLIC", privateAmend Resolution, page 3, line 17, by inserting after "EQUITY" sectorsAmend Resolution, page 4, line 22, by inserting after "PUBLIC", privateAmend Resolution, page 4, line 23, by inserting after "EQUITY" sectorsAmend Resolution, page 5, line 3, by inserting after "PUBLIC", privateAmend Resolution, page 5, line 3, by inserting after "EQUITY" sectors2026/90NAD/HR0363A03758 - 1 -12345678910111213141516 See A03758 in the context of HR363

@@ -1,0 +1,10 @@
+Title: Amendment 1101 to House Bill 1318 P.N. 1511, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01101
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1101 to House Bill 1318 P.N. 1511, Regular Session 2025-2026 H1318B1511A01101 NAD:EJH 06/16/25 #90 A01101AMENDMENTS TO HOUSE BILL NO. 1318Sponsor: REPRESENTATIVE BERNSTINEPrinter's No. 1511Amend Bill, page 1, line 3, by inserting after "for" State Association of Boroughs and forAmend Bill, page 1, lines 7 and 8, by striking out all of said lines and inserting Section 1. Section 701 of Title 8 of the Pennsylvania Consolidated Statutes is amended by adding a subsection to read:§ 701. State Association of Boroughs.* * *(a.1) Certain lobbying activities prohibited.--The boroughs of this Commonwealth may not use public, private or any other funds to hire or contract with a lobbyist, lobbying firm or political consultant to influence the decision-making process of another Federal, State or local entity or agency. Nothing in this subsection shall be construed to prohibit any member, officer or employee of a borough from being a member of an association.* * *Section 2. Section 702(b) of Title 8 is amended to read:Amend Bill, page 1, line 15, by striking out "2" and inserting 32025/90NAD/HB1318A01101 - 1 -123456789101112131415161718192021 See A01101 in the context of HB1318

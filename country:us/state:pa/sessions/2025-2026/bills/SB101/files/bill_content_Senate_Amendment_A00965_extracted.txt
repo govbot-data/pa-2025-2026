@@ -1,0 +1,10 @@
+Title: Amendment 965 to Senate Bill 101 P.N. 0055, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00965
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 965 to Senate Bill 101 P.N. 0055, Regular Session 2025-2026 S0101B0055A00965 AJB:CMH 06/07/25 #90 A00965AMENDMENTS TO SENATE BILL NO. 101Sponsor: SENATOR MARTINPrinter's No. 55Amend Bill, page 3, line 14, by striking out "Department of Labor and Industry" and inserting departmentAmend Bill, page 4, by inserting between lines 9 and 10(c) Priority of funding.--Notwithstanding any other provision of law, expenditures from the Reemployment Fund under section 601.5 of the act of December 5, 1936 (2nd Sp.Sess., 1937 P.L.2897, No.1), known as the Unemployment Compensation Law, shall first be used to implement and administer the provisions of this section. The department shall ensure that the costs of developing, maintaining and operating the data dashboard and of providing technical assistance under this section are paid from the Reemployment Fund prior to the use of the Reemployment Fund for any other purpose authorized under the Unemployment Compensation Law or any other State law.(d) Definition.--As used in this section, the term "department" means the Department of Labor and Industry of the Commonwealth.2025/90AJB/SB0101A00965 - 1 -123456789101112131415161718 See A00965 in the context of SB101
