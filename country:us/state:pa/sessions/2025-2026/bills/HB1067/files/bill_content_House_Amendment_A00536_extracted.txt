@@ -1,0 +1,10 @@
+Title: Amendment 536 to House Bill 1067 P.N. 1160, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00536
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 536 to House Bill 1067 P.N. 1160, Regular Session 2025-2026 H1067B1160A00536 AJB:JSL 05/05/25 #90 A00536AMENDMENTS TO HOUSE BILL NO. 1067Sponsor: REPRESENTATIVE CONKLINPrinter's No. 1160Amend Bill, page 2, lines 25 through 28, by striking out all of lines 25 through 27 and "(f)" in line 28 and inserting (e)Amend Bill, page 3, line 1, by striking out "(g)" and inserting (f)2025/90AJB/HB1067A00536 - 1 -123456 See A00536 in the context of HB1067

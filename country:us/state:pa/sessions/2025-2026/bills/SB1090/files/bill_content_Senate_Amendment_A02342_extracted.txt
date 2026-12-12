@@ -1,0 +1,10 @@
+Title: Amendment 2342 to Senate Bill 1090 P.N. 1311, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02342
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2342 to Senate Bill 1090 P.N. 1311, Regular Session 2025-2026 S1090B1311A02342 NAD:AAS 01/22/26 #90 A02342AMENDMENTS TO SENATE BILL NO. 1090Sponsor: SENATOR PENNYCUICKPrinter's No. 1311Amend Bill, page 4, line 26, by striking out "or should reasonably suspect" and inserting or should have knownAmend Bill, page 5, line 9, by striking out "An" and inserting If a service is offered to users that an operator knows are minors, anAmend Bill, page 5, line 21, by inserting after "for", in addition to any other remedy provided by law,2026/90NAD/SB1090A02342 - 1 -123456789 See A02342 in the context of SB1090

@@ -1,0 +1,10 @@
+Title: Amendment 4436 to Senate Bill 804 P.N. 1282, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04436
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4436 to Senate Bill 804 P.N. 1282, Regular Session 2025-2026 S0804B1282A04436 MAB:CMH 10/02/26 #90 A04436AMENDMENTS TO SENATE BILL NO. 804Sponsor: REPRESENTATIVE FRANKELPrinter's No. 1282Amend Bill, page 7, line 25, by striking out "JULY 1" and inserting December 31 2026/90MAB/SB0804A04436 - 1 -123 See A04436 in the context of SB804

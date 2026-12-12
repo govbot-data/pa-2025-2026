@@ -1,0 +1,10 @@
+Title: Amendment 452 to House Bill 1067 P.N. 1160, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00452
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 452 to House Bill 1067 P.N. 1160, Regular Session 2025-2026 H1067B1160A00452 AJB:EJH 05/01/25 #90 A00452AMENDMENTS TO HOUSE BILL NO. 1067Sponsor: REPRESENTATIVE CONKLINPrinter's No. 1160Amend Bill, page 4, lines 9 through 12, by striking out all of said lines and inserting "Retailer" means a place of business that displays or offers gift cards or gift certificates for sale to the public. The term does not include a place of business that sells gift cards or gift certificates that are valid only for a merchant or group of merchants affiliated with that place of business, which are classified under the Arts, Entertainment, and Recreation (NAICS Sector 71) or Accommodation and Food Services (NAICS Sector 72) on the effective date of this section.2025/90AJB/HB1067A00452 - 1 -12345678910 See A00452 in the context of HB1067

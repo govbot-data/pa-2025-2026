@@ -1,0 +1,10 @@
+Title: Amendment 523 to House Bill 1200 P.N. 1578, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00523
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 523 to House Bill 1200 P.N. 1578, Regular Session 2025-2026 H1200B1578A00523 DMS:AAS 05/05/25 #90 A00523AMENDMENTS TO HOUSE BILL NO. 1200Sponsor: REPRESENTATIVE FRANKELPrinter's No. 1578Amend Bill, page 32, by inserting between lines 19 and 20(c) Definition.--For the purposes of this section, the term "cannabis" shall include "medical marijuana" as that term is defined in section 103 of the Medical Marijuana Act.2025/90DMS/HB1200A00523 - 1 -1234 See A00523 in the context of HB1200

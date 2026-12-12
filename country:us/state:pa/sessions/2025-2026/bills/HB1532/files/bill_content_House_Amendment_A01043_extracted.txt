@@ -1,0 +1,10 @@
+Title: Amendment 1043 to House Bill 1532 P.N. 1793, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01043
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1043 to House Bill 1532 P.N. 1793, Regular Session 2025-2026 H1532B1793A01043 AJB:CMH 06/10/25 #90 A01043AMENDMENTS TO HOUSE BILL NO. 1532Sponsor: REPRESENTATIVE FREEMANPrinter's No. 1793Amend Bill, page 3, line 11, by striking out "may"Amend Bill, page 3, line 11, by striking out the bracket before "all"Amend Bill, page 3, line 11, by striking out the bracket after "detail"Amend Bill, page 3, lines 22 and 23, by striking out ", housing densities for households of various income levels "Amend Bill, page 3, line 23, by inserting after "utilities." Housing standards may include availability of affordable or below-market housing.2025/90AJB/HB1532A01043 - 1 -12345678910 See A01043 in the context of HB1532

@@ -1,0 +1,10 @@
+Title: Amendment 1233 to Senate Bill 474 P.N. 0429, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01233
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1233 to Senate Bill 474 P.N. 0429, Regular Session 2025-2026 S0474B0429A01233 PWK:EJH 06/20/25 #90 A01233AMENDMENTS TO SENATE BILL NO. 474Sponsor: SENATOR HUTCHINSONPrinter's No. 429Amend Bill, page 2, line 13, by striking out "2026" and inserting 2027Amend Bill, page 2, line 13, by striking out "2025" and inserting 20262025/90PWK/SB0474A01233 - 1 -123456 See A01233 in the context of SB474
