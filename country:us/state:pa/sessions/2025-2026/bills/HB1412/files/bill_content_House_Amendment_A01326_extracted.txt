@@ -1,0 +1,10 @@
+Title: Amendment 1326 to House Bill 1412 P.N. 1613, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01326
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1326 to House Bill 1412 P.N. 1613, Regular Session 2025-2026 H1412B1613A01326 DMS:CDM 06/25/25 #90 A01326AMENDMENTS TO HOUSE BILL NO. 1412Sponsor: REPRESENTATIVE SHUSTERMANPrinter's No. 1613Amend Bill, page 2, line 7, by striking out "of" and inserting inAmend Bill, page 2, lines 13 through 17, by striking out all of said lines and inserting (d) Modification.--(1) If a court determines that the best interests of the child requires modification of an existing order, the court may permit modification of the order without requiring the parties to demonstrate a material change in circumstances.(2) If a party includes in the petition for modification evidence of recent abuse committed subsequent to the entry of the last custody order, the court may consider the abuse a material change in circumstances.2025/90DMS/HB1412A01326 - 1 -1234567891011121314 See A01326 in the context of HB1412

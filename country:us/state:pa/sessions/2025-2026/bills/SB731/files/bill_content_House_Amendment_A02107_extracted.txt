@@ -1,0 +1,10 @@
+Title: Amendment 2107 to Senate Bill 731 P.N. 0749, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02107
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2107 to Senate Bill 731 P.N. 0749, Regular Session 2025-2026 S0731B0749A02107 MAB:JMT 11/10/25 #90 A02107AMENDMENTS TO SENATE BILL NO. 731Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 749Amend Bill, page 1, line 9, by inserting after "eligibility" and for the Pharmaceutical Assistance Contract for the Elderly Needs Enhancement TierAmend Bill, page 2, line 6, by striking out all of said line and inserting Section 3. Sections 503(b) and 519(b) of the act are amended to read:Amend Bill, page 2, by inserting between lines 21 and 22Section 519. The Pharmaceutical Assistance Contract for the Elderly Needs Enhancement Tier.* * *(b) PACENET eligibility.--A person with an annual income of not less than $14,500 and not more than [$33,500] $45,000 in the case of a single person and of not less than $17,700 and not more than [$41,500] $5 5,000 in the case of the combined income of persons married to each other shall be eligible for enhanced pharmaceutical assistance under this section. A person may, in reporting income to the department, round the amount of each source of income and the income total to the nearest whole dollar, whereby any amount which is less than 50¢ is eliminated.* * *Amend Bill, page 2, line 22, by striking out "immediately." and inserting as follows:(1) The amendment of section 519(b) of the act shall take effect July 1, 2026.(2) The remainder of this act shall take effect immediately.2025/90MAB/SB0731A02107 - 1 -12345678910111213141516171819202122232425262728 See A02107 in the context of SB731

@@ -1,0 +1,10 @@
+Title: Amendment 594 to House Bill 1058 P.N. 1488, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00594
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 594 to House Bill 1058 P.N. 1488, Regular Session 2025-2026 H1058B1488A00594 MSP:EJH 05/07/25 #90 A00594AMENDMENTS TO HOUSE BILL NO. 1058Sponsor: REPRESENTATIVE SHUSTERMANPrinter's No. 1488Amend Bill, page 1, line 7, by inserting after "for" statement of purpose and forAmend Bill, page 1, lines 8 through 10, by striking out ". WHILE GENERATING MAXIMUM PROFITS FROM LOTTERY" in line 8, all of line 9 and "PROGRAMS THAT BENEFIT COMMONWEALTH SENIORS EACH FISCAL YEAR" in line 10Amend Bill, page 1, lines 13 through 15, by striking out all of said lines and inserting Section 1. Sections 301 and 303(a)(11)(iv) of the act of August 26, 1971 (P.L.351, No.91), known as the State Lottery Law, are amended to read:Section 301. Statement of purpose.This chapter is enacted to establish a lottery to be operated by the State, the net proceeds of which are to be used after June 30, 1972, for the purposes of providing property tax relief for the elderly for taxes paid in 1971 and thereafter to persons 65 years of age or older and for providing certain free fixed route local transit services to persons 65 years of age or older and reduced fare on group ride transit service to persons 65 years of age or older. It is further intended to provide a means through which to curb illegal gambling operations in Pennsylvania. The lottery shall be managed in such a fashion as to generate maximum profits from lottery activities to sustain or increase the funding levels for the programs that benefit Commonwealth seniors each fiscal year.2025/90MSP/HB1058A00594 - 1 -12345678910111213141516171819202122232425 See A00594 in the context of HB1058

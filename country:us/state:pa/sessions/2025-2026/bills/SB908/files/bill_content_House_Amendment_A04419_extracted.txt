@@ -1,0 +1,10 @@
+Title: Amendment 4419 to Senate Bill 908 P.N. 1804, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04419
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4419 to Senate Bill 908 P.N. 1804, Regular Session 2025-2026 S0908B1804A04419 MAB:AAS 10/01/26 #90 A04419AMENDMENTS TO SENATE BILL NO. 908Sponsor: REPRESENTATIVE REICHARDPrinter's No. 1804Amend Bill, page 2, line 24, by inserting after "project." The term shall not apply to a municipality with a population of 20,000 or less, based on the most recent population estimates published by the United States Census Bureau.2026/90MAB/SB0908A04419 - 1 -1234 See A04419 in the context of SB908

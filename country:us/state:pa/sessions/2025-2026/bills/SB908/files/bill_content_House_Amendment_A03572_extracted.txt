@@ -1,0 +1,10 @@
+Title: Amendment 3572 to Senate Bill 908 P.N. 1804, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03572
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3572 to Senate Bill 908 P.N. 1804, Regular Session 2025-2026 S0908B1804A03572 MSP:CMH 06/09/26 #90 A03572AMENDMENTS TO SENATE BILL NO. 908Sponsor: SENATOR MARTINPrinter's No. 1804Amend Bill, page 2, line 2, by inserting a bracket before "twenty-five"Amend Bill, page 2, line 3, by inserting after "($25,000)"] two million five hundred thousand ($2,500,000)2026/90MSP/SB0908A03572 - 1 -1234 See A03572 in the context of SB908

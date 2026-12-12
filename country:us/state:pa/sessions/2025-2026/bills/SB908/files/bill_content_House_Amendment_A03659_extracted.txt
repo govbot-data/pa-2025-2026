@@ -1,0 +1,10 @@
+Title: Amendment 3659 to Senate Bill 908 P.N. 1804, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03659
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3659 to Senate Bill 908 P.N. 1804, Regular Session 2025-2026 S0908B1804A03659 SFR:CMH 06/15/26 #90 A03659AMENDMENTS TO SENATE BILL NO. 908Sponsor: REPRESENTATIVE GLEIMPrinter's No. 1804Amend Bill, page 2, line 2, by inserting a bracket before "twenty-five"Amend Bill, page 2, line 3, by inserting after "($25,000)"] two hundred fifty thousand dollars ($250,000)2026/90SFR/SB0908A03659 - 1 -1234 See A03659 in the context of SB908
