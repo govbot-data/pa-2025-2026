@@ -1,0 +1,10 @@
+Title: Amendment 2602 to House Resolution 375 P.N. 2664, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02602
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2602 to House Resolution 375 P.N. 2664, Regular Session 2025-2026 H0375R2664A02602 AJB:CMH 03/12/26 #90 A02602AMENDMENTS TO HOUSE RESOLUTION NO. 375Sponsor: REPRESENTATIVE STAATSPrinter's No. 2664Amend Resolution, page 1, line 1, by striking out "2025" and inserting 2026Amend Resolution, page 2, line 11, by striking out "2025" and inserting 20262026/90AJB/HR0375A02602 - 1 -123456 See A02602 in the context of HR375

@@ -1,0 +1,10 @@
+Title: Amendment 4260 to House Bill 2758 P.N. 3855, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04260
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4260 to House Bill 2758 P.N. 3855, Regular Session 2025-2026 H2758B3855A04260 DMS:EJH 09/14/26 #90 A04260AMENDMENTS TO HOUSE BILL NO. 2758Sponsor: REPRESENTATIVE PIELLIPrinter's No. 3855Amend Bill, page 4, line 16, by striking out "in 60 days" and inserting immediately2026/90DMS/HB2758A04260 - 1 -123 See A04260 in the context of HB2758

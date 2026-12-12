@@ -1,0 +1,10 @@
+Title: Amendment 29 to House Bill 273 P.N. 0217, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00029
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 29 to House Bill 273 P.N. 0217, Regular Session 2025-2026 H0273B0217A00029 MAB:EJH 01/31/25 #90 A00029AMENDMENTS TO HOUSE BILL NO. 273Sponsor: REPRESENTATIVE MARKOSEKPrinter's No. 217Amend Bill, page 1, line 5, by inserting after "fund;" andAmend Bill, page 1, lines 5 and 6, by striking out "; and making an appropriation"Amend Bill, page 6, lines 5 through 7, by striking out all of said linesAmend Bill, page 8, lines 19 through 22, by striking out all of said lines2025/90MAB/HB0273A00029 - 1 -12345678 See A00029 in the context of HB273

@@ -1,0 +1,10 @@
+Title: Amendment 2934 to House Bill 2412 P.N. 3074, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02934
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2934 to House Bill 2412 P.N. 3074, Regular Session 2025-2026 H2412B3074A02934 NES:EJH 04/14/26 #90 A02934AMENDMENTS TO HOUSE BILL NO. 2412Sponsor: REPRESENTATIVE BERNSTINEPrinter's No. 3074Amend Bill, page 4, by inserting between lines 27 and 28(3) Money appropriated by this act to a State-related university shall be conditioned on the State-related university adopting a policy that requires the State-related university's athletic department to reimburse the State-related university for each student who receives an athletic scholarship in an amount equal to the cost of tuition for an in-State student.2026/90NES/HB2412A02934 - 1 -12345678 See A02934 in the context of HB2412
