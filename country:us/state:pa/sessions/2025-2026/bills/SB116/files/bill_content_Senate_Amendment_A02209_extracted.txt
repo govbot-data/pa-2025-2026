@@ -1,0 +1,10 @@
+Title: Amendment 2209 to Senate Bill 116 P.N. 0067, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02209
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2209 to Senate Bill 116 P.N. 0067, Regular Session 2025-2026 S0116B0067A02209 PWK:EJH 12/08/25 #90 A02209AMENDMENTS TO SENATE BILL NO. 116Sponsor: SENATOR ARGALLPrinter's No. 67Amend Bill, page 3, lines 5 through 10, by striking out all of said lines and inserting "Nonpublic school" shall mean a nonprofit school, other than a public school located within this Commonwealth, in which a resident of this Commonwealth may legally fulfill the compulsory school attendance requirements of this act and that meets the applicable requirements of Title VI of the Civil Rights Act of 1964 (Public Law 88-352, 42 U.S.C. § 2000d et seq.).2025/90PWK/SB0116A02209 - 1 -12345678 See A02209 in the context of SB116

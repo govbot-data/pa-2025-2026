@@ -1,0 +1,10 @@
+Title: Amendment 1782 to Senate Bill 116 P.N. 0067, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01782
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1782 to Senate Bill 116 P.N. 0067, Regular Session 2025-2026 S0116B0067A01782 SFR:JMT 09/30/25 #90 A01782AMENDMENTS TO SENATE BILL NO. 116Sponsor: SENATOR ARGALLPrinter's No. 67Amend Bill, page 1, line 14, by striking out "A" and inserting Subject to the requirements of 22 Pa. Code § 339.29 (relating to cooperative vocational education), aAmend Bill, page 1, line 15, by inserting after "school" where it occurs the second time, who is at least 16 years of ageAmend Bill, page 2, line 2, by striking out "seeking" and inserting should the student seekAmend Bill, page 2, line 9, by striking out "any individual" and inserting the individualsAmend Bill, page 2, by inserting between lines 23 and 24(4) The school entity or nonpublic school shall ensure that the student's employment at the congregate care facility satisfies the requirements of 22 Pa. Code § 339.29.2025/90SFR/SB0116A01782 - 1 -1234567891011121314151617 See A01782 in the context of SB116

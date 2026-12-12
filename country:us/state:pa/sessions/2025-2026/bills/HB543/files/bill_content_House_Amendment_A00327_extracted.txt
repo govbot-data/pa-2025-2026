@@ -1,0 +1,10 @@
+Title: Amendment 327 to House Bill 543 P.N. 0539, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00327
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 327 to House Bill 543 P.N. 0539, Regular Session 2025-2026 H0543B0539A00327 NES:JMT 04/09/25 #90 A00327AMENDMENTS TO HOUSE BILL NO. 543Sponsor: REPRESENTATIVE METZGARPrinter's No. 539Amend Bill, page 1, lines 7 through 9, by striking out all of said lines and inserting Section 1. Section 2806.1(e)(2) and the definition of "total resource cost test" in subsection (m) of Title 66 of the Pennsylvania Consolidated Statutes are amended and subsection (m) is amended by adding a definition to read:Amend Bill, page 2, by inserting between lines 19 and 20"Total resource cost test." A standard test that is met if, over the effective life of each plan [not to exceed 15 years], the net present value of the avoided monetary cost of supplying electricity is greater than the net present value of the monetary cost of energy efficiency conservation measures.2025/90NES/HB0543A00327 - 1 -123456789101112 See A00327 in the context of HB543

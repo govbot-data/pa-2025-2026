@@ -1,0 +1,10 @@
+Title: Amendment 1575 to Senate Bill 467 P.N. 1057, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01575
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1575 to Senate Bill 467 P.N. 1057, Regular Session 2025-2026 S0467B1057A01575 MSP:JMT 07/17/25 #90 A01575AMENDMENTS TO SENATE BILL NO. 467Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 1057Amend Bill, page 1, line 5, by inserting a period after "Mifflin"Amend Bill, page 1, lines 5 through 10, by striking out ".; AND" in line 5 and all of lines 6 through 10Amend Bill, page 13, lines 4 through 30; page 14, lines 1 through 30; page 15, lines 1 through 5; by striking out all of said lines on said pages and inserting Section 2. Effective date.2025/90MSP/SB0467A01575 - 1 -12345678 See A01575 in the context of SB467

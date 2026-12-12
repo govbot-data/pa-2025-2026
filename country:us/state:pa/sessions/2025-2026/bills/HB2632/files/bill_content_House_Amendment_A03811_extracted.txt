@@ -1,0 +1,10 @@
+Title: Amendment 3811 to House Bill 2632 P.N. 3598, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03811
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3811 to House Bill 2632 P.N. 3598, Regular Session 2025-2026 H2632B3598A03811 AJB:CMH 06/22/26 #90 A03811AMENDMENTS TO HOUSE BILL NO. 2632Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 3598Amend Bill, page 1, lines 20 and 21, by striking out ", (i) and (ii)"Amend Bill, page 2, lines 8 through 15, by striking out all of said linesAmend Bill, page 10, line 12, by striking out "and" and inserting a commaAmend Bill, page 10, line 13, by inserting after "student" and dependent member of the householdAmend Bill, page 25, line 13, by striking out "$273,000,000" and inserting $375,000,000Amend Bill, page 25, line 17, by striking out "$146,500,000" and inserting $74,500,000Amend Bill, page 25, line 21, by striking out "$60,500,000" and inserting $30,500,0002026/90AJB/HB2632A03811 - 1 -1234567891011121314151617 See A03811 in the context of HB2632

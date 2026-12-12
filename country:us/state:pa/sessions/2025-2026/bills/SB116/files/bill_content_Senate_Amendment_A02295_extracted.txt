@@ -1,0 +1,10 @@
+Title: Amendment 2295 to Senate Bill 116 P.N. 1351, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02295
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2295 to Senate Bill 116 P.N. 1351, Regular Session 2025-2026 S0116B1351A02295 DMS:EJH 01/12/26 #90 A02295AMENDMENTS TO SENATE BILL NO. 116Sponsor: SENATOR ARGALLPrinter's No. 1351Amend Bill, page 3, by inserting between lines 11 and 12(3) A managed care program that provides all-inclusive care for elderly individuals in this Commonwealth as established in accordance with 42 CFR Pt. 460 (relating to programs of all-inclusive care for the elderly (PACE)).(4) A facility with a certificate of authority granted by the Insurance Department under the act of June 18, 1984 (P.L.391, No.82), known as the "Continuing-Care Provider Registration and Disclosure Act."2026/90DMS/SB0116A02295 - 1 -123456789 See A02295 in the context of SB116

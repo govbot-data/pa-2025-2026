@@ -1,0 +1,10 @@
+Title: Amendment 1351 to Senate Bill 780 P.N. 0837, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01351
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1351 to Senate Bill 780 P.N. 0837, Regular Session 2025-2026 S0780B0837A01351 DMS:CMH 06/25/25 #90 A01351AMENDMENTS TO SENATE BILL NO. 780Sponsor: SENATOR BOSCOLAPrinter's No. 837Amend Bill, page 2, line 17, by striking out "public or"Amend Bill, page 3, lines 4 through 6, by striking out all of said linesAmend Bill, page 3, lines 23 through 28, by striking out all of lines 23 through 27 and "(4)" in line 28 and inserting (3)Amend Bill, page 4, line 4, by striking out "(5)" and inserting (4)Amend Bill, page 4, lines 23 through 30; page 5, lines 1 through 5; by striking out all of said lines on said pages and inserting (e) Private cause of action.--An interested person may:(1) seek declaratory or injunctive relief and actual damages in an appropriate court against a property owner for a violation of this chapter;(2) seek declaratory judgment that an encampment constitutes a public nuisance; or(3) seek to enforce by mandamus a duty of a municipality under this chapter.2025/90DMS/SB0780A01351 - 1 -1234567891011121314151617181920 See A01351 in the context of SB780
