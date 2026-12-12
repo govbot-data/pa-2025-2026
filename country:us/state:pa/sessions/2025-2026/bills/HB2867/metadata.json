@@ -108,7 +108,8 @@
     "division_id": "ocd-division/country:us/state:pa"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-05T17:14:39.277156Z",
-    "logs_latest_update": "2026-11-28T13:51:45Z"
+    "text_extraction_latest_update": "2026-12-12T17:50:37.415254Z",
+    "logs_latest_update": "2026-11-28T13:51:45Z",
+    "text_extraction_from_logs_update": "2026-11-28T13:51:45Z"
   }
 }
