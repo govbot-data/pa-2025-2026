@@ -1,0 +1,10 @@
+Title: Amendment 1038 to House Bill 1364 P.N. 1556, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01038
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1038 to House Bill 1364 P.N. 1556, Regular Session 2025-2026 H1364B1556A01038 DMS:AAS 06/10/25 #90 A01038AMENDMENTS TO HOUSE BILL NO. 1364Sponsor: REPRESENTATIVE HEFFLEYPrinter's No. 1556Amend Bill, page 1, line 2, by inserting after "increases"; and prohibiting deposits from the Pennsylvania Turnpike CommissionAmend Bill, page 2, by inserting between lines 14 and 15Section 5. Deposits from Turnpike prohibited.Notwithstanding 74 Pa.C.S. § 1506(b)(1)(iii) (relating to fund) and 75 Pa.C.S. Ch. 89 (relating to Pennsylvania Turnpike), the Pennsylvania Turnpike Commission may not make annual payments or contributions to the Department of Transportation for deposit into the Public Transportation Trust Fund. Amounts previously required to be deposited into the Public Transportation Trust Fund under 74 Pa.C.S. § 1506(b)(1)(iii) and 75 Pa.C.S. Ch. 89 prior to the effective date of this section shall be used annually after the effective date of this section by the Pennsylvania Turnpike Commission for the payment of outstanding debt incurred by the Pennsylvania Turnpike Commission in order to reduce debt service costs of the Pennsylvania Turnpike Commission.Amend Bill, page 2, line 15, by striking out "5" and inserting 62025/90DMS/HB1364A01038 - 1 -123456789101112131415161718192021 See A01038 in the context of HB1364

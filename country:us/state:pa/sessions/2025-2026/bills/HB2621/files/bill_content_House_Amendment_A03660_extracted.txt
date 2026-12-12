@@ -1,0 +1,10 @@
+Title: Amendment 3660 to House Bill 2621 P.N. 3561, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03660
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3660 to House Bill 2621 P.N. 3561, Regular Session 2025-2026 H2621B3561A03660 MAB:EJH 06/16/26 #90 A03660AMENDMENTS TO HOUSE BILL NO. 2621Sponsor: REPRESENTATIVE SHUSTERMANPrinter's No. 3561Amend Bill, page 1, line 23, by striking out "providing for Pregnancy Risk Assessment Monitoring System" and inserting establishing the Pennsylvania Maternal and Infant Outcome Measures Survey ProgramAmend Bill, page 2, lines 1 and 2, by striking out "Pregnancy Risk Assessment Monitoring System.-- (a) The Pregnancy Risk Assessment Monitoring System" and inserting Survey to Assess Maternal and Infant Outcome Measures.--The Pennsylvania Maternal and Infant Outcome Measures Survey ProgramAmend Bill, page 2, line 10, by inserting after "preconception", pregnancyAmend Bill, page 2, line 15, by striking out "to fulfill the requirements" and inserting for the purposesAmend Bill, page 2, line 19, by inserting after "section." The Department of Health may publish de-identified survey data and use de-identified survey data in public reports and may permit the use of de-identified survey data for research purposes.2026/90MAB/HB2621A03660 - 1 -1234567891011121314151617181920 See A03660 in the context of HB2621

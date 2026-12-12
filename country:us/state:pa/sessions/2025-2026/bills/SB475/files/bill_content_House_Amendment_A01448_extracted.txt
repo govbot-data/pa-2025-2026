@@ -1,0 +1,10 @@
+Title: Amendment 1448 to Senate Bill 475 P.N. 0430, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01448
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1448 to Senate Bill 475 P.N. 0430, Regular Session 2025-2026 S0475B0430A01448 DMS:EJH 07/01/25 #90 A01448AMENDMENTS TO SENATE BILL NO. 475Sponsor: REPRESENTATIVE KUTZPrinter's No. 430Amend Bill, page 1, line 16, by inserting a bracket before "and"Amend Bill, page 1, line 16, by inserting after "and"],Amend Bill, page 1, line 16, by inserting after "courts" and habitual offenders courtsAmend Bill, page 3, by inserting between lines 23 and 24(g) Definitions.--As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:"Habitual offender." An individual who has been convicted of at least three separate felony offenses, on separate occasions, within the past 10 years under the laws of this Commonwealth or another jurisdiction."Habitual offenders court." A treatment court designed for habitual offenders that prioritizes victim and community safety, promotes accountability through structured judicial oversight, deters future criminal conduct and provides intensive rehabilitation services aimed at addressing violent tendencies and underlying behavioral issues."Separate occasions." Different times at which offenses were committed, and not as part of the same criminal episode, provided that juvenile adjudications may not be counted unless the offense would have constituted an offense graded as a felony if committed by an adult and the offender was at least 14 years of age at the time of the offense.2025/90DMS/SB0475A01448 - 1 -1234567891011121314151617181920212223242526 See A01448 in the context of SB475
