@@ -1,0 +1,10 @@
+Title: Amendment 3514 to House Bill 1262 P.N. 3192, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03514
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3514 to House Bill 1262 P.N. 3192, Regular Session 2025-2026 H1262B3192A03514 MAB:JMT 06/08/26 #90 A03514AMENDMENTS TO HOUSE BILL NO. 1262Sponsor: REPRESENTATIVE PUGHPrinter's No. 3192Amend Bill, page 11, lines 15 and 16, by striking out "The maximum penalty for late reports or statements is five hundred dollars ($500) for each required filing." and inserting In addition to any other penalty imposed under this subsection, the penalty for each report or statement that is not filed by the Friday preceding an election day shall be five thousand dollars ($5,000).2026/90MAB/HB1262A03514 - 1 -1234567 See A03514 in the context of HB1262

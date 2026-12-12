@@ -1,0 +1,10 @@
+Title: Amendment 115 to House Resolution 64 P.N. 0542, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00115
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 115 to House Resolution 64 P.N. 0542, Regular Session 2025-2026 H0064R0542A00115 AJB:JMT 03/14/25 #90 A00115AMENDMENTS TO HOUSE RESOLUTION NO. 64Sponsor: REPRESENTATIVE WATROPrinter's No. 542Amend Resolution, page 1, line 11, by striking out "more than 245,000" and inserting nearly 240,000Amend Resolution, page 1, line 15, by striking out "Forty-two" and inserting Forty-sixAmend Resolution, page 2, line 16, by striking out "2,170" and inserting more than 2,000Amend Resolution, page 2, line 17, by striking out "$9" and inserting $14Amend Resolution, page 2, line 18, by striking out "87,000" and inserting 89,0002025/90AJB/HR0064A00115 - 1 -123456789101112131415 See A00115 in the context of HR64

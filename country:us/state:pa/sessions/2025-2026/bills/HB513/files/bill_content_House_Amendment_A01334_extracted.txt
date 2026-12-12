@@ -1,0 +1,10 @@
+Title: Amendment 1334 to House Bill 513 P.N. 0495, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01334
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1334 to House Bill 513 P.N. 0495, Regular Session 2025-2026 H0513B0495A01334 NAD:JMT 06/25/25 #90 A01334AMENDMENTS TO HOUSE BILL NO. 513Sponsor: REPRESENTATIVE STAATSPrinter's No. 495Amend Bill, page 1, line 14, by inserting after "horizontal" and verticalAmend Bill, page 2, lines 3 through 7, by striking out "The defining parameters may be requested to be changed" in line 3 and all of lines 4 through 7Amend Bill, page 2, lines 26 and 27, by striking out all of said lines and inserting The Pennsylvania State Plane Coordinate System, contingent upon zoning provided in the published National Spatial Reference System by the National Geodetic Survey or its successors, may consist of:Amend Bill, page 2, line 28, by inserting after "zone" layerAmend Bill, page 2, line 30, by striking out "set" and inserting layerAmend Bill, page 4, lines 25 through 30, by striking out all of said linesAmend Bill, page 5, line 1, by striking out "9" and inserting 8Amend Bill, page 5, line 5, by striking out "10" and inserting 9Amend Bill, page 5, lines 11 through 17, by striking out all 2025/90NAD/HB0513A01334 - 1 -123456789101112131415161718192021222324 of said lines and inserting Section 10. Effective date.This act shall take effect in 30 days.2025/90NAD/HB0513A01334 - 2 -123 See A01334 in the context of HB513

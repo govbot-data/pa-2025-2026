@@ -1,0 +1,10 @@
+Title: Amendment 3495 to House Bill 1262 P.N. 3192, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03495
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3495 to House Bill 1262 P.N. 3192, Regular Session 2025-2026 H1262B3192A03495 MAB:CMH 06/08/26 #90 A03495AMENDMENTS TO HOUSE BILL NO. 1262Sponsor: REPRESENTATIVE ROAEPrinter's No. 3192Amend Bill, page 9, by inserting between lines 27 and 28(d) A candidate or political committee may, by the certification of the principal or treasurer of the political committee to the Secretary of the Commonwealth, claim an inability to file electronically due to any outage, unreliability or deficiency in the local Internet connection of the principal or treasurer. The Secretary of the Commonwealth shall provide for a method of paper filing for any such candidate or political committee that has claimed such an inability to file electronically. For cause shown, the Secretary of the Commonwealth shall waive late filing fees for reports or statements filed after the deadline but which are the subject of certification as prescribed by this subsection.Amend Bill, page 9, line 28, by striking out "(d)" and inserting (e)2026/90MAB/HB1262A03495 - 1 -12345678910111213141516 See A03495 in the context of HB1262

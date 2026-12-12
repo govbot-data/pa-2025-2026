@@ -1,0 +1,10 @@
+Title: Amendment 3549 to House Bill 1262 P.N. 3192, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03549
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3549 to House Bill 1262 P.N. 3192, Regular Session 2025-2026 CORRECTIVE REPRINT TO A03522H1262B3192A03549 NAD:CMH 06/09/26 #90 A03549AMENDMENTS TO HOUSE BILL NO. 1262Sponsor: REPRESENTATIVE MIHALEKPrinter's No. 3192Amend Bill, page 1, line 27, by inserting after "amended" where it occurs the first time, subsection (b) is amended by adding a clauseAmend Bill, page 2, by inserting between lines 13 and 14(b) Each report shall include the following information:* * *(5.1) Any unpaid civil or criminal fines, fees, penalties, forfeitures, judgments or other money owed to the Commonwealth or another party in a civil or criminal proceeding.2026/90NAD/HB1262A03549 - 1 -123456789 See A03549 in the context of HB1262

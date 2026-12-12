@@ -1,0 +1,10 @@
+Title: Amendment 2319 to Senate Bill 571 P.N. 0581, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02319
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2319 to Senate Bill 571 P.N. 0581, Regular Session 2025-2026 S0571B0581A02319 AJB:AAS 01/22/26 #90 A02319AMENDMENTS TO SENATE BILL NO. 571Sponsor: SENATOR STEFANOPrinter's No. 581Amend Bill, page 32, by inserting between lines 29 and 30(c) Implementation.--The State Board of Occupational Therapy Education and Licensure shall have the following duties:(1) Promulgate any temporary regulations necessary to implement the compact under 63 Pa.C.S. § 3120 (relating to temporary rulemaking authority) within 180 days after the compact becomes effective and operative for this State under subsection (a).(2) Accept applications for a compact privilege and issue compact privileges under the compact within 180 days after the compact becomes effective and operative for this State under subsection (a).Amend Bill, page 33, line 10, by striking out "in 60 days" and inserting immediately2026/90AJB/SB0571A02319 - 1 -123456789101112131415 See A02319 in the context of SB571

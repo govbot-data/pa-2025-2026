@@ -1,0 +1,10 @@
+Title: Amendment 2827 to House Bill 1262 P.N. 1405, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02827
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2827 to House Bill 1262 P.N. 1405, Regular Session 2025-2026 H1262B1405A02827 MSP:CDM 04/06/26 #90 A02827AMENDMENTS TO HOUSE BILL NO. 1262Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 1405Amend Bill, page 5, lines 9 through 16, by striking out all of said lines and inserting (3) "Nonprofit organization" means an organization that is:(i) qualified by the Internal Revenue Service as meeting the requirements of 26 U.S.C. § 501(c)(3) (relating to exemption from tax on corporations, certain trusts, etc.);(ii) organized under the laws of this Commonwealth; and(iii) not affiliated with a candidate or the chairman or treasurer of a political committee, including a family member of the candidate, chairman or treasurer.2026/90MSP/HB1262A02827 - 1 -12345678910 See A02827 in the context of HB1262

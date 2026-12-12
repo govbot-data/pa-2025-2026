@@ -1,0 +1,10 @@
+Title: Amendment 3220 to House Bill 2186 P.N. 3173, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03220
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3220 to House Bill 2186 P.N. 3173, Regular Session 2025-2026 H2186B3173A03220 AJB:JMT 05/05/26 #90 A03220AMENDMENTS TO HOUSE BILL NO. 2186Sponsor: REPRESENTATIVE INGLISPrinter's No. 3173Amend Bill, page 3, line 6, by striking out "An accessory dwelling unit" and inserting One accessory dwelling unit per lot or parcelAmend Bill, page 7, by inserting between lines 28 and 29(14) A municipality may prohibit an accessory dwelling unit from being rented for a period of less than 30 consecutive days.2026/90AJB/HB2186A03220 - 1 -1234567 See A03220 in the context of HB2186

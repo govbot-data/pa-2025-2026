@@ -1,0 +1,10 @@
+Title: Amendment 2659 to Senate Bill 128 P.N. 0077, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02659
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2659 to Senate Bill 128 P.N. 0077, Regular Session 2025-2026 S0128B0077A02659 DMS:CMH 03/20/26 #90 A02659AMENDMENTS TO SENATE BILL NO. 128Sponsor: SENATOR CULVERPrinter's No. 77Amend Bill, page 1, line 13, by striking out "2025-2026" and inserting 2027-20282026/90DMS/SB0128A02659 - 1 -123 See A02659 in the context of SB128

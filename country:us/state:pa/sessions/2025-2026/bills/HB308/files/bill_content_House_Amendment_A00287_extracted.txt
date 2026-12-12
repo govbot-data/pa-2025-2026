@@ -1,0 +1,10 @@
+Title: Amendment 287 to House Bill 308 P.N. 0261, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00287
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 287 to House Bill 308 P.N. 0261, Regular Session 2025-2026 H0308B0261A00287 SFR:CMH 04/03/25 #90 A00287AMENDMENTS TO HOUSE BILL NO. 308Sponsor: REPRESENTATIVE DAWKINSPrinter's No. 261Amend Bill, page 8, line 9, by inserting after "health)" that exist as of the effective date of this subsection and are consistent with the provisions and purpose of this actAmend Bill, page 8, line 14, by inserting after "15" that exist as of the effective date of this subsection, so long as the changes provided by the secretary are consistent with the provisions and purpose of this act2025/90SFR/HB0308A00287 - 1 -1234567 See A00287 in the context of HB308
