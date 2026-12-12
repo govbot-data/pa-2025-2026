@@ -1,0 +1,10 @@
+Title: Amendment 1687 to Senate Bill 992 P.N. 1144, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01687
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1687 to Senate Bill 992 P.N. 1144, Regular Session 2025-2026 S0992B1144A01687 AJB:JMT 09/09/25 #90 A01687AMENDMENTS TO SENATE BILL NO. 992Sponsor: SENATOR STEFANOPrinter's No. 1144Amend Bill, page 16, line 5, by striking out "on a weekday."2025/90AJB/SB0992A01687 - 1 -1 See A01687 in the context of SB992

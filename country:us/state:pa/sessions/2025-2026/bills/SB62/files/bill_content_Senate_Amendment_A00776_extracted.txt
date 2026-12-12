@@ -1,0 +1,10 @@
+Title: Amendment 776 to Senate Bill 62 P.N. 0023, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00776
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 776 to Senate Bill 62 P.N. 0023, Regular Session 2025-2026 S0062B0023A00776 MAB:EJH 05/29/25 #90 A00776AMENDMENTS TO SENATE BILL NO. 62Sponsor: SENATOR PICOZZIPrinter's No. 23Amend Bill, page 2, line 3, by striking out "; and making an interfund transfer"Amend Bill, page 5, line 11, by striking out "(d)" and inserting (c)Amend Bill, page 5, lines 17 through 19, by striking out all of lines 17 and 18 and "(d)" in line 19 and inserting (c)Amend Bill, page 5, line 23, by striking out "(e)" and inserting (d)2025/90MAB/SB0062A00776 - 1 -1234567891011 See A00776 in the context of SB62

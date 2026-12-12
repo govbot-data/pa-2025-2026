@@ -1,0 +1,10 @@
+Title: Amendment 1126 to House Bill 1095 P.N. 1190, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01126
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1126 to House Bill 1095 P.N. 1190, Regular Session 2025-2026 H1095B1190A01126 SFR:JMT 06/16/25 #90 A01126AMENDMENTS TO HOUSE BILL NO. 1095Sponsor: REPRESENTATIVE ROSSIPrinter's No. 1190Amend Bill, page 3, line 30, by striking out "all"Amend Bill, page 3, line 30, by inserting after "cases" arising from a tenant's inability to pay rent2025/90SFR/HB1095A01126 - 1 -123 See A01126 in the context of HB1095

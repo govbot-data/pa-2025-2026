@@ -1,0 +1,10 @@
+Title: Amendment 1011 to House Resolution 253 P.N. 1853, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01011
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1011 to House Resolution 253 P.N. 1853, Regular Session 2025-2026 H0253R1853A01011 MSP:JSL 06/09/25 #90 A01011AMENDMENTS TO HOUSE RESOLUTION NO. 253Sponsor: REPRESENTATIVE HEFFLEYPrinter's No. 1853Amend Resolution, page 4, line 2, by striking out the semicolon after "Association" and inserting .(25) A representative from the insurance industry who offers health insurance policies in this Commonwealth.(26) A representative from a Behavioral Health Medicaid Managed Care Organization in this Commonwealth;2025/90MSP/HR0253A01011 - 1 -1234567 See A01011 in the context of HR253

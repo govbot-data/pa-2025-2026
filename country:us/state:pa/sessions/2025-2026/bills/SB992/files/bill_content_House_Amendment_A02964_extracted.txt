@@ -1,0 +1,10 @@
+Title: Amendment 2964 to Senate Bill 992 P.N. 1286, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02964
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2964 to Senate Bill 992 P.N. 1286, Regular Session 2025-2026 S0992B1286A02964 MAB:EJH 04/17/26 #90 A02964AMENDMENTS TO SENATE BILL NO. 992Sponsor: REPRESENTATIVE BURGOSPrinter's No. 1286Amend Bill, page 8, line 24, by striking out "telephone solicitation call or message." and inserting telephone [call.] solicitation.Amend Bill, page 15, by inserting between lines 24 and 25(13) A person or business who is not engaged in telemarketing because the calls or messages initiated by the person or business do not meet the requirements of telephone solicitation.Amend Bill, page 16, line 1, by inserting a bracket before "Conducting"Amend Bill, page 16, line 1, by striking out the bracket before "after"Amend Bill, page 16, line 2, by striking out "or otherwise initiating" and inserting InitiatingAmend Bill, page 16, line 14, by inserting after "telemarketer." For telephone solicitation text messages, the person may state the intent to stop receiving telephone solicitation text messages by responding "stop," "quit," "end," "revoke," "opt out," "cancel" or "unsubscribe" in reply to an incoming text.Amend Bill, page 18, lines 4 and 5, by striking out "or message"Amend Bill, page 18, line 14, by striking out "or messages"2026/90MAB/SB0992A02964 - 1 -12345678910111213141516171819202122232425 See A02964 in the context of SB992

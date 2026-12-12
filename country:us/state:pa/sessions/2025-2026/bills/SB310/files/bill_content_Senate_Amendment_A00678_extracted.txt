@@ -1,0 +1,10 @@
+Title: Amendment 678 to Senate Bill 310 P.N. 0753, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00678
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 678 to Senate Bill 310 P.N. 0753, Regular Session 2025-2026 S0310B0753A00678 NAD:CMH 05/10/25 #90 A00678AMENDMENTS TO SENATE BILL NO. 310Sponsor: SENATOR PITTMANPrinter's No. 753Amend Bill, page 3, lines 22 through 24, by striking out all of said lines2025/90NAD/SB0310A00678 - 1 -12 See A00678 in the context of SB310

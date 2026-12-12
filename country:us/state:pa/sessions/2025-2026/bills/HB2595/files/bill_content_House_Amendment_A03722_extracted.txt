@@ -1,0 +1,10 @@
+Title: Amendment 3722 to House Bill 2595 P.N. 3507, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03722
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3722 to House Bill 2595 P.N. 3507, Regular Session 2025-2026 H2595B3507A03722 NAD:CMH 06/16/26 #90 A03722AMENDMENTS TO HOUSE BILL NO. 2595Sponsor: REPRESENTATIVE CAUSERPrinter's No. 3507Amend Bill, page 2, line 8, by striking out "15" and inserting 90Amend Bill, page 2, line 10, by striking out "60" and inserting 902026/90NAD/HB2595A03722 - 1 -123456 See A03722 in the context of HB2595

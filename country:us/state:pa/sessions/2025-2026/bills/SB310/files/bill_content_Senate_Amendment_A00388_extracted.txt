@@ -1,0 +1,10 @@
+Title: Amendment 388 to Senate Bill 310 P.N. 0206, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00388
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 388 to Senate Bill 310 P.N. 0206, Regular Session 2025-2026 S0310B0206A00388 DMS:EJH 04/22/25 #90 A00388AMENDMENTS TO SENATE BILL NO. 310Sponsor: SENATOR CULVERPrinter's No. 206Amend Bill, page 2, line 20, by striking out the period after "FAFSA" and inserting , provided the agency has access to the information.2025/90DMS/SB0310A00388 - 1 -123 See A00388 in the context of SB310

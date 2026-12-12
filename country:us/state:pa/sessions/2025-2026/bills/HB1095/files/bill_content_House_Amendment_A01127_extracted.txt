@@ -1,0 +1,10 @@
+Title: Amendment 1127 to House Bill 1095 P.N. 1190, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01127
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1127 to House Bill 1095 P.N. 1190, Regular Session 2025-2026 H1095B1190A01127 SFR:JMT 06/16/25 #90 A01127AMENDMENTS TO HOUSE BILL NO. 1095Sponsor: REPRESENTATIVE SHAFFERPrinter's No. 1190Amend Bill, page 3, line 29, by inserting after "to" subsection (d) andAmend Bill, page 4, by inserting between lines 2 and 3(d) Ineligibility of subsequent eviction files to be placed under limited access.--A tenant may only have one eviction file placed under limited access. Any subsequent eviction cases arising after a tenant's initial eviction case are not eligible for limited access under subsection (c).Amend Bill, page 4, line 3, by striking out "(d)" and inserting (e)2025/90SFR/HB1095A01127 - 1 -1234567891011 See A01127 in the context of HB1095

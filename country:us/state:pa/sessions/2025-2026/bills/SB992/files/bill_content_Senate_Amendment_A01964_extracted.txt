@@ -1,0 +1,10 @@
+Title: Amendment 1964 to Senate Bill 992 P.N. 1159, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01964
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1964 to Senate Bill 992 P.N. 1159, Regular Session 2025-2026 S0992B1159A01964 AJB:CMH 10/23/25 #90 A01964AMENDMENTS TO SENATE BILL NO. 992Sponsor: SENATOR BROOKSPrinter's No. 1159Amend Bill, page 2, line 30, by striking out "specific and individual"Amend Bill, page 3, line 14, by striking out "and dated"2025/90AJB/SB0992A01964 - 1 -123 See A01964 in the context of SB992

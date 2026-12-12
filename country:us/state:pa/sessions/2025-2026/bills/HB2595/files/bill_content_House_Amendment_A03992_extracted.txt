@@ -1,0 +1,10 @@
+Title: Amendment 3992 to House Bill 2595 P.N. 3631, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03992
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3992 to House Bill 2595 P.N. 3631, Regular Session 2025-2026 H2595B3631A03992 MAB:JMT 06/26/26 #90 A03992AMENDMENTS TO HOUSE BILL NO. 2595Sponsor: REPRESENTATIVE KAILPrinter's No. 3631Amend Bill, page 2, by inserting between lines 29 and 30(e) Additional timelines.--Any permit applications submitted to the department required for the construction or operation of a reliable, baseload energy generating facility after the effective date of this subsection shall be reviewed, and a decision rendered by the department within the same time frame of 90 days that an electric distribution company must complete an interconnection study under subsection (b). If a permit decision is not rendered within that time frame, the permit application shall be deemed approved.Amend Bill, page 2, line 30, by striking out "(c) (E) " and inserting (f) Amend Bill, page 3, line 3, by striking out "(F)" and inserting (g) 2026/90MAB/HB2595A03992 - 1 -12345678910111213141516 See A03992 in the context of HB2595

@@ -1,0 +1,10 @@
+Title: Amendment 411 to House Bill 980 P.N. 1070, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00411
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 411 to House Bill 980 P.N. 1070, Regular Session 2025-2026 H0980B1070A00411 LKK:JMT 04/24/25 #90 A00411AMENDMENTS TO HOUSE BILL NO. 980Sponsor: REPRESENTATIVE VENKATPrinter's No. 1070Amend Bill, page 2, lines 10 and 11, by striking out all of said linesAmend Bill, page 2, line 27, by inserting a bracket before "of"Amend Bill, page 2, line 27, by inserting after "members"] member of the boardAmend Bill, page 2, line 28, by inserting a bracket before "becomes"Amend Bill, page 2, line 28, by inserting after "becomes"] become2025/90LKK/HB0980A00411 - 1 -12345678910 See A00411 in the context of HB980
