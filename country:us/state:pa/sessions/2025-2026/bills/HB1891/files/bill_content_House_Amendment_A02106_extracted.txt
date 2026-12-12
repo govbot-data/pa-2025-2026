@@ -1,0 +1,10 @@
+Title: Amendment 2106 to House Bill 1891 P.N. 2356, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02106
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2106 to House Bill 1891 P.N. 2356, Regular Session 2025-2026 H1891B2356A02106 NAD:JMT 11/07/25 #90 A02106AMENDMENTS TO HOUSE BILL NO. 1891Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 2356Amend Bill, page 1, line 8, by striking out "a subsection" and inserting subsectionsAmend Bill, page 7, by inserting between lines 4 and 5(l) Construction.--Nothing in this section shall be construed to allow a government or law enforcement agency or an agent of a government or law enforcement agency to create, maintain or operate a registry of firearm ownership within this Commonwealth.2025/90NAD/HB1891A02106 - 1 -123456789 See A02106 in the context of HB1891

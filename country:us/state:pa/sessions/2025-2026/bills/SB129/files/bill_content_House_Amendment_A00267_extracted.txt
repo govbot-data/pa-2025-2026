@@ -1,0 +1,10 @@
+Title: Amendment 267 to Senate Bill 129 P.N. 0078, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00267
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 267 to Senate Bill 129 P.N. 0078, Regular Session 2025-2026 S0129B0078A00267 NAD:EJH 03/31/25 #90 A00267AMENDMENTS TO SENATE BILL NO. 129Sponsor: REPRESENTATIVE SOLOMONPrinter's No. 78Amend Bill, page 3, line 13, by striking out the bracket before "Six"Amend Bill, page 3, line 13, by striking out "] Eight"2025/90NAD/SB0129A00267 - 1 -123 See A00267 in the context of SB129

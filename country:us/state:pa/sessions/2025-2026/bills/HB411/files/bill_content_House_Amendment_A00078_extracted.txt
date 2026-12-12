@@ -1,0 +1,10 @@
+Title: Amendment 78 to House Bill 411 P.N. 0383, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00078
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 78 to House Bill 411 P.N. 0383, Regular Session 2025-2026 H0411B0383A00078 MSP:JSL 02/19/25 #90 A00078AMENDMENTS TO HOUSE BILL NO. 411Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 383Amend Bill, page 3, line 30; page 4, line 1; by striking out "either Class T-D, Class D-4 or Class" in line 30 on page 3 and all of line 1 on page 4 and inserting Class T-D service;(iii.1) who is not a multiple service member with Class D-4 or Class AA service credited in the State Employees' Retirement System; andAmend Bill, page 6, lines 8 through 11, by striking out "in equal" in line 8 and all of lines 9 through 11 and inserting as provided in section 5508(e)(2) (relating to actuarial cost method).Amend Bill, page 6, line 19, by striking out "Class T-D,"Amend Bill, page 6, line 20, by striking out "and" and inserting (iii.1) who is not a multiple service member with Class T-D service credited in the Public School Employees' Retirement System; and2025/90MSP/HB0411A00078 - 1 -1234567891011121314151617 See A00078 in the context of HB411
