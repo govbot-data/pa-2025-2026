@@ -1,0 +1,10 @@
+Title: Amendment 3454 to House Bill 497 P.N. 0486, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03454
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3454 to House Bill 497 P.N. 0486, Regular Session 2025-2026 H0497B0486A03454 MSP:EJH 06/03/26 #90 A03454AMENDMENTS TO HOUSE BILL NO. 497Sponsor: REPRESENTATIVE MARCELLPrinter's No. 486Amend Bill, page 3, line 21, by inserting after "country", including Hamas or HezbollahAmend Bill, page 3, line 29, by striking out "or"Amend Bill, page 4, line 4, by striking out the period after "shares" and inserting ;(vi) an individual who is engaged in a boycott to blacklist, divest from or otherwise refuse to deal with a person or an entity because the person or entity is based in, invests, does business in or otherwise supports Israel; or(vii) a person or entity associated with or providing material support to Hamas or Hezbollah.2026/90MSP/HB0497A03454 - 1 -12345678910111213 See A03454 in the context of HB497

@@ -1,0 +1,10 @@
+Title: Amendment 3111 to House Bill 2076 P.N. 3176, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03111
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3111 to House Bill 2076 P.N. 3176, Regular Session 2025-2026 H2076B3176A03111 PWK:JMT 04/28/26 #90 A03111AMENDMENTS TO HOUSE BILL NO. 2076Sponsor: REPRESENTATIVE KEPHARTPrinter's No. 3176Amend Bill, page 21, lines 22 through 24, by striking out all of said lines and inserting (a) Notice.--Upon submission of a permit application, a well operator shall provide notice of application to the surface property interest owners within 1,500 feet of the well bore and submit a copy of the notice to the department. If, upon receipt of the notice, the surface property interest owners express an objection to the department to the design of the geothermal energy project based on the potential adverse effect to a commercially valuable mineral, including the coal or oil and gas estate, the well operator shall address the objection to the satisfaction of the department.2026/90PWK/HB2076A03111 - 1 -123456789101112 See A03111 in the context of HB2076

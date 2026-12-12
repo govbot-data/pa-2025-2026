@@ -1,0 +1,10 @@
+Title: Amendment 1901 to House Bill 1604 P.N. 1920, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01901
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1901 to House Bill 1604 P.N. 1920, Regular Session 2025-2026 H1604B1920A01901 DMS:AAS 10/14/25 #90 A01901AMENDMENTS TO HOUSE BILL NO. 1604Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 1920Amend Bill, page 1, line 9, by striking out "Requirement.--An officer" and inserting Requirement.--(1) An officer in a law enforcement agencyAmend Bill, page 1, by inserting between lines 12 and 13(2) The firearms training under paragraph (1) shall include virtual or physical simulation trainings which are designed to provide opportunities for skill development in live action situations to prepare officers for active events that may require the use of force.(b) Simulation training.--The commission shall make available simulation training, conducted by a certified law enforcement firearms instructor, for use by a law enforcement agency at least two times per year, subject to the availability of facilities capable of providing simulation training.Amend Bill, page 1, line 13, by striking out "(b)" and inserting (c)Amend Bill, page 2, line 5, by striking out "(c)" and inserting (d)Amend Bill, page 2, line 9, by striking out "(d)" and inserting (e)Amend Bill, page 2, line 16, by striking out "or county"Amend Bill, page 2, lines 20 through 22, by striking out " in a county of the second class A with a population" in line 20, 2025/90DMS/HB1604A01901 - 1 -123456789101112131415161718192021222324252627 all of line 21 and "decennial census" in line 22Amend Bill, page 2, by inserting between lines 22 and 23" Simulation training." A physical or virtual training simulator designed to provide realistic and immersive training scenarios for officers, including allowing for the ability to create custom scenarios using real-world data.2025/90DMS/HB1604A01901 - 2 -123456 See A01901 in the context of HB1604

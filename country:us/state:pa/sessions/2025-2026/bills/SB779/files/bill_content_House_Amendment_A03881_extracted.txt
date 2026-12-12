@@ -1,0 +1,10 @@
+Title: Amendment 3881 to Senate Bill 779 P.N. 1820, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03881
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3881 to Senate Bill 779 P.N. 1820, Regular Session 2025-2026 S0779B1820A03881 NES:CMH 06/24/26 #90 A03881AMENDMENTS TO SENATE BILL NO. 779Sponsor: REPRESENTATIVE DEASYPrinter's No. 1820Amend Bill, page 1, by inserting between lines 6 and 7Section 1. The General Assembly finds and declares the desire to promote safety, health and welfare for the residents of this Commonwealth by requiring proper standards and procedures for towing and recovery operations within this Commonwealth.Amend Bill, page 1, line 7, by striking out "1" and inserting 2Amend Bill, page 5, line 11, by striking out "2" and inserting 32026/90NES/SB0779A03881 - 1 -1234567891011 See A03881 in the context of SB779

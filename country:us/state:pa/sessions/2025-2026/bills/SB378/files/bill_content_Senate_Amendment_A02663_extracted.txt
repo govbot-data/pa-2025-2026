@@ -1,0 +1,10 @@
+Title: Amendment 2663 to Senate Bill 378 P.N. 0240, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02663
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2663 to Senate Bill 378 P.N. 0240, Regular Session 2025-2026 S0378B0240A02663 DMS:CMH 03/19/26 #90 A02663AMENDMENTS TO SENATE BILL NO. 378Sponsor: SENATOR CULVERPrinter's No. 240Amend Bill, page 4, lines 11 and 12, by striking out "An organized education provider, including a public school. " and inserting A public school district, charter school, regional charter school, cyber charter school, intermediate unit or area career and technical school.Amend Bill, page 22, lines 21 through 27, by striking out "as follows:" in line 21 and all of lines 22 through 27 and inserting in 180 days.2026/90DMS/SB0378A02663 - 1 -12345678910 See A02663 in the context of SB378

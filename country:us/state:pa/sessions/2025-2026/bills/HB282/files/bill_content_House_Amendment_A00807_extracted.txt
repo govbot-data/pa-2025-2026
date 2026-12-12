@@ -1,0 +1,10 @@
+Title: Amendment 807 to House Bill 282 P.N. 1594, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00807
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 807 to House Bill 282 P.N. 1594, Regular Session 2025-2026 H0282B1594A00807 NES:AAS 05/30/25 #90 A00807AMENDMENTS TO HOUSE BILL NO. 282Sponsor: REPRESENTATIVE STRUZZIPrinter's No. 1594Amend Bill, page 4, by inserting between lines 1 and 2(5) The department shall submit a report on the reentry program's performance to the General Assembly prior to seeking Federal approval to extend the reentry program under this subsection.2025/90NES/HB0282A00807 - 1 -12345 See A00807 in the context of HB282

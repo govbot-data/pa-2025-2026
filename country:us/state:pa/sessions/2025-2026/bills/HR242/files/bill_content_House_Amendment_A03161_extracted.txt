@@ -1,0 +1,10 @@
+Title: Amendment 3161 to House Resolution 242 P.N. 1789, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03161
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3161 to House Resolution 242 P.N. 1789, Regular Session 2025-2026 H0242R1789A03161 MSP:CMH 05/01/26 #90 A03161AMENDMENTS TO HOUSE RESOLUTION NO. 242Sponsor: REPRESENTATIVE GILLENPrinter's No. 1789Amend Resolution, page 1, before line 1, by striking out "CONCURRENT"Amend Resolution, page 1, line 1, by striking out "Commemorating June 6, 2025," and inserting Recognizing June 6, 2026,Amend Resolution, page 1, line 2, by striking out "2025" and inserting 2026Amend Resolution, page 1, line 2, by striking out "81st" and inserting 82ndAmend Resolution, page 2, lines 12 through 14, by striking out all of said lines and inserting RESOLVED, That the House of Representatives recognize June 6, 2026, as "D-Day" in Pennsylvania; and be it furtherAmend Resolution, page 2, line 15, by striking out "General Assembly" and inserting House of Representatives2026/90MSP/HR0242A03161 - 1 -123456789101112131415161718 See A03161 in the context of HR242
