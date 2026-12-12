@@ -1,0 +1,10 @@
+Title: Amendment 3260 to House Bill 2302 P.N. 3353, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03260
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3260 to House Bill 2302 P.N. 3353, Regular Session 2025-2026 H2302B3353A03260 MSP:CMH 05/06/26 #90 A03260AMENDMENTS TO HOUSE BILL NO. 2302Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 3353Amend Bill, page 1, line 14, by striking out "grandfathering for" and inserting legacyAmend Bill, page 15, line 18, by striking out "Grandfathering for" and inserting Legacy2026/90MSP/HB2302A03260 - 1 -123456 See A03260 in the context of HB2302

@@ -1,0 +1,10 @@
+Title: Amendment 4140 to House Bill 2639 P.N. 3608, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04140
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4140 to House Bill 2639 P.N. 3608, Regular Session 2025-2026 H2639B3608A04140 SFR:JMT 07/02/26 #90 A04140AMENDMENTS TO HOUSE BILL NO. 2639Sponsor: REPRESENTATIVE ROSSIPrinter's No. 3608Amend Bill, page 1, line 6, by striking out "5603(d)" and inserting 5603(a), (d)Amend Bill, page 1, by inserting between lines 8 and 9(a) Applications.--(1) An application for a grant under this chapter shall be submitted by an eligible applicant in the form and manner prescribed by the commission.(2) In the case of an applicant making security enhancements to a leased property, the application shall include a signed agreement between the applicant and the landlord that states that nothing in the agreement shall make the landlord responsible for reimbursing the applicant for security enhancements that are purchased through a grant awarded under this chapter and that includes an agreement that:(i) any security enhancements made to the leased property will remain after the lease is terminated; or(ii) the nonprofit organization will be responsible for returning the leased property to its original status should the nonprofit organization take any security enhancements at the termination of the lease.2026/90SFR/HB2639A04140 - 1 -12345678910111213141516171819202122 See A04140 in the context of HB2639

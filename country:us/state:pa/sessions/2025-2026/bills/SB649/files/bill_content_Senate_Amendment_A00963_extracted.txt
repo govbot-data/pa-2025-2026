@@ -1,0 +1,10 @@
+Title: Amendment 963 to Senate Bill 649 P.N. 0705, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00963
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 963 to Senate Bill 649 P.N. 0705, Regular Session 2025-2026 S0649B0705A00963 NES:CMH 06/07/25 #90 A00963AMENDMENTS TO SENATE BILL NO. 649Sponsor: SENATOR PENNYCUICKPrinter's No. 705Amend Bill, page 2, lines 8 through 10, by striking out "an instance of satire, parody, commentary, criticism" in line 8 and all of lines 9 and 10 and inserting a constitutionally protected activity;Amend Bill, page 2, line 12, by striking out the period after "duties" and inserting ;(3) a provider or developer of any technology used in the creation of a visual representation or audio recording; or(4) any information service, system or access software provider that provides or enables computer access by multiple users to a computer server, including specifically a service or system that provides access to the Internet.2025/90NES/SB0649A00963 - 1 -1234567891011121314 See A00963 in the context of SB649
