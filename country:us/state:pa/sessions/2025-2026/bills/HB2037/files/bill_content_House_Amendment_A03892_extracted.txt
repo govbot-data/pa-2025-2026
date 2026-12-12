@@ -1,0 +1,10 @@
+Title: Amendment 3892 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03892
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3892 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 H2037B3579A03892 MSP:JMT 06/23/26 #90 A03892AMENDMENTS TO HOUSE BILL NO. 2037Sponsor: REPRESENTATIVE MARCELLPrinter's No. 3579Amend Bill, page 2, lines 2 and 3, by striking out "a subsection" and inserting subsectionsAmend Bill, page 3, by inserting between lines 26 and 27(l) Use or donation of any digital asset.-- A public official may not direct, contribute or donate any digital asset to Hamas or Hezbollah, or to any other entity advocating against the existence, security or Jewish identity of the State of Israel.2026/90MSP/HB2037A03892 - 1 -12345678 See A03892 in the context of HB2037

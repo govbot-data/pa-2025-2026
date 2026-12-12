@@ -1,0 +1,10 @@
+Title: Amendment 3894 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03894
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3894 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 H2037B3579A03894 MSP:JMT 06/23/26 #90 A03894AMENDMENTS TO HOUSE BILL NO. 2037Sponsor: REPRESENTATIVE KRUPAPrinter's No. 3579Amend Bill, page 3, line 28, by striking out "a paragraph" and inserting paragraphsAmend Bill, page 4, by inserting between lines 6 and 7(12) The full details of all itineraries, including expenses incurred, for the use of any State-owned or State-leased aircraft on which a public official or public employee traveled.2026/90MSP/HB2037A03894 - 1 -12345678 See A03894 in the context of HB2037

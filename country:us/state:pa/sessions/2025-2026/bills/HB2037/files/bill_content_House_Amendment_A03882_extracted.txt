@@ -1,0 +1,10 @@
+Title: Amendment 3882 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03882
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3882 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 H2037B3579A03882 LKK:AAS 06/23/26 #90 A03882AMENDMENTS TO HOUSE BILL NO. 2037Sponsor: REPRESENTATIVE WAXMANPrinter's No. 3579Amend Bill, page 1, line 3, by striking out the comma after "definitions" and inserting andAmend Bill, page 1, lines 4 and 5, by striking out ", for statement of financial interests and for penalties"Amend Bill, page 3, by inserting between lines 26 and 27(7) For the purposes of this subsection, the term "public official" shall mean a member of the General Assembly, the Governor, the Lieutenant Governor, the Attorney General, the Auditor General, the State Treasurer or a secretary of an executive department of the Commonwealth.Amend Bill, page 3, lines 27 through 30; page 4, lines 1 through 22; by striking out all of said lines on said pagesAmend Bill, page 4, line 23, by striking out "5" and inserting 32026/90LKK/HB2037A03882 - 1 -12345678910111213141516 See A03882 in the context of HB2037

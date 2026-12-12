@@ -1,0 +1,10 @@
+Title: Amendment 780 to House Bill 1498 P.N. 1750, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00780
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 780 to House Bill 1498 P.N. 1750, Regular Session 2025-2026 H1498B1750A00780 PWK:JMT 05/29/25 #90 A00780AMENDMENTS TO HOUSE BILL NO. 1498Sponsor: REPRESENTATIVE MARKOSEKPrinter's No. 1750Amend Bill, page 1, line 14, by striking out all of said lineAmend Bill, page 4, lines 14 through 25, by striking out all of said linesAmend Bill, page 12, line 30, by striking out "21A28" and inserting 21A262025/90PWK/HB1498A00780 - 1 -123456 See A00780 in the context of HB1498

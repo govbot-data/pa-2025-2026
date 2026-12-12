@@ -1,0 +1,10 @@
+Title: Amendment 1774 to House Bill 880 P.N. 1193, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01774
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1774 to House Bill 880 P.N. 1193, Regular Session 2025-2026 H0880B1193A01774 AJB:JMT 09/29/25 #90 A01774AMENDMENTS TO HOUSE BILL NO. 880Sponsor: REPRESENTATIVE FRANKELPrinter's No. 1193Amend Bill, page 4, line 4, by inserting a bracket after "space."Amend Bill, page 4, line 7, by inserting a bracket before ""Night"Amend Bill, page 5, line 2, by inserting a bracket before ""Public"Amend Bill, page 5, line 4, by inserting a bracket after "meetings)."Amend Bill, page 5, line 6, by inserting after "vehicle", bus shelterAmend Bill, page 6, line 29, by striking out "] used at the"Amend Bill, page 6, line 30, by striking out the bracket before "child-care"Amend Bill, page 7, line 8, by inserting after "stop.]"currently providing Amend Bill, page 12, line 18, by striking out "parties exempt" and inserting services2025/90AJB/HB0880A01774 - 1 -123456789101112131415161718 See A01774 in the context of HB880

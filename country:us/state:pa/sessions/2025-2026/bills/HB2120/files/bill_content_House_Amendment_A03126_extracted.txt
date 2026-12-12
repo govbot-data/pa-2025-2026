@@ -1,0 +1,10 @@
+Title: Amendment 3126 to House Bill 2120 P.N. 3280, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03126
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3126 to House Bill 2120 P.N. 3280, Regular Session 2025-2026 H2120B3280A03126 AJB:JMT 04/29/26 #90 A03126AMENDMENTS TO HOUSE BILL NO. 2120Sponsor: REPRESENTATIVE KEPHARTPrinter's No. 3280Amend Bill, page 6, by inserting between lines 10 and 11(3) The term does not include a transaction executed contemporaneously with, and at the same closing as, a residential mortgage loan for the acquisition or refinancing of the residential property that is subject to the transaction if the residential mortgage loan is a qualified mortgage as defined in 12 CFR 1026.43(e) (relating to minimum standards for transactions secured by a dwelling) at the time of origination.2026/90AJB/HB2120A03126 - 1 -123456789 See A03126 in the context of HB2120

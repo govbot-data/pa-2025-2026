@@ -1,0 +1,10 @@
+Title: Amendment 835 to Senate Bill 468 P.N. 0422, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00835
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 835 to Senate Bill 468 P.N. 0422, Regular Session 2025-2026 S0468B0422A00835 PWK:CDM 06/02/25 #90 A00835AMENDMENTS TO SENATE BILL NO. 468Sponsor: SENATOR LANGERHOLCPrinter's No. 422Amend Bill, page 3, line 22, by striking out "Federal, State or local" and inserting applicable2025/90PWK/SB0468A00835 - 1 -123 See A00835 in the context of SB468

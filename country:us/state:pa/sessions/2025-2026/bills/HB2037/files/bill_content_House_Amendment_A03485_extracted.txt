@@ -1,0 +1,10 @@
+Title: Amendment 3485 to House Bill 2037 P.N. 2607, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03485
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3485 to House Bill 2037 P.N. 2607, Regular Session 2025-2026 H2037B2607A03485 MSP:CMH 06/09/26 #90 A03485AMENDMENTS TO HOUSE BILL NO. 2037Sponsor: REPRESENTATIVE WAXMANPrinter's No. 2607Amend Bill, page 2, by inserting between lines 29 and 30(3) For the purposes of this subsection, a public official or a member of the public official's immediate family shall be deemed to have a financial interest in a digital asset held directly or indirectly through a trust if the public official or member of the public official's immediate family:(i) is a trustee of the trust;(ii) is a beneficiary of the trust; (iii) possesses the authority to direct or influence investment decisions of the trust; or(iv) may receive a financial benefit or distribution attributable to the digital asset held by the trust.(4) Divestment under paragraph (2) shall not be satisfied by the transfer of a digital asset to a trust in which the public official or member of the public official's immediate family retains an interest described under paragraph (3).(5) Paragraphs (3) and (4) shall not apply to a qualified blind trust established and administered in a manner that prevents the public official or a member of the public official's immediate family from exercising control over, or obtaining knowledge of, specific investment holdings.(6) For the purposes of this subsection, the term "member of the public official's immediate family" shall mean a spouse, minor child or unemancipated child.2026/90MSP/HB2037A03485 - 1 -123456789101112131415161718192021222324252627 See A03485 in the context of HB2037

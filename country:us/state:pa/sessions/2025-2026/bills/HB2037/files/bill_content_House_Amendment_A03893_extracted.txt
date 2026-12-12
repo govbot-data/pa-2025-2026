@@ -1,0 +1,10 @@
+Title: Amendment 3893 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03893
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3893 to House Bill 2037 P.N. 3579, Regular Session 2025-2026 H2037B3579A03893 MSP:JMT 06/23/26 #90 A03893AMENDMENTS TO HOUSE BILL NO. 2037Sponsor: REPRESENTATIVE KRUPAPrinter's No. 3579Amend Bill, page 2, lines 2 and 3, by striking out "a subsection" and inserting subsectionsAmend Bill, page 3, by inserting between lines 26 and 27(l) Use of public funds for private residences.--A p ublic official or public employee may not utilize public funds for the improvement, maintenance or tangible physical protection of the public official's or public employee's private residence. The prohibition under this subsection shall apply regardless of whether the public official or public employee has any role in directing the use of public funds for such purposes.2026/90MSP/HB2037A03893 - 1 -1234567891011 See A03893 in the context of HB2037

@@ -1,0 +1,10 @@
+Title: Amendment 3291 to House Bill 2120 P.N. 3280, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03291
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3291 to House Bill 2120 P.N. 3280, Regular Session 2025-2026 H2120B3280A03291 NAD:EJH 05/12/26 #90 A03291AMENDMENTS TO HOUSE BILL NO. 2120Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 3280Amend Bill, page 6, lines 25 and 26, by striking out all of said linesAmend Bill, page 16, lines 14 and 15, by striking out "SECTION 3 " and inserting Article III 2026/90NAD/HB2120A03291 - 1 -12345 See A03291 in the context of HB2120
