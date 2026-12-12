@@ -1,0 +1,10 @@
+Title: Amendment 1594 to House Bill 1380 P.N. 1581, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01594
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1594 to House Bill 1380 P.N. 1581, Regular Session 2025-2026 H1380B1581A01594 NAD:CDM 08/01/25 #90 A01594AMENDMENTS TO HOUSE BILL NO. 1380Sponsor: REPRESENTATIVE STENDERPrinter's No. 1581Amend Bill, page 2, line 22, by inserting after "Commonwealth" by the department and any other entity and any information relating to controlled burns that has been shared with the departmentAmend Bill, page 2, line 25, by striking out "firefighters" and inserting the number of firefighters organized by or located in a forest district to beAmend Bill, page 2, lines 28 through 30, by striking out "A list of on-hand equipment for combating" in line 28 and all of lines 29 and 30 and inserting An aggregated list of equipment used in the performance of duties under this section to be submitted by each local forest district in the previous calendar year . 2025/90NAD/HB1380A01594 - 1 -12345678910111213141516 See A01594 in the context of HB1380

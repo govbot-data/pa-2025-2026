@@ -1,0 +1,10 @@
+Title: Amendment 3346 to House Bill 138 P.N. 2253, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03346
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3346 to House Bill 138 P.N. 2253, Regular Session 2025-2026 H0138B2253A03346 MAB:JMT 05/28/26 #90 A03346AMENDMENTS TO HOUSE BILL NO. 138Sponsor: REPRESENTATIVE McNEILLPrinter's No. 2253Amend Bill, page 2, line 3, by striking out all of said line and inserting (ii) unless parental rights are terminated under subsection (a)(9) or (10), parental incarceration.2026/90MAB/HB0138A03346 - 1 -1234 See A03346 in the context of HB138

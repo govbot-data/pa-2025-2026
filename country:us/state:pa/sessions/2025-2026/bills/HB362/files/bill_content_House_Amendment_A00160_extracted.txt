@@ -1,0 +1,10 @@
+Title: Amendment 160 to House Bill 362 P.N. 0375, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00160
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 160 to House Bill 362 P.N. 0375, Regular Session 2025-2026 H0362B0375A00160 AJB:JMT 03/18/25 #90 A00160AMENDMENTS TO HOUSE BILL NO. 362Sponsor: REPRESENTATIVE ROWEPrinter's No. 375Amend Bill, page 2, by inserting between lines 19 and 20(3) The authority shall ensure that no money is used to purchase solar panels or other parts that were manufactured using forced labor. As used in this paragraph, the term "forced labor" means all work or service which is exacted from a worker under the menace of a penalty for the nonperformance of the work or service and for which the worker does not offer the work or service voluntarily. The term includes forced or indentured child labor.2025/90AJB/HB0362A00160 - 1 -123456789 See A00160 in the context of HB362

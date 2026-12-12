@@ -1,0 +1,10 @@
+Title: Amendment 733 to House Resolution 60 P.N. 1115, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00733
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 733 to House Resolution 60 P.N. 1115, Regular Session 2025-2026 H0060R1115A00733 NAD:EJH 05/13/25 #90 A00733AMENDMENTS TO HOUSE RESOLUTION NO. 60Sponsor: REPRESENTATIVE HARKINSPrinter's No. 1115Amend Resolution, page 3, by inserting between lines 12 and 13WHEREAS, The Pennsylvania Race Horse Development and Gaming Act contains numerous provisions evidencing the intent of the General Assembly to protect against gambling problems and to prohibit licensed entities from further injuring residents of this Commonwealth suffering from gambling addiction through the licensed gaming operations; andAmend Resolution, page 4, lines 5 through 10, by striking out all of said lines and inserting RESOLVED, That the study include:(1) information regarding marketing strategies by sports betting and related interactive gambling licensees, such as promotions, in-game advertising, advertising during sports broadcasts and webcasts, as well as the usage of celebrities and animated spokespersons;(2) information on loan, bonus, incentive and VIP programs issued by the sports betting and related interactive gambling industry in this Commonwealth;(3) recommendations on methods to further regulate the sports betting and related interactive gambling industry, if needed, in order to reduce problem gambling behaviors and gambling debt; and(4) information regarding what protocol may be implemented for employee training in the sports betting and related interactive gambling industry with consideration of the impact of sustaining major losses and suffering from gambling addiction;and be it further2025/90NAD/HR0060A00733 - 1 -1234567891011121314151617181920212223242526272829 See A00733 in the context of HR60

@@ -1,0 +1,10 @@
+Title: Amendment 19 to Senate Bill 184 P.N. 0124, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00019
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 19 to Senate Bill 184 P.N. 0124, Regular Session 2025-2026 S0184B0124A00019 AJB:CMH 01/27/25 #90 A00019AMENDMENTS TO SENATE BILL NO. 184Sponsor: SENATOR STEFANOPrinter's No. 124Amend Bill, page 1, lines 13 through 15, by striking out all of said lines and inserting Section 1. Section 13.6(a) introductory paragraph and (c) of the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, are amended to read:Amend Bill, page 2, by inserting between lines 1 and 2(c) Duration.--An exemption under subsection (a) shall be valid for the following duration:(1) An exemption under subsection (a)(1) shall remain in force while the physician is traveling with the sports team but shall be no longer than [ten] 45 days in duration per sporting event. [A maximum of 20 additional days per sporting event may be granted upon prior request to the board by the physician but may not exceed 30 days total.] The exemption may not exceed 45 days unless granted upon prior request to the board by the physician.(2) An exemption under subsection (a)(2) shall remain in force during the time certified by the national sport governing body. The exemption may not exceed [30] 45 days unless granted upon prior request to the board by the physician.* * *2025/90AJB/SB0184A00019 - 1 -12345678910111213141516171819202122 See A00019 in the context of SB184

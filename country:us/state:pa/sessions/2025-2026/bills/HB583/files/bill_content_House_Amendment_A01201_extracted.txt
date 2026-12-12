@@ -1,0 +1,10 @@
+Title: Amendment 1201 to House Bill 583 P.N. 0593, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01201
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1201 to House Bill 583 P.N. 0593, Regular Session 2025-2026 H0583B0593A01201 AJB:JMT 06/18/25 #90 A01201AMENDMENTS TO HOUSE BILL NO. 583Sponsor: REPRESENTATIVE SCIALABBAPrinter's No. 593Amend Bill, page 1, line 10, by striking out "a subsection" and inserting subsectionsAmend Bill, page 2, line 9, by inserting after "for" eligibleAmend Bill, page 2, by inserting between lines 25 and 26(i) The department shall use the immigration status verification system established under 42 U.S.C. § 1320b-7 (relating to income and eligibility verification system) to verify the eligible status for medical assistance benefits before the individual may receive services through the dental benefit package under this section.(j) If the department is unable to verify the individual's eligible status under subsection (i), the department shall require an individual to submit proper documentation to verify the individual's eligible status. If the individual fails to submit proper documentation to demonstrate eligibility, the department shall, no later than forty-eight hours after the individual's failure to submit proper documentation, make reasonable efforts to verify the individual's immigration status, including by contacting the Law Enforcement Support Center of the Department of Homeland Security or a successor agency.2025/90AJB/HB0583A01201 - 1 -1234567891011121314151617181920212223 See A01201 in the context of HB583

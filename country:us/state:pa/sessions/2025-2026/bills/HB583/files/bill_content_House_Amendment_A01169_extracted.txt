@@ -1,0 +1,10 @@
+Title: Amendment 1169 to House Bill 583 P.N. 0593, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01169
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1169 to House Bill 583 P.N. 0593, Regular Session 2025-2026 H0583B0593A01169 SMW:CDM 06/16/25 #90 A01169AMENDMENTS TO HOUSE BILL NO. 583Sponsor: REPRESENTATIVE BARGERPrinter's No. 593Amend Bill, page 1, line 10, by striking out "a subsection" and inserting subsectionsAmend Bill, page 2, by inserting between lines 25 and 26(i) The department shall provide, as a condition of eligibility for the dental benefit under subsection (h), that able-bodied adults without dependents are required to demonstrate community engagement. Community engagement for the purposes of this section shall include the following activities, or a combination thereof, at no less than eighty hours per month or an average of twenty hours per week:(1) employment; (2) employment training program; (3) community service; or (4) enrollment in an education program. 2025/90SMW/HB0583A01169 - 1 -123456789101112131415 See A01169 in the context of HB583

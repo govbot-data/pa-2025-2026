@@ -1,0 +1,10 @@
+Title: Amendment 2412 to House Bill 713 P.N. 0732, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02412
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2412 to House Bill 713 P.N. 0732, Regular Session 2025-2026 H0713B0732A02412 AJB:JMT 02/02/26 #90 A02412AMENDMENTS TO HOUSE BILL NO. 713Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 732Amend Bill, page 1, lines 3 and 4, by striking out "declaration of policy, for definitions and for"Amend Bill, page 1, lines 7 through 19; page 2, lines 1 through 28; by striking out all of said lines on said pages and inserting Section 1. Section 8340.14(b)(5) of Title 42 of the Pennsylvania Consolidated Statutes is amended to read:Amend Bill, page 3, line 12, by striking out "4" and inserting 22026/90AJB/HB0713A02412 - 1 -12345678910 See A02412 in the context of HB713

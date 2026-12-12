@@ -1,0 +1,10 @@
+Title: Amendment 1181 to House Bill 309 P.N. 1686, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01181
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1181 to House Bill 309 P.N. 1686, Regular Session 2025-2026 H0309B1686A01181 AJB:EJH 06/18/25 #90 A01181AMENDMENTS TO HOUSE BILL NO. 309Sponsor: SENATOR STEFANOPrinter's No. 1686Amend Bill, page 1, line 15, by inserting after "FOR" power to license, forAmend Bill, page 2, lines 24 through 26, by striking out all of said lines and inserting Section 1. Sections 4(2) and 7.2(a) introductory paragraph and (c) of the act of October 5, 1978 (P.L.1109, No.261), known as the Osteopathic Medical Practice Act, are amended to read:Section 4. Power to license.The board may grant the following licenses:* * *(2) Temporary graduate license.--A graduate of an osteopathic medical college qualifying under this act may, on receiving his degree as a doctor of osteopathy, apply to the board for a temporary graduate license on its form and pay the registration. A temporary graduate license shall be valid for 12 months thereafter and shall be recognized only as conferring upon the licensee the right to participate in approved graduate osteopathic or medical training within the complex of the hospital to which he is assigned. It shall become null and void after 12 months and shall then be surrendered to the board. The board may extend the validity of a temporary graduate license.* * *Amend Bill, page 2, line 28, by striking out all of said line and inserting (a) A physician who is licensed in good standing to practice in another state or country shall be exempt from the licensure requirements of this act while practicing in this Commonwealth if either of the following apply:* * *2025/90AJB/HB0309A01181 - 1 -123456789101112131415161718192021222324252627282930 See A01181 in the context of HB309

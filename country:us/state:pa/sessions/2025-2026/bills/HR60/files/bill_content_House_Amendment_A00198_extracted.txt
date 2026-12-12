@@ -1,0 +1,10 @@
+Title: Amendment 198 to House Resolution 60 P.N. 0505, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00198
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 198 to House Resolution 60 P.N. 0505, Regular Session 2025-2026 H0060R0505A00198 LKK:EJH 03/21/25 #90 A00198AMENDMENTS TO HOUSE RESOLUTION NO. 60Sponsor: REPRESENTATIVE DIAMONDPrinter's No. 505Amend Resolution, page 3, by inserting between lines 23 and 24RESOLVED, That as part of the study, the Joint State Government Commission collect information regarding the impact of sports betting upon the mental health and well-being of college student athletes in this Commonwealth, including instances of harassment, coercion or retaliation by bettors; and be it further2025/90LKK/HR0060A00198 - 1 -12345678 See A00198 in the context of HR60

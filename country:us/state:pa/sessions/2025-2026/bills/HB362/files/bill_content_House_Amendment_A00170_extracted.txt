@@ -1,0 +1,10 @@
+Title: Amendment 170 to House Bill 362 P.N. 0375, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00170
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 170 to House Bill 362 P.N. 0375, Regular Session 2025-2026 H0362B0375A00170 PWK:JMT 03/18/25 #90 A00170AMENDMENTS TO HOUSE BILL NO. 362Sponsor: REPRESENTATIVE C. WILLIAMSPrinter's No. 375Amend Bill, page 2, by inserting between lines 19 and 20(c) The Pennsylvania Public Utility Commission shall promulgate regulations providing for the protection of a ratepayer who has not participated in the Solar for All Program from cross-subsidization under 52 Pa. Code § 75.13(e) (relating to general provisions) and net metering.2025/90PWK/HB0362A00170 - 1 -123456 See A00170 in the context of HB362

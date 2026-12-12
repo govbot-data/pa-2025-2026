@@ -1,0 +1,10 @@
+Title: Amendment 826 to House Bill 583 P.N. 0593, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00826
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 826 to House Bill 583 P.N. 0593, Regular Session 2025-2026 H0583B0593A00826 LKK:EJH 06/02/25 #90 A00826AMENDMENTS TO HOUSE BILL NO. 583Sponsor: REPRESENTATIVE KINKEADPrinter's No. 593Amend Bill, page 1, line 10, by striking out "a subsection" and inserting subsectionsAmend Bill, page 2, by inserting between lines 25 and 26(i) Notwithstanding subsection (h), if adequate funding is not available to include all dental services provided prior to the dental benefit package announced under 41 Pa.B. 5133 (September 24, 2011), the department may offer fewer dental benefit services than what was provided prior to the dental benefit package changes until available funding is provided to meet the requirements under subsection (h). This subsection shall not be construed to allow for the limitation or elimination of any dental benefit services provided under 41 Pa.B. 5133 (September 24, 2011).2025/90LKK/HB0583A00826 - 1 -1234567891011121314 See A00826 in the context of HB583

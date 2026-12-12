@@ -1,0 +1,10 @@
+Title: Amendment 552 to Senate Bill 114 P.N. 0065, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00552
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 552 to Senate Bill 114 P.N. 0065, Regular Session 2025-2026 S0114B0065A00552 SFR:CMH 05/05/25 #90 A00552AMENDMENTS TO SENATE BILL NO. 114Sponsor: SENATOR ARGALLPrinter's No. 65Amend Bill, page 2, line 21, by inserting after "must" do one of the following2025/90SFR/SB0114A00552 - 1 -12 See A00552 in the context of SB114

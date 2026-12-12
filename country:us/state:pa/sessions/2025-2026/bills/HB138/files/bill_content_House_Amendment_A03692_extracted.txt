@@ -1,0 +1,10 @@
+Title: Amendment 3692 to House Bill 138 P.N. 3481, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03692
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3692 to House Bill 138 P.N. 3481, Regular Session 2025-2026 H0138B3481A03692 DMS:JMT 06/16/26 #90 A03692AMENDMENTS TO HOUSE BILL NO. 138Sponsor: REPRESENTATIVE McNEILLPrinter's No. 3481Amend Bill, page 2, line 6, by striking out "(A)(9) OR (10)" and inserting (a)(9), (10) or (11) Amend Bill, page 3, line 9, by inserting after "months," unless the incarceration is for an offense specified in 23 Pa.C.S. § 2511(a)(9) (relating to grounds for involuntary termination) or the grounds in section 2511(a)(10) or (11) are satisfied,2026/90DMS/HB0138A03692 - 1 -12345678 See A03692 in the context of HB138
