@@ -1,0 +1,10 @@
+Title: Amendment 600 to House Bill 1396 P.N. 1584, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00600
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 600 to House Bill 1396 P.N. 1584, Regular Session 2025-2026 H1396B1584A00600 MSP:EJH 05/07/25 #90 A00600AMENDMENTS TO HOUSE BILL NO. 1396Sponsor: REPRESENTATIVE KUTZPrinter's No. 1584Amend Bill, page 1, lines 32 and 33, by striking out "for applications for official mail-in ballots,"Amend Bill, page 63, line 12, by striking out "1302-D(g),"Amend Bill, page 63, lines 14 through 30; page 64, lines 1 through 30; page 65, lines 1 through 4; by striking out all of said lines on said pagesAmend Bill, page 97, line 20, by striking out all of said line2025/90MSP/HB1396A00600 - 1 -12345678 See A00600 in the context of HB1396

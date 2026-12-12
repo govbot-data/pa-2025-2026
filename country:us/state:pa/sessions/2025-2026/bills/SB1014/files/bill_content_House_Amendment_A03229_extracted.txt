@@ -1,0 +1,10 @@
+Title: Amendment 3229 to Senate Bill 1014 P.N. 1647, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03229
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3229 to Senate Bill 1014 P.N. 1647, Regular Session 2025-2026 S1014B1647A03229 MAB:JMT 05/05/26 #90 A03229AMENDMENTS TO SENATE BILL NO. 1014Sponsor: REPRESENTATIVE DAVANZOPrinter's No. 1647Amend Bill, page 7, by inserting between lines 10 and 11(i) Limit a teacher's use of a mobile device during the school day while on school property to uses associated with educational purposes during instructional time.Amend Bill, page 7, line 11, by striking out "(I)" and inserting (ii) Amend Bill, page 7, line 13, by striking out "(II)" and inserting (iii) 2026/90MAB/SB1014A03229 - 1 -12345678910 See A03229 in the context of SB1014

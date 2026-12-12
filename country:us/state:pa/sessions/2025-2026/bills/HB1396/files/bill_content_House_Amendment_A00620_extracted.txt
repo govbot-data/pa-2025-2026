@@ -1,0 +1,10 @@
+Title: Amendment 620 to House Bill 1396 P.N. 1584, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00620
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 620 to House Bill 1396 P.N. 1584, Regular Session 2025-2026 H1396B1584A00620 MSP:EJH 05/07/25 #90 A00620AMENDMENTS TO HOUSE BILL NO. 1396Sponsor: REPRESENTATIVE T. JONESPrinter's No. 1584Amend Bill, page 2, line 18, by striking out "qualifications to register, for"Amend Bill, page 77, lines 18 through 30; page 78, lines 1 through 7; by striking out "Section 1301(a) of Title 25 is amended and the" in line 18, all of lines 19 through 30 on page 77 and all of lines 1 through 7 on page 78 and inserting (Reserved).Amend Bill, page 97, line 29, by striking out all of said line2025/90MSP/HB1396A00620 - 1 -123456789 See A00620 in the context of HB1396

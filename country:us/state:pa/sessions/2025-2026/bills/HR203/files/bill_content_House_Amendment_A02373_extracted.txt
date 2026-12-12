@@ -1,0 +1,10 @@
+Title: Amendment 2373 to House Resolution 203 P.N. 1458, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02373
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2373 to House Resolution 203 P.N. 1458, Regular Session 2025-2026 H0203R1458A02373 MAB:EJH 01/29/26 #90 A02373AMENDMENTS TO HOUSE RESOLUTION NO. 203Sponsor: REPRESENTATIVE ROSSIPrinter's No. 1458Amend Resolution, page 4, by inserting between lines 14 and 15(10) One individual representing the Pennsylvania Ambulatory Surgery Association.Amend Resolution, page 4, line 15, by striking out "(10)" and inserting (11)Amend Resolution, page 4, line 23, by inserting after "Association", the Pennsylvania Ambulatory Surgery Association2026/90MAB/HR0203A02373 - 1 -12345678910 See A02373 in the context of HR203

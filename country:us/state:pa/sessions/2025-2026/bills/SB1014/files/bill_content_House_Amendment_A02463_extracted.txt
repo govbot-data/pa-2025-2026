@@ -1,0 +1,10 @@
+Title: Amendment 2463 to Senate Bill 1014 P.N. 1421, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02463
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2463 to Senate Bill 1014 P.N. 1421, Regular Session 2025-2026 S1014B1421A02463 MAB:JMT 02/03/26 #90 A02463AMENDMENTS TO SENATE BILL NO. 1014Sponsor: SENATOR KEEFERPrinter's No. 1421Amend Bill, page 1, line 6, by striking out "bell-to-bell phone-free" and inserting mobile deviceAmend Bill, page 1, line 12, by striking out "Bell-to-bell phone-free" and inserting Mobile deviceAmend Bill, page 1, lines 17 through 19; pages 2 and 3, lines 1 through 30; page 4, lines 1 through 25; by striking out all of lines 17 through 19 on page 1, all of lines 1 through 30 on pages 2 and 3, all of lines 1 through 24 and "(f) (G) " in line 25 on page 4 and inserting (b) Amend Bill, page 5, line 8, by striking out "(g) (H) " and inserting (c) Amend Bill, page 5, lines 9 through 25, by striking out all of said linesAmend Bill, page 6, lines 11 through 13, by striking out all of said lines2026/90MAB/SB1014A02463 - 1 -12345678910111213141516171819 See A02463 in the context of SB1014

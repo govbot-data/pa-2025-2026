@@ -1,0 +1,10 @@
+Title: Amendment 4670 to House Resolution 563 P.N. 3969, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04670
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4670 to House Resolution 563 P.N. 3969, Regular Session 2025-2026 H0563R3969A04670 DMS:AAS 10/19/26 #90 A04670AMENDMENTS TO HOUSE RESOLUTION NO. 563Sponsor: REPRESENTATIVE VEROBISHPrinter's No. 3969Amend Resolution, page 3, line 15, by striking out "therefore be it" and inserting andWHEREAS, The Highly Automated Vehicle Advisory Committee, established under 75 Pa.C.S. § 8503, advises the Secretary of Transportation on highly automated vehicles; andWHEREAS, The advisory committee is required to submit an annual report on highly automated vehicles that evaluates workforce and economic impacts, accessibility for persons with disabilities, mobility options for the general public and suggested changes to the laws of this Commonwealth; therefore be itAmend Resolution, page 4, by inserting between lines 19 and 20RESOLVED, That the Joint State Government Commission consult with the Highly Automated Vehicle Advisory Committee and review the completed and ongoing studies conducted by or for the advisory committee; and be it furtherRESOLVED, That the Joint State Government Commission limit its study and report to the issues listed in this resolution that have not been substantially addressed in the completed studies and are not being examined in the ongoing studies; and be it further2026/90DMS/HR0563A04670 - 1 -1234567891011121314151617181920212223 See A04670 in the context of HR563

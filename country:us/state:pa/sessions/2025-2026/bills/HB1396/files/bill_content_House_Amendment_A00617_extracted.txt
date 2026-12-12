@@ -1,0 +1,10 @@
+Title: Amendment 617 to House Bill 1396 P.N. 1584, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00617
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 617 to House Bill 1396 P.N. 1584, Regular Session 2025-2026 H1396B1584A00617 MSP:EJH 05/07/25 #90 A00617AMENDMENTS TO HOUSE BILL NO. 1396Sponsor: REPRESENTATIVE ECKERPrinter's No. 1584Amend Bill, page 1, lines 20 and 21, by striking out "and for electronic poll books and election infrastructure equipment bonds"Amend Bill, page 21, line 6, by striking out "articles" and inserting an articleAmend Bill, page 25, lines 12 through 20; pages 26 through 34, lines 1 through 30; page 35, lines 1 through 4; by striking out all of said lines on said pagesAmend Bill, page 96, line 29, by striking out all of said line2025/90MSP/HB1396A00617 - 1 -1234567891011 See A00617 in the context of HB1396

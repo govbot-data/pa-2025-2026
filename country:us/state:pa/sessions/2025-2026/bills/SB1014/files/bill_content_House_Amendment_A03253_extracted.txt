@@ -1,0 +1,10 @@
+Title: Amendment 3253 to Senate Bill 1014 P.N. 1647, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03253
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3253 to Senate Bill 1014 P.N. 1647, Regular Session 2025-2026 S1014B1647A03253 MSP:EJH 05/06/26 #90 A03253AMENDMENTS TO SENATE BILL NO. 1014Sponsor: REPRESENTATIVE STAATSPrinter's No. 1647Amend Bill, page 10, lines 7 and 8, by striking out "A NONPUBLIC SCHOOL, PRIVATE SCHOOL OR " and inserting an Amend Bill, page 10, lines 28 and 29, by striking out all of said linesAmend Bill, page 11, line 14, by striking out "PRIVATE SCHOOL,"Amend Bill, page 11, lines 14 and 15, by striking out ", NONPUBLIC SCHOOL"2026/90MSP/SB1014A03253 - 1 -123456789 See A03253 in the context of SB1014

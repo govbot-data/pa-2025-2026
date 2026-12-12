@@ -1,0 +1,10 @@
+Title: Amendment 2262 to House Bill 1764 P.N. 2170, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02262
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2262 to House Bill 1764 P.N. 2170, Regular Session 2025-2026 H1764B2170A02262 DMS:JMT 12/16/25 #90 A02262AMENDMENTS TO HOUSE BILL NO. 1764Sponsor: REPRESENTATIVE FREEMANPrinter's No. 2170Amend Bill, page 5, by inserting between lines 11 and 12"Data center." All or part of a facility composed of one or more businesses, owners or tenants, and that meets all of the following:(1) Is predominantly used to house working servers or similar data storage systems.(2) Has an uninterruptible energy supply or generator backup power, or both, cooling systems, towers and other temperature control infrastructure.(3) Has a peak demand of 25 megawatts or greater.Amend Bill, page 7, by inserting after line 30(2) a data center;Amend Bill, page 8, line 1, by striking out "(2)" and inserting (3)Amend Bill, page 8, line 2, by striking out "(3)" and inserting (4)Amend Bill, page 8, line 3, by striking out "(4)" and inserting (5)Amend Bill, page 8, line 9, by striking out "(5)" and inserting (6)Amend Bill, page 8, line 14, by striking out "(6)" and inserting (7)2025/90DMS/HB1764A02262 - 1 -123456789101112131415161718192021222324252627 Amend Bill, page 8, line 18, by striking out "(7)" and inserting (8)Amend Bill, page 8, line 22, by striking out "(8)" and inserting (9)Amend Bill, page 8, line 29, by striking out "(9)" and inserting (10)Amend Bill, page 9, line 5, by striking out "(10)" and inserting (11)Amend Bill, page 9, line 12, by striking out "(11)" and inserting (12)2025/90DMS/HB1764A02262 - 2 -123456789101112131415 See A02262 in the context of HB1764
