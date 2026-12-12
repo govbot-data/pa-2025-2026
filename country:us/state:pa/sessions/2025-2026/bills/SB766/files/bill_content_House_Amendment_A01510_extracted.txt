@@ -1,0 +1,10 @@
+Title: Amendment 1510 to Senate Bill 766 P.N. 0987, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01510
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1510 to Senate Bill 766 P.N. 0987, Regular Session 2025-2026 S0766B0987A01510 AJB:CMH 07/08/25 #90 A01510AMENDMENTS TO SENATE BILL NO. 766Sponsor: REPRESENTATIVE McNEILLPrinter's No. 987Amend Bill, page 1, line 5, by striking out "; and abrogating a regulation"Amend Bill, page 1, lines 11 through 19; page 2, lines 1 through 14; by striking out all of said lines on said pages and inserting (e) Child Care CenterSection 1090. Attendance Eligibility.--(a) Notwithstanding 55 Pa. Code § 3270.3a (relating to applicability-statement of policy), 55 Pa. Code Ch. 3270 (relating to child care centers) does not apply to a part-day school-age program that meets all of the following criteria:(1) The program operates for less than ninety consecutive days in a calendar year, measured from the date the program opens to the date the program closes.(2) The program provides care to children who, as of ninety days prior to the start of the upcoming school year, are enrolled in kindergarten in the upcoming school year, as determined under the age requirements established by the local school district.(3) The program is registered with the Department of Health as an organized camp.Section 2. This act shall take effect immediately.2025/90AJB/SB0766A01510 - 1 -12345678910111213141516171819202122 See A01510 in the context of SB766

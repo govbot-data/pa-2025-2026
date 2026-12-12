@@ -1,0 +1,10 @@
+Title: Amendment 3471 to Senate Bill 746 P.N. 0873, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03471
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3471 to Senate Bill 746 P.N. 0873, Regular Session 2025-2026 S0746B0873A03471 AJB:CMH 06/05/26 #90 A03471AMENDMENTS TO SENATE BILL NO. 746Sponsor: SENATOR PICOZZIPrinter's No. 873Amend Bill, page 2, line 14, by striking out "Pennsylvania Housing Finance Agency." and inserting Department of Community and Economic Development.Amend Bill, page 5, lines 1 through 4, by striking out all of said lines and inserting (j) The Department of Community and Economic Development shall post model lease language and notices to assist with compliance with this section on the publicly accessible Internet website of the Department of Community and Economic Development.2026/90AJB/SB0746A03471 - 1 -123456789 See A03471 in the context of SB746

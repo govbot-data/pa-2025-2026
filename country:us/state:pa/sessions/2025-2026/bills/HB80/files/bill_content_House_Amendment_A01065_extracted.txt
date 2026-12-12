@@ -1,0 +1,10 @@
+Title: Amendment 1065 to House Bill 80 P.N. 0031, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01065
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1065 to House Bill 80 P.N. 0031, Regular Session 2025-2026 H0080B0031A01065 AJB:AAS 06/11/25 #90 A01065AMENDMENTS TO HOUSE BILL NO. 80Sponsor: REPRESENTATIVE VENKATPrinter's No. 31Amend Bill, page 32, line 18, by striking out "60 days" and inserting 18 months2025/90AJB/HB0080A01065 - 1 -123 See A01065 in the context of HB80
