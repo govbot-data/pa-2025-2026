@@ -1,0 +1,10 @@
+Title: Amendment 1216 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01216
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1216 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 H1100B1176A01216 DMS:EJH 06/20/25 #90 A01216AMENDMENTS TO HOUSE BILL NO. 1100Sponsor: REPRESENTATIVE WALSHPrinter's No. 1176Amend Bill, page 1, line 4, by inserting after "for" immigration status and eligibility for SNAP benefits and forAmend Bill, page 1, line 9, by striking out "a section" and inserting sectionsAmend Bill, page 1, by inserting between lines 10 and 11Section 414.1. Immigration Status and Eligibility for SNAP Benefits.--(a) The department shall use the immigration status verification system established under 42 U.S.C. § 1320b-7 (relating to income and eligibility verification system) to verify the eligibility status of an individual before the individual may receive SNAP benefits.(b) If the department is unable to verify the individual's eligibility status, the department shall require the individual to submit proper documentation to verify the individual's eligibility status.(c) If the individual fails to submit proper documentation to demonstrate eligibility, the department shall, no later than forty-eight hours after the individual's failure to submit proper documentation, make reasonable efforts to verify the individual's immigration status, including by contacting the Law Enforcement Support Center of the Department of Homeland Security or a successor agency.2025/90DMS/HB1100A01216 - 1 -1234567891011121314151617181920212223 See A01216 in the context of HB1100

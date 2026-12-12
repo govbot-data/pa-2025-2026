@@ -1,0 +1,10 @@
+Title: Amendment 1174 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01174
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1174 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 H1100B1176A01174 DMS:CDM 06/17/25 #90 A01174AMENDMENTS TO HOUSE BILL NO. 1100Sponsor: REPRESENTATIVE WEAKNECHTPrinter's No. 1176Amend Bill, page 1, line 5, by striking out the period after "products" and inserting ; and imposing a duty on the Department of Human Services to prepare a report relating to the Supplemental Nutrition Assistance Program.Amend Bill, page 3, by inserting between lines 1 and 2Section 2. No later than 60 days after the effective date of this section, the Department of Human Services shall:(1) Prepare a report which examines the payment error rates for the Commonwealth for the Federal fiscal year 2023 as they pertain to the administration of the Supplemental Nutrition Assistance Program. The report shall also address the measures the Department of Human Services has undertaken or plans to undertake to decrease the payment error rates and to improve program integrity.(2) Submit the report to the following:(i) The chairperson and minority chairperson of the Health and Human Services Committee of the Senate.(ii) The chairperson and minority chairperson of the Appropriations Committee of the House of Representatives.(iii) The chairperson and minority chairperson of the Health Committee of the House of Representatives.(iv) The chairperson and minority chairperson of the Human Services Committee of the House of Representatives.Amend Bill, page 3, line 2, by striking out "2" and inserting 32025/90DMS/HB1100A01174 - 1 -1234567891011121314151617181920212223242526 See A01174 in the context of HB1100

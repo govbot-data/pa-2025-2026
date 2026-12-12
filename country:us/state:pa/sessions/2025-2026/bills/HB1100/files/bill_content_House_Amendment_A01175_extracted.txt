@@ -1,0 +1,10 @@
+Title: Amendment 1175 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01175
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1175 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 H1100B1176A01175 DMS:JMT 06/20/25 #90 A01175AMENDMENTS TO HOUSE BILL NO. 1100Sponsor: REPRESENTATIVE HEFFLEYPrinter's No. 1176Amend Bill, page 1, line 3, by inserting after "assistance," further providing for uniformity in administration of assistance and regulations as to assistance andAmend Bill, page 1, lines 8 through 10, by striking out all of said lines and inserting Section 1. Section 403 of the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, is amended by adding a subsection to read:Section 403. Uniformity in Administration of Assistance; Regulations as to Assistance.--* * *(h) The department shall check, on a quarterly basis, income and employment records held by the Department of Labor and Industry against recipients of benefits from the Supplemental Nutrition Assistance Program.Section 2. The act is amended by adding a section to read:Amend Bill, page 3, line 2, by striking out "2" and inserting 32025/90DMS/HB1100A01175 - 1 -1234567891011121314151617 See A01175 in the context of HB1100

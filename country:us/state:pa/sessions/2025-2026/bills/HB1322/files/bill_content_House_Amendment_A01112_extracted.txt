@@ -1,0 +1,10 @@
+Title: Amendment 1112 to House Bill 1322 P.N. 1514, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01112
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1112 to House Bill 1322 P.N. 1514, Regular Session 2025-2026 H1322B1514A01112 NAD:JSL 06/16/25 #90 A01112AMENDMENTS TO HOUSE BILL NO. 1322Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 1514Amend Bill, page 3, line 9, by striking out "or" and inserting andAmend Bill, page 3, line 16, by striking out "or" and inserting andAmend Bill, page 3, by inserting between lines 18 and 19(e) Multiple systems.--If an individual serves as a State fiduciary to multiple State funds or pension systems, the individual's training credits shall cross apply to all the State funds or a fund of a public pension system.Amend Bill, page 3, line 25, by striking out "prudent expert standard" and inserting duty of prudence2025/90NAD/HB1322A01112 - 1 -1234567891011121314 See A01112 in the context of HB1322

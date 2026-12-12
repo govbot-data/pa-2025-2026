@@ -1,0 +1,10 @@
+Title: Amendment 4195 to Senate Resolution 216 P.N. 1416, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A04195
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4195 to Senate Resolution 216 P.N. 1416, Regular Session 2025-2026 S0216R1416A04195 LKK:CMH 07/12/26 #90 A04195AMENDMENTS TO SENATE RESOLUTION NO. 216Sponsor: SENATOR HAYWOODPrinter's No. 1416Amend Resolution, page 1, lines 16 through 19; page 2, lines 1 through 16; by striking out all of said lines on said pagesAmend Resolution, page 3, lines 5 through 12, by striking out all of lines 5 through 11 and "(4)" in line 12 and inserting (2)Amend Resolution, page 3, line 15, by striking out "(5)" and inserting (3)2026/90LKK/SR0216A04195 - 1 -12345678 See A04195 in the context of SR216

@@ -1,0 +1,10 @@
+Title: Amendment 1001 to House Bill 1402 P.N. 1684, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01001
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1001 to House Bill 1402 P.N. 1684, Regular Session 2025-2026 H1402B1684A01001 DMS:EJH 06/09/25 #90 A01001AMENDMENTS TO HOUSE BILL NO. 1402Sponsor: REPRESENTATIVE BASHLINEPrinter's No. 1684Amend Bill, page 1, line 6, by inserting after "reduction" and further providing for professional educator discipline feeAmend Bill, page 1, by inserting between lines 17 and 18Section 2. Section 1216.1(d) of the act is amended to read:Section 1216.1. Professional Educator Discipline Fee.--* * *(d) Notwithstanding any other provision of law or regulation, an individual who is a member of the United States Armed Forces, including a reserve component or National Guard, or a veteran, or the spouse of the member of the United States Armed Forces or the spouse of the veteran, [shall] may not be required to pay [only the following fees] a fee to the department with respect to the individual's certification[:(1) A certification fee not to exceed ten dollars ($10).(2) A professional educator discipline fee not to exceed twenty-five dollars ($25)].* * *Amend Bill, page 1, line 18, by striking out "2" and inserting 32025/90DMS/HB1402A01001 - 1 -12345678910111213141516171819 See A01001 in the context of HB1402

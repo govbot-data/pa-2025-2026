@@ -1,0 +1,10 @@
+Title: Amendment 1211 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01211
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1211 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 H1100B1176A01211 DMS:JSL 06/20/25 #90 A01211AMENDMENTS TO HOUSE BILL NO. 1100Sponsor: REPRESENTATIVE GROVEPrinter's No. 1176Amend Bill, page 1, line 4, by inserting after "for"quarterly review of SNAP benefits and for Amend Bill, page 1, line 9, by striking out "a section" and inserting sectionsAmend Bill, page 1, by inserting between lines 10 and 11Section 414.1. Quarterly Review of SNAP Benefits.-- The department shall:(1) Conduct a quarterly review of the accounts of all recipients of SNAP benefits to screen for high unused balances.(2) Review the circumstances of account balances under paragraph (1) that exceed $2,000 to determine if the recipients may have unreported sources of income or received an overpayment of SNAP benefits.(3) Seek approval from the United States Department of Agriculture Food and Nutrition Service for a demonstration waiver to pilot a program that places a cap on SNAP benefits.2025/90DMS/HB1100A01211 - 1 -1234567891011121314151617 See A01211 in the context of HB1100

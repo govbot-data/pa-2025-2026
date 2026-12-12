@@ -1,0 +1,10 @@
+Title: Amendment 1215 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01215
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1215 to House Bill 1100 P.N. 1176, Regular Session 2025-2026 H1100B1176A01215 DMS:JSL 06/20/25 #90 A01215AMENDMENTS TO HOUSE BILL NO. 1100Sponsor: REPRESENTATIVE E. NELSONPrinter's No. 1176Amend Bill, page 1, line 4, by inserting after "for"community engagement requirement for Supplemental Nutrition Assistance Program and for Amend Bill, page 1, line 9, by striking out "a section" and inserting sectionsAmend Bill, page 1, by inserting between lines 10 and 11Section 414.1. Community Engagement Requirement for Supplemental Nutrition Assistance Program.--(a) The department shall provide, as a condition of eligibility to receive benefits under the Supplemental Nutrition Assistance Program, that an able-bodied adult without dependents demonstrate community engagement.(b) For purposes of this section, the term "community engagement" includes the following activities, or a combination thereof, at no less than 80 hours per month or an average of 20 hours per week:(1) employment;(2) employment training program;(3) community service; or(4) enrollment in an education program.2025/90DMS/HB1100A01215 - 1 -123456789101112131415161718192021 See A01215 in the context of HB1100

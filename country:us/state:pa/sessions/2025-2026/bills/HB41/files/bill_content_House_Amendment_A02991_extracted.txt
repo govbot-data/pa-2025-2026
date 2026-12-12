@@ -1,0 +1,10 @@
+Title: Amendment 2991 to House Bill 41 P.N. 0020, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02991
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2991 to House Bill 41 P.N. 0020, Regular Session 2025-2026 H0041B0020A02991 NAD:EJH 04/21/26 #90 A02991AMENDMENTS TO HOUSE BILL NO. 41Sponsor: REPRESENTATIVE BERNSTINEPrinter's No. 20Amend Bill, page 1, line 6, by inserting after "championships" and for transfer eligibilityAmend Bill, page 1, lines 10 and 11, by striking out "a section" and inserting sectionsAmend Bill, page 4, by inserting between lines 3 and 4Section 1607-A. Transfer Eligibility.-- The association may not prohibit a student from participating in a sport for reasons relating to the student transferring from one school entity to another school entity.2026/90NAD/HB0041A02991 - 1 -1234567891011 See A02991 in the context of HB41

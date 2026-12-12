@@ -1,0 +1,10 @@
+Title: Amendment 2838 to House Bill 836 P.N. 0866, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02838
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2838 to House Bill 836 P.N. 0866, Regular Session 2025-2026 H0836B0866A02838 SFR:JMT 04/07/26 #90 A02838AMENDMENTS TO HOUSE BILL NO. 836Sponsor: REPRESENTATIVE FRANKELPrinter's No. 866Amend Bill, page 1, lines 12 through 17, by striking out all of said lines and inserting "Assisted reproductive technology." All treatments or laboratory procedures that involve the handling of human oocytes or embryos for the purpose of achieving pregnancy, including, but not limited to, in vitro fertilization (IVF), gamete intrafallopian transfer (GIFT) and zygote intrafallopian transfer (ZIFT).2026/90SFR/HB0836A02838 - 1 -12345678 See A02838 in the context of HB836

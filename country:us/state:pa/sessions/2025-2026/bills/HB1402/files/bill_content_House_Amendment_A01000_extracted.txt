@@ -1,0 +1,10 @@
+Title: Amendment 1000 to House Bill 1402 P.N. 1684, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01000
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1000 to House Bill 1402 P.N. 1684, Regular Session 2025-2026 H1402B1684A01000 LKK:AAS 06/09/25 #90 A01000AMENDMENTS TO HOUSE BILL NO. 1402Sponsor: REPRESENTATIVE KOZAKPrinter's No. 1684Amend Bill, page 1, line 12, by inserting after "Reduction.--"(a) Amend Bill, page 1, by inserting between lines 17 and 18(b) (1) Fees assessed under subsection (a) shall be waived for an individual who commences employment with a school district located in a county of the fourth class, fifth class, sixth class, seventh class or eighth class and remains employed with the school district for one (1) school year.(2) For the purpose of this subsection, the terms "fourth class," "fifth class," "sixth class," "seventh class" or "eighth class" shall have the same meanings as 16 Pa.C.S. § 310 (relating to counties divided into nine classes).2025/90LKK/HB1402A01000 - 1 -12345678910111213 See A01000 in the context of HB1402

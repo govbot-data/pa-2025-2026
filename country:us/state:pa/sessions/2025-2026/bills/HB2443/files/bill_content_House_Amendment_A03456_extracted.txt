@@ -1,0 +1,10 @@
+Title: Amendment 3456 to House Bill 2443 P.N. 3253, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03456
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3456 to House Bill 2443 P.N. 3253, Regular Session 2025-2026 H2443B3253A03456 NAD:EJH 06/03/26 #90 A03456AMENDMENTS TO HOUSE BILL NO. 2443Sponsor: REPRESENTATIVE RABBPrinter's No. 3253Amend Bill, page 3, lines 21 through 24, by striking out "If a court determines that a defendant " in line 21 and all of lines 22 through 24 and inserting Prior to imposing a fee or installment payment, the court shall determine whether the defendant is able to pay in accordance with 42 Pa.C.S. § 9730 (relating to payment of court costs, restitution and fines). The court may not establish a mandatory minimum installment payment that is not based on the individual defendant's ability to pay.2026/90NAD/HB2443A03456 - 1 -123456789 See A03456 in the context of HB2443
