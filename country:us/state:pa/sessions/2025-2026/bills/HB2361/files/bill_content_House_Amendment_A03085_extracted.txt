@@ -1,0 +1,10 @@
+Title: Amendment 3085 to House Bill 2361 P.N. 3140, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03085
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3085 to House Bill 2361 P.N. 3140, Regular Session 2025-2026 H2361B3140A03085 DMS:JMT 04/28/26 #90 A03085AMENDMENTS TO HOUSE BILL NO. 2361Sponsor: REPRESENTATIVE FREEMANPrinter's No. 3140Amend Bill, page 4, lines 27 and 28, by striking out "members shall draw lots to" in line 27 and all of line 28 and inserting court of common pleas shall appoint the additional member who must be a resident of an affected municipality.Amend Bill, page 9, lines 26 and 27, by striking out "members shall draw lots to" in line 26 and all of line 27 and inserting court of common pleas shall appoint the additional member who must be a resident of an affected municipality.2026/90DMS/HB2361A03085 - 1 -12345678 See A03085 in the context of HB2361

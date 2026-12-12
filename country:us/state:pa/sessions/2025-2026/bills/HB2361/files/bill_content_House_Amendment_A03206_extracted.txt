@@ -1,0 +1,10 @@
+Title: Amendment 3206 to House Bill 2361 P.N. 3316, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03206
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3206 to House Bill 2361 P.N. 3316, Regular Session 2025-2026 H2361B3316A03206 NAD:EJH 05/04/26 #90 A03206AMENDMENTS TO HOUSE BILL NO. 2361Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 3316Amend Bill, page 4, lines 28 through 30, by striking out "COURT OF COMMON" in line 28, all of line 29 and "RESIDENT OF AN AFFECTED MUNICIPALITY" in line 30 and inserting members shall draw lots to determine which resident shall be appointedAmend Bill, page 9, lines 29 and 30; page 10, line 1; by striking out "COURT OF COMMON" in line 29, all of line 30 on page 9 and "RESIDENT OF AN AFFECTED MUNICIPALITY" in line 1 on page 10 and inserting members shall draw lots to determine which resident shall be appointed2026/90NAD/HB2361A03206 - 1 -1234567891011 See A03206 in the context of HB2361

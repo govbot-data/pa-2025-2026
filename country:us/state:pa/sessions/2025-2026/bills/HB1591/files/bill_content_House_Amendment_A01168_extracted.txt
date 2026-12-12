@@ -1,0 +1,10 @@
+Title: Amendment 1168 to House Bill 1591 P.N. 1900, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01168
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1168 to House Bill 1591 P.N. 1900, Regular Session 2025-2026 H1591B1900A01168 NES:JMT 06/16/25 #90 A01168AMENDMENTS TO HOUSE BILL NO. 1591Sponsor: REPRESENTATIVE NEILSONPrinter's No. 1900Amend Bill, page 2, line 3, by striking out "and" and inserting orAmend Bill, page 2, line 7, by inserting after "the" use of the private parking lot or of theAmend Bill, page 3, by inserting between lines 6 and 7(5) It shall be a violation of this section for an owner or operator of a private parking lot or an agent to intentionally use any information obtained from the department under this section for any purpose not permitted under paragraph (2). A violation of this subsection shall constitute a misdemeanor of the third degree punishable by a $500 fine. Each violation shall constitute a separate and distinct offense.2025/90NES/HB1591A01168 - 1 -1234567891011121314 See A01168 in the context of HB1591
