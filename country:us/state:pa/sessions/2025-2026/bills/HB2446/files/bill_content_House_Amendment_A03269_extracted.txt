@@ -1,0 +1,10 @@
+Title: Amendment 3269 to House Bill 2446 P.N. 3257, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03269
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3269 to House Bill 2446 P.N. 3257, Regular Session 2025-2026 H2446B3257A03269 LKK:AAS 05/06/26 #90 A03269AMENDMENTS TO HOUSE BILL NO. 2446Sponsor: REPRESENTATIVE GILLENPrinter's No. 3257Amend Bill, page 5, by inserting between lines 7 and 8(i) The chairperson and minority chairperson of the Appropriations Committee of the Senate.(ii) The chairperson and minority chairperson of the Appropriations Committee of the House of Representatives.Amend Bill, page 5, line 8, by striking out "(i)" and inserting (iii)Amend Bill, page 5, line 11, by striking out "(ii)" and inserting (iv)2026/90LKK/HB2446A03269 - 1 -1234567891011 See A03269 in the context of HB2446

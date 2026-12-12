@@ -1,0 +1,10 @@
+Title: Amendment 3543 to Senate Bill 469 P.N. 0423, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03543
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3543 to Senate Bill 469 P.N. 0423, Regular Session 2025-2026 S0469B0423A03543 DMS:JMT 06/12/26 #90 A03543AMENDMENTS TO SENATE BILL NO. 469Sponsor: SENATOR LANGERHOLCPrinter's No. 423Amend Bill, page 1, line 15, by inserting after "Commonwealth" or retired as an officer in this CommonwealthAmend Bill, page 3, line 17, by inserting after "officer" or retired as an officer in this Commonwealth2026/90DMS/SB0469A03543 - 1 -12345 See A03543 in the context of SB469

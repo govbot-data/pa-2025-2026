@@ -1,0 +1,10 @@
+Title: Amendment 4270 to House Bill 2775 P.N. 3883, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04270
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4270 to House Bill 2775 P.N. 3883, Regular Session 2025-2026 H2775B3883A04270 AJB:CDM 09/22/26 #90 A04270AMENDMENTS TO HOUSE BILL NO. 2775Sponsor: REPRESENTATIVE FIEDLERPrinter's No. 3883Amend Bill, page 2, by inserting between lines 5 and 6"Commercial data center," a facility, campus of facilities or array of interconnected facilities in this Commonwealth that meets all of the following:(1) The facility, campus or array is used by a business entity or other enterprise to operate, manage or maintain a computer, group of computers or other organized assembly of hardware and software for the primary purpose of processing, storing, retrieving or transmitting data.(2) The facility, campus or array has a peak electric demand of at least 25 megawatts.(3) The facility, campus or array is interconnected to a public utility at one or more points of interconnection or to multiple public utilities within this Commonwealth through multiple points of interconnection.* * *Amend Bill, page 2, lines 12 through 16, by striking out all of said linesAmend Bill, page 2, line 20, by striking out "large load facility" and inserting commercial data center Amend Bill, page 2, line 21, by striking out "large load facility" and inserting commercial data center Amend Bill, page 2, line 28, by striking out "large load facility" and inserting commercial data center 2026/90AJB/HB2775A04270 - 1 -123456789101112131415161718192021222324252627 See A04270 in the context of HB2775

@@ -1,0 +1,10 @@
+Title: Amendment 4293 to House Bill 1411 P.N. 1612, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04293
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4293 to House Bill 1411 P.N. 1612, Regular Session 2025-2026 H1411B1612A04293 PWK:CDM 09/24/26 #90 A04293AMENDMENTS TO HOUSE BILL NO. 1411Sponsor: REPRESENTATIVE HANBIDGEPrinter's No. 1612Amend Bill, page 2, line 5, by striking out "and" where it occurs the second timeAmend Bill, page 2, line 6, by inserting after "hospitals" and mental health providers 2026/90PWK/HB1411A04293 - 1 -1234 See A04293 in the context of HB1411

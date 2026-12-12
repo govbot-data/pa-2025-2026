@@ -1,0 +1,10 @@
+Title: Amendment 3462 to House Bill 2551 P.N. 3460, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03462
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3462 to House Bill 2551 P.N. 3460, Regular Session 2025-2026 H2551B3460A03462 MAB:JMT 06/05/26 #90 A03462AMENDMENTS TO HOUSE BILL NO. 2551Sponsor: REPRESENTATIVE BURGOSPrinter's No. 3460Amend Bill, page 2, line 6, by striking out the period after "agency" and inserting unless the agency has the explicit consent of the individual or the agency is providing free information to inform the recipient of the text of Commonwealth services that can benefit the recipient.Amend Bill, page 2, line 15, by inserting after "message" where it occurs the second time, social media message2026/90MAB/HB2551A03462 - 1 -123456789 See A03462 in the context of HB2551

@@ -1,0 +1,10 @@
+Title: Amendment 3271 to House Bill 2446 P.N. 3257, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03271
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3271 to House Bill 2446 P.N. 3257, Regular Session 2025-2026 H2446B3257A03271 MSP:AAS 05/07/26 #90 A03271AMENDMENTS TO HOUSE BILL NO. 2446Sponsor: REPRESENTATIVE LAWRENCEPrinter's No. 3257Amend Bill, page 1, line 3, by inserting after "Program" and the Fire Company Transformational Grant Program AccountAmend Bill, page 1, lines 11 through 13, by striking out all of said lines and inserting (b) Funding and account establishment.--(1) Each fiscal year, the amount of $30 million from money deposited in the General Fund under 4 Pa.C.S. § 13A62(b)(3) (relating to table game taxes) shall be transferred to the Fire Company Transformational Grant Program Account.(2) The Fire Company Transformational Grant Program Account is established as a restricted account in the General Fund. Money in the account shall not lapse and is hereby appropriated on a continuing basis to the office for the purpose of awarding grants under this section.2026/90MSP/HB2446A03271 - 1 -123456789101112131415 See A03271 in the context of HB2446
