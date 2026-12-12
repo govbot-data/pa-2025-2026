@@ -1,0 +1,10 @@
+Title: Amendment 1094 to Senate Bill 89 P.N. 0044, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01094
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1094 to Senate Bill 89 P.N. 0044, Regular Session 2025-2026 S0089B0044A01094 NAD:CMH 06/13/25 #90 A01094AMENDMENTS TO SENATE BILL NO. 89Sponsor: REPRESENTATIVE TAKACPrinter's No. 44Amend Bill, page 2, lines 20 and 21, by striking out "or EMS provider reporting in accordance with section 4.1"Amend Bill, page 2, by inserting between lines 21 and 22(3) A patient care reports data collection system as outlined under 35 Pa.C.S. Ch. 81 (relating to emergency medical services system) utilized by an EMS provider in accordance with section 4.1.Amend Bill, page 3, line 6, by striking out the period after "network" and inserting and ensure that reports from multiple authorized users regarding the same incident are identified as such.Amend Bill, page 3, line 11, by inserting after "who" is providing or is required to provide emergency medical services on behalf of an EMS agency and whoAmend Bill, page 3, line 16, by inserting after "overdose" under this section2025/90NAD/SB0089A01094 - 1 -12345678910111213141516

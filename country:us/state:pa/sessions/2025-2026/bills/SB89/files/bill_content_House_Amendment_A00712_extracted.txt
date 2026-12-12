@@ -1,0 +1,10 @@
+Title: Amendment 712 to Senate Bill 89 P.N. 0044, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00712
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 712 to Senate Bill 89 P.N. 0044, Regular Session 2025-2026 S0089B0044A00712 SFR:EJH 05/12/25 #90 A00712AMENDMENTS TO SENATE BILL NO. 89Sponsor: SENATOR MUTHPrinter's No. 44Amend Bill, page 4, line 2, by inserting after "user." An EMS provider may submit reports directly to the overdose information network as an authorized user or through the emergency medical services patient care reports data collection system as outlined in 35 Pa.C.S. Ch. 81 (relating to emergency medical services). An EMS provider is not required to directly report to the overdose information network under this act.2025/90SFR/SB0089A00712 - 1 -1234567 See A00712 in the context of SB89
