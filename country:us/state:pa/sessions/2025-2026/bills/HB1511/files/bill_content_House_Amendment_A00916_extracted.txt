@@ -1,0 +1,10 @@
+Title: Amendment 916 to House Bill 1511 P.N. 1767, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00916
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 916 to House Bill 1511 P.N. 1767, Regular Session 2025-2026 H1511B1767A00916 SFR:AAS 06/05/25 #90 A00916AMENDMENTS TO HOUSE BILL NO. 1511Sponsor: REPRESENTATIVE HAMMPrinter's No. 1767Amend Bill, page 4, line 29, by striking out "10%" and inserting 40%Amend Bill, page 5, line 1, by striking out "serving rural communities." and inserting in municipalities, regional police departments and campus police departments, that serve a jurisdiction with:(i) a population of less than 50,000 individuals; or(ii) a population density of fewer than 500 individuals per square mile.2025/90SFR/HB1511A00916 - 1 -12345678910 See A00916 in the context of HB1511

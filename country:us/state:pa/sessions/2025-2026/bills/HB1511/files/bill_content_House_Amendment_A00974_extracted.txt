@@ -1,0 +1,10 @@
+Title: Amendment 974 to House Bill 1511 P.N. 1767, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00974
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 974 to House Bill 1511 P.N. 1767, Regular Session 2025-2026 H1511B1767A00974 DMS:CMH 06/09/25 #90 A00974AMENDMENTS TO HOUSE BILL NO. 1511Sponsor: REPRESENTATIVE KERWINPrinter's No. 1767Amend Bill, page 2, line 11, by striking out "a case" and inserting an offenseAmend Bill, page 2, line 12, by striking out "that the case"Amend Bill, page 2, line 17, by striking out "a case" and inserting an offenseAmend Bill, page 5, line 8, by striking out "annually"Amend Bill, page 5, lines 11 through 15, by striking out all of said lines and inserting (1) The number of criminal incidents involving one or more homicide or violent offenses as follows:(i) The number of homicide or violent offenses per criminal incident.(ii) The number of offenses involved in each criminal incident that were cleared by arrest.(iii) The number of offenses involved in each criminal incident that were cleared by exceptional means.(2) For each offense in paragraph (1), the date the offense was committed and the date the offense was cleared.Amend Bill, page 6, line 7, by striking out "cases in each offense" and inserting offenses in eachAmend Bill, page 6, line 24, by striking out "December" and inserting March2025/90DMS/HB1511A00974 - 1 -1234567891011121314151617181920212223242526 See A00974 in the context of HB1511

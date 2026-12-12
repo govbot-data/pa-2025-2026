@@ -1,0 +1,10 @@
+Title: Amendment 4531 to House Bill 2637 P.N. 3607, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04531
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4531 to House Bill 2637 P.N. 3607, Regular Session 2025-2026 H2637B3607A04531 PWK:EJH 10/06/26 #90 A04531AMENDMENTS TO HOUSE BILL NO. 2637Sponsor: REPRESENTATIVE CIRESIPrinter's No. 3607Amend Bill, page 2, line 11, by inserting after "to" produce adaptive responses thatAmend Bill, page 2, line 14, by striking out the period after "output" and inserting or technology whose functionality is limited to any of the following:(1) executing a user command or controlling a function of the product;(2) retrieving or playing back stored or licensed content, including music, stories or audio;(3) language translation; or(4) speech recognition, text-to-speech or other accessibility features.Amend Bill, page 2, line 15, by inserting after "A" physicalAmend Bill, page 2, line 27, by inserting after "not" knowingly or negligentlyAmend Bill, page 4, line 1, by striking out "immediately" and inserting in 60 days2026/90PWK/HB2637A04531 - 1 -1234567891011121314151617181920 See A04531 in the context of HB2637
