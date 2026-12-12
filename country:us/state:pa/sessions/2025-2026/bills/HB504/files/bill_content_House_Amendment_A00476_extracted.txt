@@ -1,0 +1,10 @@
+Title: Amendment 476 to House Bill 504 P.N. 1481, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00476
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 476 to House Bill 504 P.N. 1481, Regular Session 2025-2026 H0504B1481A00476 AJB:JMT 05/02/25 #90 A00476AMENDMENTS TO HOUSE BILL NO. 504Sponsor: REPRESENTATIVE KOZAKPrinter's No. 1481Amend Bill, page 4, line 25, by striking out "or" where it occurs the second timeAmend Bill, page 5, line 3, by striking out the period after "facility" and inserting ; or(iii) a nuclear reactor.2025/90AJB/HB0504A00476 - 1 -123456 See A00476 in the context of HB504

@@ -1,0 +1,10 @@
+Title: Amendment 542 to House Bill 504 P.N. 1481, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00542
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 542 to House Bill 504 P.N. 1481, Regular Session 2025-2026 H0504B1481A00542 MAB:AAS 05/05/25 #90 A00542AMENDMENTS TO HOUSE BILL NO. 504Sponsor: REPRESENTATIVE SCHWEYERPrinter's No. 1481Amend Bill, page 9, lines 23 through 27, by striking out "bill credit" in line 23 and all of lines 24 through 27 and inserting price determined under 66 Pa.C.S. § 2807(e)(7) (relating to duties of electric distribution companies) for the subscriber's rate class at the time of enrollment. The terms and conditions of receiving the bill credit may not limit, alter or inhibit participation of subscribers from any rate class, nor alter the subscription's original rate class at any time once enrolled.2025/90MAB/HB0504A00542 - 1 -123456789 See A00542 in the context of HB504

@@ -1,0 +1,10 @@
+Title: Amendment 593 to House Bill 1062 P.N. 1157, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00593
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 593 to House Bill 1062 P.N. 1157, Regular Session 2025-2026 H1062B1157A00593 DMS:EJH 05/06/25 #90 A00593AMENDMENTS TO HOUSE BILL NO. 1062Sponsor: REPRESENTATIVE IRVINPrinter's No. 1157Amend Bill, page 6, lines 4 through 12, by striking out all of said lines and inserting (a) Certificate of compliance.--(1) A municipality that files a report with the department shall subsequently supply the property owner with a certificate of compliance once the real property is declared to be brought back into code compliance.(2) The property owner must forward a copy of the certificate of compliance to the department if the property owner wishes to have the property's status changed to "cured" on the registry.(3) The department shall include the information as part of the official record for the specific property and owner of the real property.(b) Removal of information from official record.--The department shall remove from the official record all information pertaining to a real property or its owner when the real property has remained under a "cured" designation for a period of two years.2025/90DMS/HB1062A00593 - 1 -12345678910111213141516171819 See A00593 in the context of HB1062
