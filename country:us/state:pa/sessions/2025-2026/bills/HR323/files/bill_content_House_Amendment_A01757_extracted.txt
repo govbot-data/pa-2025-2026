@@ -1,0 +1,10 @@
+Title: Amendment 1757 to House Resolution 323 P.N. 2337, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01757
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1757 to House Resolution 323 P.N. 2337, Regular Session 2025-2026 H0323R2337A01757 MAB:CMH 09/26/25 #90 A01757AMENDMENTS TO HOUSE RESOLUTION NO. 323Sponsor: REPRESENTATIVE PASHINSKIPrinter's No. 2337Amend Resolution, page 1, line 1, by striking out "month" and inserting monthsAmend Resolution, page 1, line 1, by inserting after "2025" and October 2026Amend Resolution, page 2, line 18, by striking out "month" and inserting monthsAmend Resolution, page 2, line 18, by inserting after "2025" and October 20262025/90MAB/HR0323A01757 - 1 -12345678910 See A01757 in the context of HR323

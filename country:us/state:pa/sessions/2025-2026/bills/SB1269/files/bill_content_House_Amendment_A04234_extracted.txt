@@ -1,0 +1,10 @@
+Title: Amendment 4234 to Senate Bill 1269 P.N. 1582, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04234
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4234 to Senate Bill 1269 P.N. 1582, Regular Session 2025-2026 S1269B1582A04234 DMS:EJH 08/26/26 #90 A04234AMENDMENTS TO SENATE BILL NO. 1269Sponsor: REPRESENTATIVE FREEMANPrinter's No. 1582Amend Bill, page 3, lines 14 through 16, by striking out all of said lines and inserting Nothing in this act shall be construed to:(1) Apply to security alarm systems that do not attach to a security system capable of delivering an electric pulse.(2) Preempt a municipality's power to regulate nonelectrified fences.2026/90DMS/SB1269A04234 - 1 -1234567 See A04234 in the context of SB1269

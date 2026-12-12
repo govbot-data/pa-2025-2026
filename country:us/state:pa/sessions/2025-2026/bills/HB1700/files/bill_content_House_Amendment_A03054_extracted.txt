@@ -1,0 +1,10 @@
+Title: Amendment 3054 to House Bill 1700 P.N. 3051, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03054
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3054 to House Bill 1700 P.N. 3051, Regular Session 2025-2026 H1700B3051A03054 DMS:EJH 04/27/26 #90 A03054AMENDMENTS TO HOUSE BILL NO. 1700Sponsor: REPRESENTATIVE ROAEPrinter's No. 3051Amend Bill, page 1, line 2, by inserting after "drivers," further providing for issuance and content of driver's license andAmend Bill, page 1, lines 7 and 8, by striking out all of said lines and inserting Section 1. Section 1510(i) of Title 75 of the Pennsylvania Consolidated Statutes is amended and the section is amended by adding a subsection to read:§ 1510. Issuance and content of driver's license.* * *(i) Issuance to noncitizens.--(1) A license issued in accordance with section 1506(a.1) (relating to application for driver's license or learner's permit) [may] shall contain an indication marked with the word "noncitizen" that the license was issued to the person who is not a citizen of the United States and who has credentials or documents issued by the Immigration and Naturalization Service or its successor. The department shall print the license vertically.(2) Paragraph (1) shall apply to licenses applied for or renewed on or after the effective date of this paragraph.(i.1) Issuance to citizens.--(1) A license issued to a citizen of the United States shall contain an indication marked with the word "citizen" that the license was issued to the person who is a citizen of the United States.(2) Paragraph (1) shall apply to licenses applied for or renewed on or after the effective date of this paragraph.* * *Section 2. Title 75 is amended by adding a section to read:Amend Bill, page 8, line 16, by striking out "2" and inserting 32026/90DMS/HB1700A03054 - 1 -123456789101112131415161718192021222324252627282930313233 See A03054 in the context of HB1700

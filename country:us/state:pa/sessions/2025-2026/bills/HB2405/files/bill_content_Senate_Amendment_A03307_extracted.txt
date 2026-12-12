@@ -1,0 +1,10 @@
+Title: Amendment 3307 to House Bill 2405 P.N. 3081, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03307
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3307 to House Bill 2405 P.N. 3081, Regular Session 2025-2026 H2405B3081A03307 DMS:AAS 05/20/26 #90 A03307AMENDMENTS TO HOUSE BILL NO. 2405Sponsor: SENATOR MARTINPrinter's No. 3081Amend Bill, page 1, line 6, by striking out "$2,235,000" and inserting $2,375,0002026/90DMS/HB2405A03307 - 1 -123 See A03307 in the context of HB2405

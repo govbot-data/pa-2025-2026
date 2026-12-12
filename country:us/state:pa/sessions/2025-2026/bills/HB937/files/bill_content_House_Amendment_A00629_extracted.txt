@@ -1,0 +1,10 @@
+Title: Amendment 629 to House Bill 937 P.N. 1003, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00629
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 629 to House Bill 937 P.N. 1003, Regular Session 2025-2026 H0937B1003A00629 NAD:CMH 05/07/25 #90 A00629AMENDMENTS TO HOUSE BILL NO. 937Sponsor: REPRESENTATIVE KUZMAPrinter's No. 1003Amend Bill, page 1, line 11, by inserting after "report" where it occurs the first time and its attachmentsAmend Bill, page 1, line 11, by inserting after "report" where it occurs the second time and its attachmentsAmend Bill, page 1, line 12, by inserting after "report" and its attachmentsAmend Bill, page 1, line 17, by inserting after "deceased." The coroner may not charge any additional fees for photographs, attachments or any addendum to an autopsy, toxicology or coroner's report.2025/90NAD/HB0937A00629 - 1 -123456789101112 See A00629 in the context of HB937

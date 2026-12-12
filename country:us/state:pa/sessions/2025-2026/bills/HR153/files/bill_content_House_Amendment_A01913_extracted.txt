@@ -1,0 +1,10 @@
+Title: Amendment 1913 to House Resolution 153 P.N. 1161, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01913
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1913 to House Resolution 153 P.N. 1161, Regular Session 2025-2026 H0153R1161A01913 MSP:JMT 10/17/25 #90 A01913AMENDMENTS TO HOUSE RESOLUTION NO. 153Sponsor: REPRESENTATIVE SANCHEZPrinter's No. 1161Amend Resolution, page 2, by inserting between lines 24 and 25WHEREAS, Elected county auditors, in those counties without a controller, help ensure county fiscal responsibility on behalf of the taxpayers; andAmend Resolution, page 2, by inserting between lines 28 and 29WHEREAS, County recorders of deeds are responsible for recording deeds, mortgages, plans and DD Form 214s for veterans; and2025/90MSP/HR0153A01913 - 1 -12345678910 See A01913 in the context of HR153

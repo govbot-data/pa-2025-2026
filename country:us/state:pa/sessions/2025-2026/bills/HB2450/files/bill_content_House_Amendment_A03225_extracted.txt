@@ -1,0 +1,10 @@
+Title: Amendment 3225 to House Bill 2450 P.N. 3220, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03225
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3225 to House Bill 2450 P.N. 3220, Regular Session 2025-2026 H2450B3220A03225 NAD:CMH 05/05/26 #90 A03225AMENDMENTS TO HOUSE BILL NO. 2450Sponsor: REPRESENTATIVE FIEDLERPrinter's No. 3220Amend Bill, page 6, line 3, by striking out "(b)(1) and (d)" and inserting (b.1)(1) and (c)(1.1)2026/90NAD/HB2450A03225 - 1 -123 See A03225 in the context of HB2450

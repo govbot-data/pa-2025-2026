@@ -1,0 +1,10 @@
+Title: Amendment 3134 to House Resolution 259 P.N. 1928, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03134
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3134 to House Resolution 259 P.N. 1928, Regular Session 2025-2026 H0259R1928A03134 AJB:AAS 04/30/26 #90 A03134AMENDMENTS TO HOUSE RESOLUTION NO. 259Sponsor: REPRESENTATIVE PIELLIPrinter's No. 1928Amend Resolution, page 1, line 1, by striking out "2025" and inserting 2026Amend Resolution, page 4, line 26, by striking out "In the three years since" and inserting SinceAmend Resolution, page 5, line 12, by striking out "2025" and inserting 20262026/90AJB/HR0259A03134 - 1 -123456789 See A03134 in the context of HR259

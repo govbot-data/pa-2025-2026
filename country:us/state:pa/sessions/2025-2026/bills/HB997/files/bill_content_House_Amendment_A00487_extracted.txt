@@ -1,0 +1,10 @@
+Title: Amendment 487 to House Bill 997 P.N. 1086, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00487
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 487 to House Bill 997 P.N. 1086, Regular Session 2025-2026 H0997B1086A00487 AJB:EJH 05/02/25 #90 A00487AMENDMENTS TO HOUSE BILL NO. 997Sponsor: REPRESENTATIVE CONKLINPrinter's No. 1086Amend Bill, page 1, lines 9 and 10, by striking out "for civil relief for financial institution's liability,"Amend Bill, page 1, lines 11 and 12, by striking out ", for access devices and breach of security"Amend Bill, page 9, lines 29 and 30; page 10, lines 1 through 30; by striking out all of said lines on said pagesAmend Bill, page 11, line 1, by striking out "11" and inserting 10Amend Bill, page 12, line 6, by striking out "12" and inserting 11Amend Bill, page 12, lines 20 through 30; page 13, lines 1 through 30; page 14, lines 1 through 6; by striking out all of said lines on said pagesAmend Bill, page 14, line 7, by striking out "14" and inserting 122025/90AJB/HB0997A00487 - 1 -123456789101112131415161718 See A00487 in the context of HB997

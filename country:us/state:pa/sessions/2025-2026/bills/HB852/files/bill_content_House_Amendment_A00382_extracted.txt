@@ -1,0 +1,10 @@
+Title: Amendment 382 to House Bill 852 P.N. 0882, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00382
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 382 to House Bill 852 P.N. 0882, Regular Session 2025-2026 H0852B0882A00382 DMS:EJH 04/23/25 #90 A00382AMENDMENTS TO HOUSE BILL NO. 852Sponsor: REPRESENTATIVE WEBSTERPrinter's No. 882Amend Bill, page 1, lines 22 and 23, by striking out "repealing provisions relating to" and inserting further providing forAmend Bill, page 1, line 23, by striking out "further providing"Amend Bill, page 1, lines 29 and 30; page 2, lines 1 through 14; by striking out all of said lines on said pages and inserting Section 1. Sections 704 and 707 heading, (a) and (b) of the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, are amended to read:Section 704. Notice.--(a) The tax collector or tax officer shall, at least fifteen days prior to the presentation of a written notice and demand to the State Treasurer or other fiscal officer of the State, or to any employer, [notify] send at least three notices to the taxpayer owing the delinquent tax by [registered or certified] first class mail that a written notice and demand shall be presented to the taxpayer's employer unless such tax is paid.(b) In lieu of first-class mail under subsection (a), the tax collector or tax officer may notify the taxpayer by registered or certified mail. The return receipt card for certified or registered mail shall be marked delivered to addressee only[, and the].(c) The cost of notification [by certified or registered mail] under this section shall be added to the costs for collecting taxes.Amend Bill, page 3, line 11, by striking out "3" and inserting 22025/90DMS/HB0852A00382 - 1 -123456789101112131415161718192021222324252627282930 See A00382 in the context of HB852

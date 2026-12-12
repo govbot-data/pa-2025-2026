@@ -1,0 +1,10 @@
+Title: Amendment 815 to House Bill 852 P.N. 1486, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00815
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 815 to House Bill 852 P.N. 1486, Regular Session 2025-2026 CORRECTIVE REPRINT TO A00793H0852B1486A00815 PWK:JMT 05/30/25 #90 A00815AMENDMENTS TO HOUSE BILL NO. 852Sponsor: REPRESENTATIVE DAVANZOPrinter's No. 1486Amend Bill, page 2, line 26, by inserting after "PAID." The last of the three notices sent by first class mail shall be mailed to the taxpayer owing the delinquent tax on the fifteenth day prior to presentation of a written notice and demand to the State Treasurer or other fiscal officer of the State or to any employer.Amend Bill, page 3, by inserting between lines 4 and 5(d) If within 15 days of mailing the notice in accordance with subsection (b) the certified mail is refused, unclaimed or the return receipt is not received, the tax collector shall mail by United States first class mail to the taxpayer the notice required by this section at least fifteen days prior to a written notice and demand being mailed to the State Treasurer or other fiscal officer of the State or to an employer.2025/90PWK/HB0852A00815 - 1 -1234567891011121314 See A00815 in the context of HB852
