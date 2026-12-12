@@ -1,0 +1,10 @@
+Title: Amendment 1876 to House Bill 1825 P.N. 2409, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01876
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1876 to House Bill 1825 P.N. 2409, Regular Session 2025-2026 H1825B2409A01876 SFR:EJH 10/10/25 #90 A01876AMENDMENTS TO HOUSE BILL NO. 1825Sponsor: REPRESENTATIVE GROVEPrinter's No. 2409Amend Bill, page 1, line 11, by inserting after "Commission;" andAmend Bill, page 1, lines 12 and 13, by striking out "; and establishing the Human Relations Training Fund"Amend Bill, page 4, lines 29 and 30; page 5, lines 1 through 7; by striking out all of said lines on said pages and inserting (h) A fine imposed and collected by the Commission under clause (g) or a civil penalty assessed under section 9(f)(2) shall be deposited into the General Fund.2025/90SFR/HB1825A01876 - 1 -123456789 See A01876 in the context of HB1825

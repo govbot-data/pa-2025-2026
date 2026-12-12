@@ -1,0 +1,10 @@
+Title: Amendment 4699 to House Bill 1098 P.N. 1595, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A04699
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4699 to House Bill 1098 P.N. 1595, Regular Session 2025-2026 H1098B1595A04699 DMS:CMS 10/19/26 #90 A04699AMENDMENTS TO HOUSE BILL NO. 1098Sponsor: SENATOR MARTINPrinter's No. 1595Amend Bill, page 3, lines 2 through 5, by striking out all of said lines and inserting (d) Funding.--(1) Grants received under the Investigation and Prosecution of Internet Crimes Against Children Program shall be in addition to funding under 34 U.S.C. Ch. 211 Subch. I or any other Federal or State funding.(2) Each year for the purpose of providing grants under the Investigation and Prosecution of Internet Crimes Against Children Program, the Department of Health may transfer to the Pennsylvania Commission on Crime and Delinquency up to $5,000,000 of unexpended, uncommitted and unencumbered money under section 902(c)(3) of the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act.2026/90DMS/HB1098A04699 - 1 -1234567891011121314 See A04699 in the context of HB1098

@@ -1,0 +1,10 @@
+Title: Amendment 1214 to Senate Bill 520 P.N. 0489, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01214
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1214 to Senate Bill 520 P.N. 0489, Regular Session 2025-2026 S0520B0489A01214 DMS:JSL 06/20/25 #90 A01214AMENDMENTS TO SENATE BILL NO. 520Sponsor: SENATOR MARTINPrinter's No. 489Amend Bill, page 1, line 11, by inserting after "policies"; and making transfers between the State Gaming Fund and certain restricted accountsAmend Bill, page 8, by inserting between lines 3 and 4Section 7. Notwithstanding any other provision of law, for fiscal year 2025-2026:(1) $213,200 of the money allocated to the Pennsylvania Gaming Control Board under 4 Pa.C.S. § 1408(c) (relating to transfers from State Gaming Fund) for local law enforcement grants shall be transferred to the Public Protection Law Enforcement Restricted Account for the purpose of implementing the provisions of this act by the Office of Attorney General.(2) $719,550 of the money allocated to the Pennsylvania Gaming Control Board under 4 Pa.C.S. § 1408(c) for local law enforcement grants shall be transferred to the State Parks User Fees Restricted Receipts Account for the purpose of implementing the provisions of this act by the Department of Conservation and Natural Resources.Amend Bill, page 8, line 4, by striking out "7" and inserting 82025/90DMS/SB0520A01214 - 1 -123456789101112131415161718192021 See A01214 in the context of SB520

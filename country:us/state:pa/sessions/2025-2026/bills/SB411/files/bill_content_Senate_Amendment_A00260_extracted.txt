@@ -1,0 +1,10 @@
+Title: Amendment 260 to Senate Bill 411 P.N. 0370, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00260
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 260 to Senate Bill 411 P.N. 0370, Regular Session 2025-2026 S0411B0370A00260 NES:JMT 03/28/25 #90 A00260AMENDMENTS TO SENATE BILL NO. 411Sponsor: SENATOR BROOKSPrinter's No. 370Amend Bill, page 2, line 8, by striking out "2025," and inserting 2026, or 180 days after the effective date of this subsection, whichever is later,2025/90NES/SB0411A00260 - 1 -1234 See A00260 in the context of SB411

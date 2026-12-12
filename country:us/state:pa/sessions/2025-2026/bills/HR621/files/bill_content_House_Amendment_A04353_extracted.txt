@@ -1,0 +1,10 @@
+Title: Amendment 4353 to House Resolution 621 P.N. 3892, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04353
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4353 to House Resolution 621 P.N. 3892, Regular Session 2025-2026 H0621R3892A04353 DMS:CMH 09/28/26 #90 A04353AMENDMENTS TO HOUSE RESOLUTION NO. 621Sponsor: REPRESENTATIVE WARNERPrinter's No. 3892Amend Resolution, page 1, line 4, by inserting after "union" and nonunionAmend Resolution, page 2, by inserting between lines 3 and 4WHEREAS, Pennsylvania's defense manufacturing is strong and vital to our Commonwealth's economy; and2026/90DMS/HR0621A04353 - 1 -12345 See A04353 in the context of HR621
