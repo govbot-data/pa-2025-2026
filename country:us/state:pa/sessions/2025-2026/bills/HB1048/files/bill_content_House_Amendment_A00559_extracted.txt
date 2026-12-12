@@ -1,0 +1,10 @@
+Title: Amendment 559 to House Bill 1048 P.N. 1138, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00559
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 559 to House Bill 1048 P.N. 1138, Regular Session 2025-2026 H1048B1138A00559 NES:JMT 05/06/25 #90 A00559AMENDMENTS TO HOUSE BILL NO. 1048Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 1138Amend Bill, page 3, by inserting between lines 4 and 5(d) Prohibition.--The provisions of 65 Pa.C.S. § 1103 (relating to restricted activities) shall apply to an action taken under this section.2025/90NES/HB1048A00559 - 1 -1234 See A00559 in the context of HB1048

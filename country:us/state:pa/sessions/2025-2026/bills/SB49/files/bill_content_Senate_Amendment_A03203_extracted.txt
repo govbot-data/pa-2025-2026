@@ -1,0 +1,10 @@
+Title: Amendment 3203 to Senate Bill 49 P.N. 1506, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03203
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3203 to Senate Bill 49 P.N. 1506, Regular Session 2025-2026 S0049B1506A03203 AJB:CMH 05/04/26 #90 A03203AMENDMENTS TO SENATE BILL NO. 49Sponsor: SENATOR ROBINSONPrinter's No. 1506Amend Bill, page 45, by inserting between lines 10 and 11(31) To issue, notwithstanding section 617(a)(1) of the Medical Marijuana Act, an additional dispensary permit to a cannabis organization within 60 days after the cannabis organization submits a complete application for the additional dispensary permit in accordance with procedures established by the board under section 308(c)(4), if the cannabis organization satisfies all of the following:(i) The cannabis organization was an independent grower/processor under the Medical Marijuana Act before April 12, 2024.(ii) The cannabis organization satisfies the applicable requirements for a dispensary permit under section 618 of the Medical Marijuana Act.2026/90AJB/SB0049A03203 - 1 -1234567891011121314 See A03203 in the context of SB49

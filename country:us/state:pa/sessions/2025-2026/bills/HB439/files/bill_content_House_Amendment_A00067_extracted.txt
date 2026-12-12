@@ -1,0 +1,10 @@
+Title: Amendment 67 to House Bill 439 P.N. 0508, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00067
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 67 to House Bill 439 P.N. 0508, Regular Session 2025-2026 H0439B0508A00067 AJB:EJH 02/07/25 #90 A00067AMENDMENTS TO HOUSE BILL NO. 439Sponsor: REPRESENTATIVE MAYESPrinter's No. 508Amend Bill, page 2, lines 29 and 30, by striking out ", BUT IS NOT LIMITED TO, "2025/90AJB/HB0439A00067 - 1 -12 See A00067 in the context of HB439

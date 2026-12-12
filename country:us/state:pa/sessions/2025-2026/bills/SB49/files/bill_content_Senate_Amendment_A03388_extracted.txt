@@ -1,0 +1,10 @@
+Title: Amendment 3388 to Senate Bill 49 P.N. 1680, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03388
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3388 to Senate Bill 49 P.N. 1680, Regular Session 2025-2026 S0049B1680A03388 NAD:EJH 06/01/26 #90 A03388AMENDMENTS TO SENATE BILL NO. 49Sponsor: SENATOR PITTMANPrinter's No. 1680Amend Bill, page 46, lines 8 through 23, by striking out all of said lines and inserting (d) Violations.--(1) A violation of subsection (a) is an unfair or deceptive act or practice under the act of December 17, 1968 (P.L.1224, No.387), known as the Unfair Trade Practices and Consumer Protection Law.(2) All remedies, penalties and authority granted to the Attorney General under that act shall be available for the enforcement of this act.(3) The Attorney General shall have exclusive enforcement authority under this section.2026/90NAD/SB0049A03388 - 1 -123456789101112 See A03388 in the context of SB49

@@ -1,0 +1,10 @@
+Title: Amendment 666 to House Bill 1428 P.N. 1663, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00666
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 666 to House Bill 1428 P.N. 1663, Regular Session 2025-2026 H1428B1663A00666 MSP:EJH 05/09/25 #90 A00666AMENDMENTS TO HOUSE BILL NO. 1428Sponsor: REPRESENTATIVE ROAEPrinter's No. 1663Amend Bill, page 2, lines 10 through 12, by striking out ", and such association" in line 10, all of line 11 and "Pa.C.S. § 8327.1" in line 122025/90MSP/HB1428A00666 - 1 -123 See A00666 in the context of HB1428

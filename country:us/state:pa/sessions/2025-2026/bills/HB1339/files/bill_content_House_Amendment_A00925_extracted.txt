@@ -1,0 +1,10 @@
+Title: Amendment 925 to House Bill 1339 P.N. 1828, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00925
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 925 to House Bill 1339 P.N. 1828, Regular Session 2025-2026 H1339B1828A00925 DMS:EJH 06/05/25 #90 A00925AMENDMENTS TO HOUSE BILL NO. 1339Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 1828Amend Bill, page 2, line 4, by striking out all of said line and inserting State appropriation............ 96,006,0002025/90DMS/HB1339A00925 - 1 -123 See A00925 in the context of HB1339

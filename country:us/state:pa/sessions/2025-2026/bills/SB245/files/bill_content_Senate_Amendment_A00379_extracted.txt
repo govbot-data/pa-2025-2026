@@ -1,0 +1,10 @@
+Title: Amendment 379 to Senate Bill 245 P.N. 0198, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00379
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 379 to Senate Bill 245 P.N. 0198, Regular Session 2025-2026 S0245B0198A00379 LKK:EJH 04/23/25 #90 A00379AMENDMENTS TO SENATE BILL NO. 245Sponsor: SENATOR COLEMANPrinter's No. 198Amend Bill, page 21, line 13, by striking out "subsection (e)(1)" and inserting paragraph (1)2025/90LKK/SB0245A00379 - 1 -123 See A00379 in the context of SB245
