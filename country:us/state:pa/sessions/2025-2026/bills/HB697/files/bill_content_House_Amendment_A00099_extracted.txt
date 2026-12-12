@@ -1,0 +1,10 @@
+Title: Amendment 99 to House Bill 697 P.N. 0713, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00099
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 99 to House Bill 697 P.N. 0713, Regular Session 2025-2026 H0697B0713A00099 MSP:JMT 03/11/25 #90 A00099AMENDMENTS TO HOUSE BILL NO. 697Sponsor: REPRESENTATIVE KAUFFMANPrinter's No. 713Amend Bill, page 1, line 22, by inserting after "Police"; and making a repealAmend Bill, page 2, by inserting between lines 15 and 16Section 1.1. Repeals are as follows:(1) The General Assembly declares that the repeal under paragraph (2) is necessary to effectuate the amendment of section 205(b) of the act.(2) Section 1733-E(3) of the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, is repealed.2025/90MSP/HB0697A00099 - 1 -123456789 See A00099 in the context of HB697

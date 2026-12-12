@@ -1,0 +1,10 @@
+Title: Amendment 2624 to Senate Bill 1209 P.N. 1489, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02624
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2624 to Senate Bill 1209 P.N. 1489, Regular Session 2025-2026 S1209B1489A02624 MAB:JMT 03/16/26 #90 A02624AMENDMENTS TO SENATE BILL NO. 1209Sponsor: SENATOR PENNYCUICKPrinter's No. 1489Amend Bill, page 3, line 23, by inserting after "department." The department shall publish a list of all registered entities on its publicly accessible Internet website.Amend Bill, page 6, by inserting between lines 10 and 11(6) Represent that a person has special access to government claims systems or the ability to expedite veterans' benefits claims.Amend Bill, page 6, by inserting between lines 22 and 23(3) A person subject to this section may not request, require or induce a veteran, service member or dependent to provide login credentials, passwords, authentication tokens or other secure access information for any Federal or State veterans' benefits system.Amend Bill, page 7, lines 26 and 27, by striking out "the department may impose"Amend Bill, page 7, line 28, by inserting after "violation" may be imposedAmend Bill, page 7, lines 29 and 30; page 8, lines 1 and 2; by striking out all of said lines on said pages and inserting (l) Enforcement.--A contract entered into in violation of this section shall be void and unenforceable, and a person may not collect or retain compensation obtained through a contract entered into in violation of this section. The Department of Military and Veterans Affairs may refer suspected violations of this section to:(1) the Attorney General;(2) the appropriate district attorney; or(3) any relevant professional licensing board.2026/90MAB/SB1209A02624 - 1 -12345678910111213141516171819202122232425262728 See A02624 in the context of SB1209

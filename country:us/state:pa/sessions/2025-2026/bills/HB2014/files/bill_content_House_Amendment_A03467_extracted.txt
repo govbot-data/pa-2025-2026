@@ -1,0 +1,10 @@
+Title: Amendment 3467 to House Bill 2014 P.N. 2568, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03467
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3467 to House Bill 2014 P.N. 2568, Regular Session 2025-2026 H2014B2568A03467 MSP:CMH 06/07/26 #90 A03467AMENDMENTS TO HOUSE BILL NO. 2014Sponsor: REPRESENTATIVE JAMESPrinter's No. 2568Amend Bill, page 1, line 10, by inserting after "amended" and the subsection is amended by adding a paragraphAmend Bill, page 2, by inserting between lines 5 and 6(4) An individual who is at least 14 years of age may ride an official vehicle to the scene of a fire or other emergency response for the purpose of engaging in activities authorized under this section if transportation of the minor complies with Federal regulations for the transportation of minors engaged in employment.2026/90MSP/HB2014A03467 - 1 -123456789 See A03467 in the context of HB2014

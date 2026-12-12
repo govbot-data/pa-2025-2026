@@ -1,0 +1,10 @@
+Title: Amendment 222 to Senate Bill 202 P.N. 0134, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00222
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 222 to Senate Bill 202 P.N. 0134, Regular Session 2025-2026 S0202B0134A00222 NAD:CMH 03/24/25 #90 A00222AMENDMENTS TO SENATE BILL NO. 202Sponsor: SENATOR GEBHARDPrinter's No. 134Amend Bill, page 2, by inserting between lines 11 and 12"Self-hosted wallet" means a digital medium or wallet in which the user has direct control of the controllable electronic records as outlined under 13 Pa.C.S. Div. 12 (relating to controllable electronic records).* * *Amend Bill, page 3, line 24, by inserting a bracket before "money"Amend Bill, page 3, line 24, by inserting after "money"] the following:(1) MoneyAmend Bill, page 3, by inserting between lines 28 and 29(2) The use of a self-hosted wallet, unless the individual with control of the controllable electronic records as outlined under 13 Pa.C.S. Div. 12 (relating to controllable electronic records) in the self-hosted wallet transmits virtual currency as part of a third-party service on behalf of another individual in exchange for a fee or other consideration associated with the transmission.2025/90NAD/SB0202A00222 - 1 -12345678910111213141516171819 See A00222 in the context of SB202
