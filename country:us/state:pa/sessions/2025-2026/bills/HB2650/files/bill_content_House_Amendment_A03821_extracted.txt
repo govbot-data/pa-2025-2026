@@ -1,0 +1,10 @@
+Title: Amendment 3821 to House Bill 2650 P.N. 3626, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03821
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3821 to House Bill 2650 P.N. 3626, Regular Session 2025-2026 H2650B3626A03821 DMS:AAS 06/22/26 #90 A03821AMENDMENTS TO HOUSE BILL NO. 2650Sponsor: REPRESENTATIVE M. BROWNPrinter's No. 3626Amend Bill, page 17, by inserting between lines 9 and 10(10) A statement that the GRID project is not located in a zoning district in which agriculture is a permitted use, or on a tract of land that contains any of the following:(i) prime agricultural land; or(ii) land that contains soils of the fourth class as defined by the United States Department of Agriculture Natural Resource and Conservation Services County Soil Survey.2026/90DMS/HB2650A03821 - 1 -123456789 See A03821 in the context of HB2650

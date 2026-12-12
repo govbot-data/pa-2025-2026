@@ -1,0 +1,10 @@
+Title: Amendment 407 to House Bill 242 P.N. 0161, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00407
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 407 to House Bill 242 P.N. 0161, Regular Session 2025-2026 H0242B0161A00407 DMS:CMH 04/23/25 #90 A00407AMENDMENTS TO HOUSE BILL NO. 242Sponsor: REPRESENTATIVE SAMUELSONPrinter's No. 161Amend Bill, page 2, line 21, by inserting after "allocation" as determined by the department2025/90DMS/HB0242A00407 - 1 -12 See A00407 in the context of HB242

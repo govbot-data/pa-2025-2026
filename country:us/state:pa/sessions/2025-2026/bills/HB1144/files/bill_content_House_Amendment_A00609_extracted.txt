@@ -1,0 +1,10 @@
+Title: Amendment 609 to House Bill 1144 P.N. 1301, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00609
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 609 to House Bill 1144 P.N. 1301, Regular Session 2025-2026 H1144B1301A00609 MAB:CMH 05/07/25 #90 A00609AMENDMENTS TO HOUSE BILL NO. 1144Sponsor: REPRESENTATIVE WATROPrinter's No. 1301Amend Bill, page 2, lines 18 through 28, by striking out all of said lines and inserting "Veteran." An individual who served in the armed forces of the United States, including a reserve component or the National Guard, whose last discharge or release was under conditions other than dishonorable as specified under section 104 (relating to character of discharge).Amend Bill, page 4, lines 23 and 24, by striking out "As defined in section 7701 (relating to blind" in line 23 and all of line 24 and inserting An individual who served in the armed forces of the United States, including a reserve component or the National Guard, whose last discharge or release was under conditions other than dishonorable as specified under section 104 (relating to character of discharge).2025/90MAB/HB1144A00609 - 1 -123456789101112131415 See A00609 in the context of HB1144

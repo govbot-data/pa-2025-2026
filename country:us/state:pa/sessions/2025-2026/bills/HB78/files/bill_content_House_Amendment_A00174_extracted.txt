@@ -1,0 +1,10 @@
+Title: Amendment 174 to House Bill 78 P.N. 1024, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00174
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 174 to House Bill 78 P.N. 1024, Regular Session 2025-2026 H0078B1024A00174 AJB:JSL 03/19/25 #90 A00174AMENDMENTS TO HOUSE BILL NO. 78Sponsor: REPRESENTATIVE SCIALABBAPrinter's No. 1024Amend Bill, page 8, lines 6 through 16, by striking out all of said lines and inserting "Sensitive data." As follows:(1) Personal data that includes data revealing any of the following:(i) A racial or ethnic origin.(ii) Religious beliefs.(iii) Mental or physical health condition or diagnosis.(iv) Sex life or sexual orientation.(v) Citizenship or immigration status.(vi) The processing of genetic or biometric data for the purpose of uniquely identifying an individual.(vii) Personal data collected from a known child.(viii) Precise geolocation data.(ix) Social Security number.(x) Driver's license number or a State identification card number issued in lieu of a driver's license.(xi) Financial account number, credit or debit card number, in combination with any required security code, access code or password that would permit access to an individual's financial account.(2) The term does not include publicly available information that is lawfully made available to the general public from Federal, State or local government records or widely distributed media.2025/90AJB/HB0078A00174 - 1 -123456789101112131415161718192021222324252627 See A00174 in the context of HB78

@@ -1,0 +1,10 @@
+Title: Amendment 1182 to House Bill 1234 P.N. 1468, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01182
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1182 to House Bill 1234 P.N. 1468, Regular Session 2025-2026 H1234B1468A01182 AJB:EJH 06/18/25 #90 A01182AMENDMENTS TO HOUSE BILL NO. 1234Sponsor: REPRESENTATIVE ROAEPrinter's No. 1468Amend Bill, page 1, lines 13 and 14, by striking out "for each pregnancy" and inserting not more frequently than once every two years2025/90AJB/HB1234A01182 - 1 -123 See A01182 in the context of HB1234

@@ -1,0 +1,10 @@
+Title: Amendment 2465 to House Bill 331 P.N. 2848, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02465
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2465 to House Bill 331 P.N. 2848, Regular Session 2025-2026 H0331B2848A02465 MAB:CMH 02/03/26 #90 A02465AMENDMENTS TO HOUSE BILL NO. 331Sponsor: SENATOR PITTMANPrinter's No. 2848Amend Bill, page 2, line 25, by inserting after "etc)." This paragraph shall expire June 30, 2028.2026/90MAB/HB0331A02465 - 1 -12 See A02465 in the context of HB331

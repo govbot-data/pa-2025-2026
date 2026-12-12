@@ -1,0 +1,10 @@
+Title: Amendment 735 to House Bill 242 P.N. 1485, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00735
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 735 to House Bill 242 P.N. 1485, Regular Session 2025-2026 H0242B1485A00735 LKK:JMT 05/13/25 #90 A00735AMENDMENTS TO HOUSE BILL NO. 242Sponsor: REPRESENTATIVE KEPHARTPrinter's No. 1485Amend Bill, page 5, line 6, by inserting after "refunded]." The tax credit may not be refunded.Amend Bill, page 5, line 9, by striking out ", refund"Amend Bill, page 5, lines 27 through 30; page 6, lines 1 through 5; by striking out all of lines 27 through 30 on page 5, all of lines 1 through 4 and "(3)" in line 5 on page 6 and inserting (2)2025/90LKK/HB0242A00735 - 1 -12345678 See A00735 in the context of HB242

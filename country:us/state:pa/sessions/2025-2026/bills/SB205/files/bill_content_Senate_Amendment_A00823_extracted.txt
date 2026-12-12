@@ -1,0 +1,10 @@
+Title: Amendment 823 to Senate Bill 205 P.N. 0152, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00823
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 823 to Senate Bill 205 P.N. 0152, Regular Session 2025-2026 S0205B0152A00823 NAD:JMT 06/02/25 #90 A00823AMENDMENTS TO SENATE BILL NO. 205Sponsor: SENATOR ROTHMANPrinter's No. 152Amend Bill, page 2, lines 18 and 19, by striking out "July 1, 2025, or" in line 18 and all of line 19 and inserting in six months.2025/90NAD/SB0205A00823 - 1 -123 See A00823 in the context of SB205
