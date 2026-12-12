@@ -1,0 +1,10 @@
+Title: Amendment 2999 to Senate Bill 1298 P.N. 1616, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02999
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2999 to Senate Bill 1298 P.N. 1616, Regular Session 2025-2026 S1298B1616A02999 PWK:JMT 04/22/26 #90 A02999AMENDMENTS TO SENATE BILL NO. 1298Sponsor: SENATOR BOSCOLAPrinter's No. 1616Amend Bill, page 3, by inserting between lines 11 and 12(ii) A county of the third class with a population between 312,000 and 313,000 based on the most recent Federal decennial census.Amend Bill, page 3, line 12, by striking out "(ii)" and inserting (iii)Amend Bill, page 3, line 15, by striking out "(iii)" and inserting (iv)Amend Bill, page 3, by inserting between lines 17 and 18(v) A county of the third class with a population between 374,000 and 375,000 based on the most recent Federal decennial census.Amend Bill, page 3, line 18, by striking out "(iv)" and inserting (vi)Amend Bill, page 3, line 21, by striking out "(v)" and inserting (vii)Amend Bill, page 3, line 24, by striking out "(vi)" and inserting (viii)Amend Bill, page 3, line 27, by striking out "(vii)" and inserting (ix)2026/90PWK/SB1298A02999 - 1 -1234567891011121314151617181920212223242526 See A02999 in the context of SB1298

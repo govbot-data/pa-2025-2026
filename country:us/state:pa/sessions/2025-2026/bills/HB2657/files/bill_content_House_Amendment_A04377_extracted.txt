@@ -1,0 +1,10 @@
+Title: Amendment 4377 to House Bill 2657 P.N. 3668, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04377
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4377 to House Bill 2657 P.N. 3668, Regular Session 2025-2026 H2657B3668A04377 MAB:JMT 09/29/26 #90 A04377AMENDMENTS TO HOUSE BILL NO. 2657Sponsor: REPRESENTATIVE PUGHPrinter's No. 3668Amend Bill, page 4, by inserting between lines 21 and 22(5) A notice that reads:WARNING: Kratom may cause dependence and opioid-like withdrawal. Use may impair judgment.Amend Bill, page 4, line 22, by striking out "(5)" and inserting (6)2026/90MAB/HB2657A04377 - 1 -1234567 See A04377 in the context of HB2657

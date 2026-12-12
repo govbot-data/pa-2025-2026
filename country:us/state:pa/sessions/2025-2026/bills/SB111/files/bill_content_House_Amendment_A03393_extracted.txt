@@ -1,0 +1,10 @@
+Title: Amendment 3393 to Senate Bill 111 P.N. 1279, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03393
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3393 to Senate Bill 111 P.N. 1279, Regular Session 2025-2026 S0111B1279A03393 AJB:AAS 06/02/26 #90 A03393AMENDMENTS TO SENATE BILL NO. 111Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 1279Amend Bill, page 1, lines 15 through 19; page 2, lines 1 through 3; by striking out all of said lines on said pages and inserting (b) Preference.--Whenever the name of an applicant who meets the residency requirements under 71 Pa.C.S. § 2301(b)(1) or (2) appears on an eligible list certified as the result of a civil service examination administered in accordance with 71 Pa.C.S. Pt. III (relating to civil service reform) for appointment to a corrections officer position at a State correctional institution, the appointing authority, in making an appointment to the position, shall give preference to the applicant if the applicant is among the three highest-ranking available individuals on the certification of eligibles or within the specified alternative number designated in accordance with 71 Pa.C.S. § 2402(b)(2) (relating to selection and appointment of eligibles). The preference under this subsection shall not apply to promotional opportunities.2026/90AJB/SB0111A03393 - 1 -1234567891011121314151617 See A03393 in the context of SB111
