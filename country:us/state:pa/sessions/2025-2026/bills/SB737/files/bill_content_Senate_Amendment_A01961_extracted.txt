@@ -1,0 +1,10 @@
+Title: Amendment 1961 to Senate Bill 737 P.N. 0758, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01961
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1961 to Senate Bill 737 P.N. 0758, Regular Session 2025-2026 S0737B0758A01961 MAB:AAS 10/23/25 #90 A01961AMENDMENTS TO SENATE BILL NO. 737Sponsor: SENATOR BAKERPrinter's No. 758Amend Bill, page 2, line 12, by striking out "make a reasonable effort to"Amend Bill, page 4, line 7, by striking out "joint"Amend Bill, page 4, line 10, by striking out "in the county petition" and inserting notifyAmend Bill, page 4, line 11, by inserting after "resolutions," of the intentAmend Bill, page 4, lines 11 through 13, by striking out "and" in line 11, all of line 12 and "receiving the petition" in line 132025/90MAB/SB0737A01961 - 1 -123456789101112 See A01961 in the context of SB737

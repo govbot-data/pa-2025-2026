@@ -1,0 +1,10 @@
+Title: Amendment 621 to House Bill 1263 P.N. 1623, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00621
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 621 to House Bill 1263 P.N. 1623, Regular Session 2025-2026 H1263B1623A00621 AJB:JMT 05/07/25 #90 A00621AMENDMENTS TO HOUSE BILL NO. 1263Sponsor: REPRESENTATIVE M. BROWNPrinter's No. 1623Amend Bill, page 5, line 15, by inserting after "who" opts into the program andAmend Bill, page 7, line 10, by striking out "an automatic" and inserting a voluntaryAmend Bill, page 21, lines 10 through 12, by striking out all of said lines and inserting (ii) Enroll a covered employee in the payroll deposit retirement savings arrangement if the covered employee opts into the program.2025/90AJB/HB1263A00621 - 1 -12345678910 See A00621 in the context of HB1263

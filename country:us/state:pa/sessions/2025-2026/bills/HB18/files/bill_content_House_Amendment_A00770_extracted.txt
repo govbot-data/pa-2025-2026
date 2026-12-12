@@ -1,0 +1,10 @@
+Title: Amendment 770 to House Bill 18 P.N. 0003, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00770
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 770 to House Bill 18 P.N. 0003, Regular Session 2025-2026 H0018B0003A00770 DMS:AAS 05/27/25 #90 A00770AMENDMENTS TO HOUSE BILL NO. 18Sponsor: REPRESENTATIVE KAUFFMANPrinter's No. 3Amend Bill, page 1, line 10, by striking out all of said line and inserting (a.1) Petition for review.--(1) At any time following theAmend Bill, page 1, lines 14 through 17, by striking out "The court" in line 14, all of lines 15 and 16 and "hearing. The" in line 17 and inserting(2) The court shall schedule the review hearing w ithin 30 days of the filing of the petition to terminate or modify the guardianship and the review hearing shall occur no later than 60 days after the filing of the petition.(3) The court may continue the date of the review hearing to a date more than 60 days from the filing of the petition if the court makes a written finding that rescheduling the hearing is necessary to:(i) permit an interested party to participate;(ii) permit counsel for the incapacitated person to participate and to be prepared;(iii) allow for a capacity evaluation or a medical report to be completed or other medical procedure to occur; or(iv) otherwise allow for all interested parties to be prepared for the review hearing.(4) TheAmend Bill, page 2, by inserting between lines 7 and 8(5) In the case of a request for a review hearing, if the same interested party has previously requested a review hearing and a hearing has been held upon the request within the past 180 days, and the new request for a review hearing does not raise any new issues or facts, the court may decline to schedule an additional review hearing for a period of 180 days.2025/90DMS/HB0018A00770 - 1 -1234567891011121314151617181920212223242526272829303132 See A00770 in the context of HB18

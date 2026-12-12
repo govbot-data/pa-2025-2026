@@ -1,0 +1,10 @@
+Title: Amendment 3077 to House Bill 1127 P.N. 3279, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03077
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3077 to House Bill 1127 P.N. 3279, Regular Session 2025-2026 H1127B3279A03077 AJB:EJH 04/28/26 #90 A03077AMENDMENTS TO HOUSE BILL NO. 1127Sponsor: REPRESENTATIVE LAWRENCEPrinter's No. 3279Amend Bill, page 4, lines 1 through 4, by striking out all of said lines and inserting D. "Clinical Assessment" means the physical psychomotor clinical examination for initial licensure developed by the American Board of Dental Examiners, its predecessor or legal successor.2026/90AJB/HB1127A03077 - 1 -123456 See A03077 in the context of HB1127
