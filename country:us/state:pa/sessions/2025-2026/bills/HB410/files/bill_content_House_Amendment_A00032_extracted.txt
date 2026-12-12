@@ -1,0 +1,10 @@
+Title: Amendment 32 to House Bill 410 P.N. 0382, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00032
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 32 to House Bill 410 P.N. 0382, Regular Session 2025-2026 H0410B0382A00032 SFR:EJH 01/30/25 #90 A00032AMENDMENTS TO HOUSE BILL NO. 410Sponsor: REPRESENTATIVE NEILSONPrinter's No. 382Amend Bill, page 3, line 2, by striking out "28" and inserting 332025/90SFR/HB0410A00032 - 1 -123 See A00032 in the context of HB410

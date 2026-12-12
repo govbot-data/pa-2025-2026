@@ -1,0 +1,10 @@
+Title: Amendment 2326 to Senate Bill 331 P.N. 0300, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02326
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2326 to Senate Bill 331 P.N. 0300, Regular Session 2025-2026 S0331B0300A02326 AJB:AAS 01/22/26 #90 A02326AMENDMENTS TO SENATE BILL NO. 331Sponsor: SENATOR STEFANOPrinter's No. 300Amend Bill, page 36, by inserting between lines 29 and 30(c) Implementation.--The State Board of Cosmetology shall have the following duties:(1) Promulgate temporary regulations necessary to implement this act under 63 Pa.C.S. § 3120 (relating to temporary rulemaking authority) within one year of the effective date of this paragraph.(2) Accept compact privilege applications and issue compact privileges under this act within one year of the effective date of this paragraph.Amend Bill, page 37, line 10, by striking out "in 60 days" and inserting immediately2026/90AJB/SB0331A02326 - 1 -12345678910111213 See A02326 in the context of SB331

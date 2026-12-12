@@ -1,0 +1,10 @@
+Title: Amendment 3706 to House Bill 2388 P.N. 3542, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03706
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3706 to House Bill 2388 P.N. 3542, Regular Session 2025-2026 H2388B3542A03706 AJB:JMT 06/16/26 #90 A03706AMENDMENTS TO HOUSE BILL NO. 2388Sponsor: REPRESENTATIVE DAVIDSONPrinter's No. 3542Amend Bill, page 4, line 1, by inserting after "DEFINITIONS)", an association as defined in 15 Pa.C.S. § 102Amend Bill, page 5, line 7, by striking out the comma after "AUTHORITY" and inserting orAmend Bill, page 5, line 8, by striking out "TRANSACTIONS THAT ARE PAID" and inserting to a transaction paidAmend Bill, page 5, line 9, by inserting after "TENDER" necessaryAmend Bill, page 5, lines 15 and 16, by striking out "CONSTITUTED AS THE BILL" in line 15 and all of line 16 and inserting deemed paid in full for the current billing cycle. A Commonwealth agency, entity, municipal authority or political subdivision shall add any debit resulting from rounding down to the grand total on the customer's or ratepayer's next billing cycle. A debit resulting from rounding down may not, by itself, constitute a delinquent amount for the purpose of any of the following:(1) Initiating a termination procedure.(2) Assessing or accruing a late payment charge under 52 Pa. Code Ch. 56 (relating to standards and billing practices for residential public utility service).(3) Commencing collection activity.2026/90AJB/HB2388A03706 - 1 -12345678910111213141516171819202122232425 See A03706 in the context of HB2388

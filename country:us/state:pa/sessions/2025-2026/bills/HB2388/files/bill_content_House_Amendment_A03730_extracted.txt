@@ -1,0 +1,10 @@
+Title: Amendment 3730 to House Bill 2388 P.N. 3542, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03730
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3730 to House Bill 2388 P.N. 3542, Regular Session 2025-2026 H2388B3542A03730 SFR:JSL 06/17/26 #90 A03730AMENDMENTS TO HOUSE BILL NO. 2388Sponsor: REPRESENTATIVE DAVIDSONPrinter's No. 3542Amend Bill, page 3, by inserting between lines 22 and 23"Account." A financial arrangement with a utility, service provider or similar entity regarding the payment of recurring costs that a customer or ratepayer incurs for a connection or service.2026/90SFR/HB2388A03730 - 1 -12345 See A03730 in the context of HB2388

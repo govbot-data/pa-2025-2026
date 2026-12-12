@@ -1,0 +1,10 @@
+Title: Amendment 737 to House Bill 464 P.N. 0447, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00737
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 737 to House Bill 464 P.N. 0447, Regular Session 2025-2026 CORRECTIVE REPRINT TO A00725H0464B0447A00737 NAD:CMH 05/13/25 #90 A00737AMENDMENTS TO HOUSE BILL NO. 464Sponsor: REPRESENTATIVE KRUPAPrinter's No. 447Amend Bill, page 2, by inserting between lines 8 and 9(c) A medical professional liability action under this section may be brought against a health care provider for a medical professional liability claim only in the county in which the cause of action arose.2025/90NAD/HB0464A00737 - 1 -12345 See A00737 in the context of HB464

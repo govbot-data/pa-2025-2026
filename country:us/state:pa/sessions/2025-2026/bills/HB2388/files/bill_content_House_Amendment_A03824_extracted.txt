@@ -1,0 +1,10 @@
+Title: Amendment 3824 to House Bill 2388 P.N. 3542, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03824
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3824 to House Bill 2388 P.N. 3542, Regular Session 2025-2026 H2388B3542A03824 DMS:AAS 06/22/26 #90 A03824AMENDMENTS TO HOUSE BILL NO. 2388Sponsor: REPRESENTATIVE O'NEALPrinter's No. 3542Amend Bill, page 4, lines 20 through 27, by striking out "ALL GRAND TOTALS SHALL BE COLLECTED" in line 20 and all of lines 21 through 27 and inserting If the grand total ends in 1¢, 2¢, 3¢, 4¢, 6¢, 7¢, 8¢ or 9¢, the grand total shall be rounded down to the nearest amount divisible by five.Amend Bill, page 5, lines 6 through 10, by striking out "THIS ACT SHALL NOT APPLY TO A COMMONWEALTH AGENCY," in line 6 and all of lines 7 through 10Amend Bill, page 5, lines 12 through 14, by striking out all of lines 12 and 13 and "CUSTOMER OR RATEPAYER'S ACCOUNT BALANCE UNDER SECTION 3(2)." in line 14Amend Bill, page 5, line 15, by striking out "3(1)" and inserting 32026/90DMS/HB2388A03824 - 1 -123456789101112131415 See A03824 in the context of HB2388

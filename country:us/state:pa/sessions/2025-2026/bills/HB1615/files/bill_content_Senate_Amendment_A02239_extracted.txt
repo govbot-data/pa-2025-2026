@@ -1,0 +1,10 @@
+Title: Amendment 2239 to House Bill 1615 P.N. 2676, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02239
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2239 to House Bill 1615 P.N. 2676, Regular Session 2025-2026 H1615B2676A02239 NAD:JMT 12/09/25 #90 A02239AMENDMENTS TO HOUSE BILL NO. 1615Sponsor: SENATOR PITTMANPrinter's No. 2676Amend Bill, page 22, lines 22 through 28, by striking out all of said lines and inserting Section 9. The Pennsylvania Supreme Court Criminal Procedural Rules Committee shall promulgate rules as necessary to assist in the implementation of the addition of 75 Pa.C.S. § 3807(a.1). Even in the absence of any such enacted rules, the addition of 75 Pa.C.S. § 3807(a.1) shall take effect on the effective date of this act.Amend Bill, page 22, line 29, by striking out "8 11" and inserting 102025/90NAD/HB1615A02239 - 1 -1234567891011 See A02239 in the context of HB1615

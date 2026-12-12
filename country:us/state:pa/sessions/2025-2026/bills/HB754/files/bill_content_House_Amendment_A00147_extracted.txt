@@ -1,0 +1,10 @@
+Title: Amendment 147 to House Bill 754 P.N. 0778, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00147
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 147 to House Bill 754 P.N. 0778, Regular Session 2025-2026 H0754B0778A00147 DMS:JMT 03/17/25 #90 A00147AMENDMENTS TO HOUSE BILL NO. 754Sponsor: REPRESENTATIVE ROAEPrinter's No. 778Amend Bill, page 1, line 8, by striking out "30(b)(1)" and inserting 30(b)Amend Bill, page 2, line 4, by striking out all of said line and inserting (2) Before approving any cost-of-living adjustment, the board shall have an actuarial note prepared regarding the proposed adjustment. A cost-of-living adjustment shall only be provided if the county retirement system calculates a funded ratio based upon an entry age normal methodology of [eighty] one hundred per cent or higher after the actuarial cost of the adjustment is determined. Any county retirement system that utilizes an accounting method that does not determine a funded ratio based upon an entry age normal methodology shall, each year, use an entry age normal actuarial cost methodology to calculate a funded ratio in order to determine if the fund meets the [eighty] one hundred per cent or higher funding level. The funding level calculation shall be reported to the Public Employee Retirement Commission in conjunction with established reporting requirements.2025/90DMS/HB0754A00147 - 1 -1234567891011121314151617181920 See A00147 in the context of HB754
