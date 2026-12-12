@@ -1,0 +1,10 @@
+Title: Amendment 125 to House Bill 541 P.N. 0537, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00125
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 125 to House Bill 541 P.N. 0537, Regular Session 2025-2026 H0541B0537A00125 MAB:AAS 03/14/25 #90 A00125AMENDMENTS TO HOUSE BILL NO. 541Sponsor: REPRESENTATIVE NEILSONPrinter's No. 537Amend Bill, page 1, lines 12 through 18, by striking out all of said lines and inserting (3) The following individuals shall be an authorized representative of the department for purposes of paragraph (1) if the individual has completed a training program, approved by the department, for making the determination required by paragraph (1):(i) An individual employed as a staff person in a district office of a member of the Senate or House of Representatives of the Commonwealth.(ii) An individual employed by a messenger service operating under contract as required by section 7501 (relating to authorization of messenger and agent services).2025/90MAB/HB0541A00125 - 1 -1234567891011121314 See A00125 in the context of HB541
