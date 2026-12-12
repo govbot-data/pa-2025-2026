@@ -1,0 +1,10 @@
+Title: Amendment 981 to House Bill 1299 P.N. 1483, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00981
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 981 to House Bill 1299 P.N. 1483, Regular Session 2025-2026 H1299B1483A00981 PWK:CMH 06/09/25 #90 A00981AMENDMENTS TO HOUSE BILL NO. 1299Sponsor: REPRESENTATIVE CIRESIPrinter's No. 1483Amend Bill, page 3, by inserting between lines 10 and 11(4) An entity regulated by the Insurance Department.Amend Bill, page 3, line 24, by striking out "60" and inserting 1802025/90PWK/HB1299A00981 - 1 -12345 See A00981 in the context of HB1299

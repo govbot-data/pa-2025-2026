@@ -1,0 +1,10 @@
+Title: Amendment 2126 to House Bill 1260 P.N. 1414, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02126
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2126 to House Bill 1260 P.N. 1414, Regular Session 2025-2026 H1260B1414A02126 NAD:JMT 11/10/25 #90 A02126AMENDMENTS TO HOUSE BILL NO. 1260Sponsor: REPRESENTATIVE RUSNOCKPrinter's No. 1414Amend Bill, page 3, lines 15 and 16, by striking out "accommodate wiring for solar energy systems" and inserting allow for future accommodation of wiring for solar energy systemsAmend Bill, page 3, lines 17 through 19, by striking out "An appropriately sized space in the electrical room" in line 17 and all of lines 18 and 19 and inserting Spatial capacity and configuration to allow for the future installation of solar energy inverters and related equipment.Amend Bill, page 3, lines 26 and 27, by striking out ":(i) Shading" and inserting shadingAmend Bill, page 3, line 30; page 4, lines 1 and 2; by striking out all of said lines on said pages2025/90NAD/HB1260A02126 - 1 -123456789101112131415 See A02126 in the context of HB1260

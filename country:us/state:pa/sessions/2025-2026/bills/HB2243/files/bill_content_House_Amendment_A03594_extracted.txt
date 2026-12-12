@@ -1,0 +1,10 @@
+Title: Amendment 3594 to House Bill 2243 P.N. 2936, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03594
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3594 to House Bill 2243 P.N. 2936, Regular Session 2025-2026 H2243B2936A03594 SFR:CMH 06/10/26 #90 A03594AMENDMENTS TO HOUSE BILL NO. 2243Sponsor: REPRESENTATIVE LEADBETERPrinter's No. 2936Amend Bill, page 2, lines 12 and 13, by striking out "a sexually exploited child as defined in section 3001 (relating to definitions)" and inserting a victim of an offense listed under 42 Pa.C.S. § 9799.14 (relating to sexual offenses and tier system)Amend Bill, page 2, line 18, by inserting after "a" directAmend Bill, page 2, line 18, by striking out "trafficking"2026/90SFR/HB2243A03594 - 1 -12345678 See A03594 in the context of HB2243

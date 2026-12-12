@@ -1,0 +1,10 @@
+Title: Amendment 2468 to House Bill 1260 P.N. 2839, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02468
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2468 to House Bill 1260 P.N. 2839, Regular Session 2025-2026 H1260B2839A02468 AJB:AAS 02/03/26 #90 A02468AMENDMENTS TO HOUSE BILL NO. 1260Sponsor: REPRESENTATIVE HEFFLEYPrinter's No. 2839Amend Bill, page 2, by inserting between lines 11 and 12"PFAS chemical." A substance that contains a member of the class of fluorinated organic chemicals containing at least one fully fluorinated carbon atom, including perfluoroalkyl and polyfluoroalkyl substances.Amend Bill, page 8, by inserting between lines 25 and 26Section 9. Prohibition on PFAS chemicals.A solar photovoltaic panel that contains a PFAS chemical may not be installed on a warehouse or distribution center.Amend Bill, page 8, line 26, by striking out "9" and inserting 10Amend Bill, page 9, line 1, by striking out "10" and inserting 112026/90AJB/HB1260A02468 - 1 -123456789101112131415 See A02468 in the context of HB1260

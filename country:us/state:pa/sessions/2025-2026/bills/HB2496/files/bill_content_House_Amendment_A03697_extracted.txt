@@ -1,0 +1,10 @@
+Title: Amendment 3697 to House Bill 2496 P.N. 3381, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03697
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3697 to House Bill 2496 P.N. 3381, Regular Session 2025-2026 H2496B3381A03697 DMS:AAS 06/16/26 #90 A03697AMENDMENTS TO HOUSE BILL NO. 2496Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 3381Amend Bill, page 2, lines 15 and 16, by striking out "As used in this section, the term "data center" shall mean a " and inserting As used in this section, the following words and phrases shall have the meanings given to them in this subsection unless the context clearly indicates otherwise:"Data center." AAmend Bill, page 2, by inserting between lines 21 and 22"Municipality." The term includes a city of the first class.2026/90DMS/HB2496A03697 - 1 -123456789 See A03697 in the context of HB2496

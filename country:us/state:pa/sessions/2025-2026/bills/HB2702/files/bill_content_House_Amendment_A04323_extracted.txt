@@ -1,0 +1,10 @@
+Title: Amendment 4323 to House Bill 2702 P.N. 3773, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04323
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4323 to House Bill 2702 P.N. 3773, Regular Session 2025-2026 H2702B3773A04323 NAD:CDM 09/28/26 #90 A04323AMENDMENTS TO HOUSE BILL NO. 2702Sponsor: REPRESENTATIVE KEPHARTPrinter's No. 3773Amend Bill, page 1, line 2, by inserting after "containment," providing for mandated health benefits obligatory review andAmend Bill, page 1, lines 6 and 7, by striking out all of said lines and inserting Section 1. Title 35 of the Pennsylvania Consolidated Statutes is amended by adding a section to read:§ 3307.1. Mandated health benefits obligatory review.Before a bill relating to a mandated health benefit or health insurance coverage is considered for the first time by either the Senate or the House of Representatives, the council shall review the proposed mandate and make recommendations according to the procedures established under section 3307 (relating to mandated health benefits).Section 2. Section 3317 of Title 35 is repealed:Amend Bill, page 1, line 11, by striking out "2" and inserting 32026/90NAD/HB2702A04323 - 1 -1234567891011121314151617 See A04323 in the context of HB2702

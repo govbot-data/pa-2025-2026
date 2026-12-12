@@ -1,0 +1,10 @@
+Title: Amendment 2141 to Senate Bill 315 P.N. 1307, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02141
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2141 to Senate Bill 315 P.N. 1307, Regular Session 2025-2026 S0315B1307A02141 MSP:CMH 11/12/25 #90 A02141AMENDMENTS TO SENATE BILL NO. 315Sponsor: SENATOR PITTMANPrinter's No. 1307Amend Bill, page 84, line 23, by inserting after "SCHOOLS" for non-special education students 2025/90MSP/SB0315A02141 - 1 -12 See A02141 in the context of SB315
