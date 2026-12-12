@@ -1,0 +1,10 @@
+Title: Amendment 1056 to House Bill 928 P.N. 1833, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01056
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1056 to House Bill 928 P.N. 1833, Regular Session 2025-2026 H0928B1833A01056 AJB:JSL 06/11/25 #90 A01056AMENDMENTS TO HOUSE BILL NO. 928Sponsor: REPRESENTATIVE KOSIEROWSKIPrinter's No. 1833Amend Bill, page 3, line 8, by inserting after "PREMEASURED", weight-basedAmend Bill, page 4, line 14, by striking out "MAY" and inserting shall2025/90AJB/HB0928A01056 - 1 -12345 See A01056 in the context of HB928

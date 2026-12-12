@@ -1,0 +1,10 @@
+Title: Amendment 3534 to House Bill 2499 P.N. 3384, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03534
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3534 to House Bill 2499 P.N. 3384, Regular Session 2025-2026 H2499B3384A03534 SFR:CMH 06/08/26 #90 A03534AMENDMENTS TO HOUSE BILL NO. 2499Sponsor: REPRESENTATIVE JAMESPrinter's No. 3384Amend Bill, page 2, line 3, by inserting after "investments." Investments shall be made subject to the prudent investor rule as provided for under 20 Pa.C.S. § 7203 (relating to prudent investor rule).2026/90SFR/HB2499A03534 - 1 -1234 See A03534 in the context of HB2499

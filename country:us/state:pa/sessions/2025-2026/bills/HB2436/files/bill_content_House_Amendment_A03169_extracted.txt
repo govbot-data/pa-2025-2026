@@ -1,0 +1,10 @@
+Title: Amendment 3169 to House Bill 2436 P.N. 3246, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03169
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3169 to House Bill 2436 P.N. 3246, Regular Session 2025-2026 H2436B3246A03169 NAD:CMH 05/01/26 #90 A03169AMENDMENTS TO HOUSE BILL NO. 2436Sponsor: REPRESENTATIVE SCHWEYERPrinter's No. 3246Amend Bill, page 1, line 6, by striking out the period after "reduction" and inserting ; and, in Keystone Telepresence Education Grant Program, further providing for Keystone Telepresence Education Grant Program.Amend Bill, page 1, by inserting between lines 19 and 20Section 2. Section 1503-J(d) of the act is amended and the section is amended by adding a subsection to read:Section 1503-J. Keystone Telepresence Education Grant Program.* * *(d) Allocation.--To award grants under the program, the department [shall] may use up to $300,000 annually of undistributed funds not expended, encumbered or committed from appropriations for grants and subsidies made to the department to award grants. The funds shall be transferred by the Secretary of the Budget to a restricted account as necessary to award grants and, when transferred, are appropriated to carry out the provisions of this article.* * *(f) Transfer.--The Secretary of the Budget shall transfer $1,394,560.19 from the restricted account under subsection (d) to the Talent Recruitment Account established under section 1505-K(a).Amend Bill, page 1, line 20, by striking out "2" and inserting 32026/90NAD/HB2436A03169 - 1 -12345678910111213141516171819202122232425 See A03169 in the context of HB2436

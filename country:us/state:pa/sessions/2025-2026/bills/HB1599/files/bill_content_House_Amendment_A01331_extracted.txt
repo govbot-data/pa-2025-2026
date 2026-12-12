@@ -1,0 +1,10 @@
+Title: Amendment 1331 to House Bill 1599 P.N. 1913, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01331
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1331 to House Bill 1599 P.N. 1913, Regular Session 2025-2026 H1599B1913A01331 MAB:CMH 06/25/25 #90 A01331AMENDMENTS TO HOUSE BILL NO. 1599Sponsor: REPRESENTATIVE MARCELLPrinter's No. 1913Amend Bill, page 2, line 11, by inserting after "public" and favors the use and development of reliable baseload generation over less reliable intermittent power generation2025/90MAB/HB1599A01331 - 1 -123 See A01331 in the context of HB1599

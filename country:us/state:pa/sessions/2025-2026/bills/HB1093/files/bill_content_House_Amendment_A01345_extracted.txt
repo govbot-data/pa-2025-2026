@@ -1,0 +1,10 @@
+Title: Amendment 1345 to House Bill 1093 P.N. 1210, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01345
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1345 to House Bill 1093 P.N. 1210, Regular Session 2025-2026 H1093B1210A01345 DMS:EJH 06/25/25 #90 A01345AMENDMENTS TO HOUSE BILL NO. 1093Sponsor: REPRESENTATIVE SMITHPrinter's No. 1210Amend Bill, page 1, lines 6 and 7, by striking out all of said lines and inserting Section 1. Section 4581(a)(2)(i) and (b) of Title 75 of the Pennsylvania Consolidated Statutes are amended to read:Amend Bill, page 2, by inserting between lines 3 and 4(b) Offense.--(1) Anyone who fails to comply with the provisions of subsection (a)(1) or (1.1) commits a summary offense and shall, upon conviction, be sentenced to pay a fine of $75. The court imposing and collecting any such fines shall transfer the fines thus collected to the State Treasurer for deposit in the Child Passenger Restraint Fund, pursuant to section 4582 (relating to Child Passenger Restraint Fund).(2) Anyone who violates subsection (a)(2) or (3) commits a summary offense and shall, upon conviction, be sentenced to pay a fine of $10. No person shall be convicted of a violation of subsection (a)(2)(ii) unless the person is also convicted of another violation of this title which occurred at the same time. No costs as described in 42 Pa.C.S. § 1725.1 (relating to costs) shall be imposed for summary conviction of subsection (a)(2) or (3).(3) Anyone who violates subsection (a)(2)(i)(B) and is under 18 years of age may not be charged with more than one violation, regardless of the number of unsecured vehicle occupants 8 years of age or older but under 18 years of age, committed at the same time and place.(4) Conviction under this subsection shall not constitute a moving violation.* * *2025/90DMS/HB1093A01345 - 1 -1234567891011121314151617181920212223242526272829 See A01345 in the context of HB1093
