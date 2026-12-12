@@ -1,0 +1,10 @@
+Title: Amendment 395 to House Bill 960 P.N. 1460, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00395
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 395 to House Bill 960 P.N. 1460, Regular Session 2025-2026 H0960B1460A00395 AJB:CMH 04/23/25 #90 A00395AMENDMENTS TO HOUSE BILL NO. 960Sponsor: REPRESENTATIVE NEILSONPrinter's No. 1460Amend Bill, page 6, line 29, by striking out "18" and inserting 302025/90AJB/HB0960A00395 - 1 -123 See A00395 in the context of HB960

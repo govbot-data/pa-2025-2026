@@ -1,0 +1,10 @@
+Title: Amendment 177 to Senate Bill 92 P.N. 0047, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00177
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 177 to Senate Bill 92 P.N. 0047, Regular Session 2025-2026 S0092B0047A00177 AJB:EJH 03/19/25 #90 A00177AMENDMENTS TO SENATE BILL NO. 92Sponsor: SENATOR BAKERPrinter's No. 47Amend Bill, page 2, line 10, by inserting a bracket before "(2)"Amend Bill, page 2, line 13, by inserting a bracket after "act."Amend Bill, page 2, lines 15 through 18, by striking out all of lines 15 through 17 and "(ii)" in line 18 and inserting (i)Amend Bill, page 2, line 21, by striking out "(iii)" and inserting (ii)2025/90AJB/SB0092A00177 - 1 -12345678910 See A00177 in the context of SB92

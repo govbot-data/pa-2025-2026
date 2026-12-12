@@ -1,0 +1,10 @@
+Title: Amendment 102 to House Bill 861 P.N. 0889, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00102
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 102 to House Bill 861 P.N. 0889, Regular Session 2025-2026 H0861B0889A00102 AJB:CMH 03/12/25 #90 A00102AMENDMENTS TO HOUSE BILL NO. 861Sponsor: REPRESENTATIVE PASHINSKIPrinter's No. 889Amend Bill, page 2, line 24, by striking out "in 60 days" and inserting immediately2025/90AJB/HB0861A00102 - 1 -123 See A00102 in the context of HB861

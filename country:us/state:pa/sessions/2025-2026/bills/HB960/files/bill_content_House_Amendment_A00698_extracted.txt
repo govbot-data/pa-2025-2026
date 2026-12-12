@@ -1,0 +1,10 @@
+Title: Amendment 698 to House Bill 960 P.N. 1460, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00698
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 698 to House Bill 960 P.N. 1460, Regular Session 2025-2026 H0960B1460A00698 PWK:EJH 05/12/25 #90 A00698AMENDMENTS TO HOUSE BILL NO. 960Sponsor: REPRESENTATIVE WARNERPrinter's No. 1460Amend Bill, page 3, by inserting after line 30(viii) The person demonstrates the ability to read and speak the English language to the extent that the person meets the requirements of 49 CFR 391.11(b)(2) (relating to general qualifications of drivers) and any other English language proficiency requirements contained in any guidance or policy document issued by the Federal Motor Carrier Safety Administration regarding the enforcement of, or compliance with, 49 CFR 391.11(b)(2).2025/90PWK/HB0960A00698 - 1 -123456789 See A00698 in the context of HB960

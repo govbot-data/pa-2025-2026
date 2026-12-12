@@ -1,0 +1,10 @@
+Title: Amendment 3563 to House Bill 1678 P.N. 3549, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03563
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3563 to House Bill 1678 P.N. 3549, Regular Session 2025-2026 H1678B3549A03563 MAB:JMT 06/09/26 #90 A03563AMENDMENTS TO HOUSE BILL NO. 1678Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 3549Amend Bill, page 7, lines 13 through 20, by striking out all of said lines and inserting (b) Amount of rebate.--Each approved claimant shall receive a rebate in an amount equal to the amount of local school real estate taxes paid by the approved claimant in the current fiscal year less the amount paid in the year the claimant turned 64 years of age, or if the claimant is not at least 65 years of age, the amount paid in the year the eligible individual residing in the claimant's homestead turned 64 years of age.2026/90MAB/HB1678A03563 - 1 -123456789 See A03563 in the context of HB1678
