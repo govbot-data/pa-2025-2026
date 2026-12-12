@@ -1,0 +1,10 @@
+Title: Amendment 4336 to House Bill 2365 P.N. 3190, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04336
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4336 to House Bill 2365 P.N. 3190, Regular Session 2025-2026 H2365B3190A04336 DMS:EJH 09/28/26 #90 A04336AMENDMENTS TO HOUSE BILL NO. 2365Sponsor: SENATOR ROTHMANPrinter's No. 3190Amend Bill, page 2, line 9, by inserting after "device", weaponAmend Bill, page 7, line 2, by striking out "or has participated"Amend Bill, page 10, line 27, by striking out the bracket before "The"Amend Bill, page 10, line 30, by striking out the bracket after "Commonwealth."Amend Bill, page 12, line 24, by striking out "18" and inserting 17Amend Bill, page 13, line 4, by striking out "18" and inserting 17Amend Bill, page 15, lines 3 through 10, by striking out all of lines 3 through 9 and "(2) For" in line 10 and inserting (d) Accompaniment.--For2026/90DMS/HB2365A04336 - 1 -1234567891011121314151617 See A04336 in the context of HB2365

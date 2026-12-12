@@ -1,0 +1,10 @@
+Title: Amendment 1974 to House Bill 1924 P.N. 2398, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01974
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1974 to House Bill 1924 P.N. 2398, Regular Session 2025-2026 H1924B2398A01974 SFR:AAS 10/23/25 #90 A01974AMENDMENTS TO HOUSE BILL NO. 1924Sponsor: REPRESENTATIVE METZGARPrinter's No. 2398Amend Bill, page 2, by inserting between lines 28 and 29"Load forecast." Information used to estimate future peak demand within a utility service territory that is provided to and utilized by PJM to establish the reliability requirement used in the capacity market. The term does not include short-term or day-ahead forecasts used for market operations.2025/90SFR/HB1924A01974 - 1 -123456 See A01974 in the context of HB1924

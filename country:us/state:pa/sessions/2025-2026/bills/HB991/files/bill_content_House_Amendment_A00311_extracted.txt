@@ -1,0 +1,10 @@
+Title: Amendment 311 to House Bill 991 P.N. 1082, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00311
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 311 to House Bill 991 P.N. 1082, Regular Session 2025-2026 H0991B1082A00311 DMS:EJH 04/08/25 #90 A00311AMENDMENTS TO HOUSE BILL NO. 991Sponsor: REPRESENTATIVE FREEMANPrinter's No. 1082Amend Bill, page 3, lines 24 through 30; page 4, lines 1 through 3; by striking out all of said lines on said pages and inserting (a) Funding.--(1) For the purposes of funding the construction, maintenance and operation of storm water management facilities, systems and plans authorized under this article, a township may assess reasonable and uniform fees based in whole or in part on the characteristics of the property benefited by the facilities, systems and plans.(2) In establishing the fees, the township may include a measure of a property's impervious surface as determined by the township. All properties containing impervious surface are presumed to benefit from a township's storm water planning, management and implementation. For purposes of this paragraph, the term "impervious surface" means an area, material, structure, surface or improvement that does not allow or that reduces or prevents infiltration of water into soil, including compacted dirt, gravel, concrete, asphalt, roads, sidewalks, parking lots, driveways, patios, roofs, garages and storage sheds.(3) In establishing the fees, the township shall consider and provide appropriate exemptions or credits for properties which have installed and are maintaining storm water management facilities that meet best management practices and are approved or inspected by the township.2025/90DMS/HB0991A00311 - 1 -1234567891011121314151617181920212223242526 See A00311 in the context of HB991

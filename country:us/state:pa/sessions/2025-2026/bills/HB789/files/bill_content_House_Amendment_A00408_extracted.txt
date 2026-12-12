@@ -1,0 +1,10 @@
+Title: Amendment 408 to House Bill 789 P.N. 0813, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00408
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 408 to House Bill 789 P.N. 0813, Regular Session 2025-2026 H0789B0813A00408 NES:JMT 04/23/25 #90 A00408AMENDMENTS TO HOUSE BILL NO. 789Sponsor: REPRESENTATIVE M. BROWNPrinter's No. 813Amend Bill, page 1, line 3, by inserting after "definitions", for establishment of a programAmend Bill, page 2, by inserting between lines 21 and 22Section 3. Section 4303(1) of Title 12 is amended by adding a subparagraph to read:§ 4303. Establishment of a program.The following apply:(1) A municipality with a community or economic development department or county may establish a property assessed clean energy program by adopting an ordinance or resolution that will establish the program, define the district and provide other operational standards and guidelines, which shall include, but not be limited to, the following:* * *(iv) Allow a business or property owner to opt out of any assessment collected for the purposes of an electric vehicle charging infrastructure project.* * *Amend Bill, page 2, line 22, by striking out "3" and inserting 4Amend Bill, page 3, line 14, by striking out "4" and inserting 52025/90NES/HB0789A00408 - 1 -12345678910111213141516171819202122232425 See A00408 in the context of HB789

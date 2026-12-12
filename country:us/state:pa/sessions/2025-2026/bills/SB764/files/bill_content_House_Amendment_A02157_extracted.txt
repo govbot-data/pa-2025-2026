@@ -1,0 +1,10 @@
+Title: Amendment 2157 to Senate Bill 764 P.N. 0820, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02157
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2157 to Senate Bill 764 P.N. 0820, Regular Session 2025-2026 S0764B0820A02157 DMS:AAS 11/17/25 #90 A02157AMENDMENTS TO SENATE BILL NO. 764Sponsor: REPRESENTATIVE FREEMANPrinter's No. 820Amend Bill, page 3, line 24, by striking out "November 1, 2021" and inserting the effective date of this section2025/90DMS/SB0764A02157 - 1 -123 See A02157 in the context of SB764
