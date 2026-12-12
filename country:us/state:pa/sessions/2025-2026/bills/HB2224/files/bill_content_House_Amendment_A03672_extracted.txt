@@ -1,0 +1,10 @@
+Title: Amendment 3672 to House Bill 2224 P.N. 3555, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03672
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3672 to House Bill 2224 P.N. 3555, Regular Session 2025-2026 H2224B3555A03672 AJB:JMT 06/15/26 #90 A03672AMENDMENTS TO HOUSE BILL NO. 2224Sponsor: REPRESENTATIVE ROWEPrinter's No. 3555Amend Bill, page 1, lines 1 through 16; pages 2 through 31, lines 1 through 30; page 32, lines 1 through 26; by striking out all of said lines on said pages and inserting Amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in rates and distribution systems, providing for capacity market price caps.The General Assembly of the Commonwealth of Pennsylvania hereby enacts as follows:Section 1. Title 66 of the Pennsylvania Consolidated Statutes is amended by adding a section to read:§ 1331. Capacity market price caps.The Commonwealth may not participate in the setting, negotiation or imposition of a price cap related to a capacity market administered by PJM Interconnection , L.L.C., regional transmission organization or its successor , unless the price cap results in proportional reductions in capacity costs for each state within the service territory of PJM Interconnection , L.L.C., regional transmission organization or its successor, as reflected in the results of the Base Residual Auction.Section 2. This act shall take effect in 60 days.2026/90AJB/HB2224A03672 - 1 -1234567891011121314151617181920 See A03672 in the context of HB2224

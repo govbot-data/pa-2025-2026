@@ -1,0 +1,10 @@
+Title: Amendment 1335 to House Bill 129 P.N. 1875, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01335
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1335 to House Bill 129 P.N. 1875, Regular Session 2025-2026 H0129B1875A01335 LKK:CMH 06/25/25 #90 A01335AMENDMENTS TO HOUSE BILL NO. 129Sponsor: REPRESENTATIVE BOROWSKIPrinter's No. 1875Amend Bill, page 2, line 30, by striking out "thirty" and inserting thirty-fiveAmend Bill, page 5, line 8, by striking out "60" and inserting 1802025/90LKK/HB0129A01335 - 1 -123456 See A01335 in the context of HB129

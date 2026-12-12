@@ -1,0 +1,10 @@
+Title: Amendment 568 to Senate Bill 226 P.N. 0179, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00568
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 568 to Senate Bill 226 P.N. 0179, Regular Session 2025-2026 S0226B0179A00568 MAB:CMH 05/09/25 #90 A00568AMENDMENTS TO SENATE BILL NO. 226Sponsor: SENATOR MUTHPrinter's No. 179Amend Bill, page 1, line 10, by striking out the period after "definitions" and inserting ; and, in requirements and prohibitions, providing for entities, boards, commissions and funding records.Amend Bill, page 2, by inserting between lines 13 and 14Section 2. The act is amended by adding a section to read:Section 307. Entities, boards, commissions and funding records.The following shall apply to public records:(1) An entity, board or commission whose membership includes a government official or elected official shall provide public records in accordance with this act.(2) An entity that has partnerships, collaborations or research contracts with Commonwealth entities, agencies or officials shall provide public records in accordance with this act. The public records shall include information about donors to the entity or its affiliates.(3) An entity that receives taxpayer funding in the form of grants, appropriations or loans, or is regulated by a Commonwealth agency or local agency shall provide public records in accordance with this act.Amend Bill, page 2, line 14, by striking out "2" and inserting 32025/90MAB/SB0226A00568 - 1 -1234567891011121314151617181920212223 See A00568 in the context of SB226

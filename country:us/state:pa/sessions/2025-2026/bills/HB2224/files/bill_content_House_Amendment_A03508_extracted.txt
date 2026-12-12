@@ -1,0 +1,10 @@
+Title: Amendment 3508 to House Bill 2224 P.N. 3414, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03508
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3508 to House Bill 2224 P.N. 3414, Regular Session 2025-2026 H2224B3414A03508 SFR:CMH 06/08/26 #90 A03508AMENDMENTS TO HOUSE BILL NO. 2224Sponsor: REPRESENTATIVE BURGOSPrinter's No. 3414Amend Bill, page 32, by inserting between lines 19 and 20(d) Duty to serve.--Nothing in this subchapter relieves a covered utility of its obligation and duty to serve customers through continued investment in maintaining a reliable infrastructure through continued investment and utilizing a qualified workforce to do so.2026/90SFR/HB2224A03508 - 1 -123456 See A03508 in the context of HB2224

@@ -1,0 +1,10 @@
+Title: Amendment 3042 to House Bill 2439 P.N. 3245, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03042
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3042 to House Bill 2439 P.N. 3245, Regular Session 2025-2026 H2439B3245A03042 AJB:JMT 04/24/26 #90 A03042AMENDMENTS TO HOUSE BILL NO. 2439Sponsor: REPRESENTATIVE SOLOMONPrinter's No. 3245Amend Bill, page 2, line 19, by inserting a bracket before "July"Amend Bill, page 2, line 19, by inserting after "1"] January 1Amend Bill, page 2, line 26, by striking out all of said line and inserting Section 2. The amendment of 51 Pa.C.S. § 9304(f) and (h) shall apply beginning with grants awarded for calendar year 2028.Section 3. This act shall take effect January 1, 2027.2026/90AJB/HB2439A03042 - 1 -12345678910 See A03042 in the context of HB2439

@@ -1,0 +1,10 @@
+Title: Amendment 1080 to House Bill 129 P.N. 1875, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01080
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1080 to House Bill 129 P.N. 1875, Regular Session 2025-2026 H0129B1875A01080 PWK:CDM 06/11/25 #90 A01080AMENDMENTS TO HOUSE BILL NO. 129Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 1875Amend Bill, page 4, lines 4 through 6, by striking out all of lines 4 and 5 and "(II)" in line 6 and inserting (I)Amend Bill, page 4, line 9, by striking out "(III)" and inserting (II)Amend Bill, page 4, line 14, by striking out "(IV)" and inserting (III)Amend Bill, page 4, line 16, by striking out "(V)" and inserting (IV)Amend Bill, page 4, line 17, by striking out "(VI)" and inserting (V)Amend Bill, page 4, line 20, by striking out "(VII)" and inserting (VI)2025/90PWK/HB0129A01080 - 1 -123456789101112131415161718 See A01080 in the context of HB129

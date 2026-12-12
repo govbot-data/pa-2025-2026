@@ -1,0 +1,10 @@
+Title: Amendment 3591 to House Bill 2224 P.N. 3555, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03591
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3591 to House Bill 2224 P.N. 3555, Regular Session 2025-2026 H2224B3555A03591 NES:CMH 06/15/26 #90 A03591AMENDMENTS TO HOUSE BILL NO. 2224Sponsor: REPRESENTATIVE HOGANPrinter's No. 3555Amend Bill, page 32, by inserting between lines 25 and 26(e) Nonapplicability.--The provisions of this subchapter that relate to default authorized return or the alternative equity auction shall not apply to any covered utility's spending for Federal or State mandated reliability, public health or safety related projects.2026/90NES/HB2224A03591 - 1 -123456 See A03591 in the context of HB2224
