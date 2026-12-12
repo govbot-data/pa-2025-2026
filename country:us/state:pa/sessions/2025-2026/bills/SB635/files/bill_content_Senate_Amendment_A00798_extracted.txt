@@ -1,0 +1,10 @@
+Title: Amendment 798 to Senate Bill 635 P.N. 0640, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00798
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 798 to Senate Bill 635 P.N. 0640, Regular Session 2025-2026 S0635B0640A00798 NES:EJH 05/30/25 #90 A00798AMENDMENTS TO SENATE BILL NO. 635Sponsor: SENATOR BAKERPrinter's No. 640Amend Bill, page 1, lines 1 through 3, by striking out all of said lines and inserting Amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, providing for sentencing for offenses committed near drug and alcohol recovery houses.Amend Bill, page 1, lines 6 through 18; page 2, lines 1 through 7; by striking out all of said lines on said pages and inserting Section 1. Title 42 of the Pennsylvania Consolidated Statutes is amended by adding a section to read:§ 9720.9. Sentencing for offenses committed near drug and alcohol recovery houses.(a) Sentencing enhancement.--The Pennsylvania Commission on Sentencing, in accordance with section 2154 (relating to adoption of guidelines for sentencing), shall provide for a sentencing enhancement for an offense committed under section 13(a)(12), (14) or (30) of the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, where the offense was committed within 1,000 feet of the real property on which a drug and alcohol recovery house is located.(b) Definition.--As used in this section, the term "drug and alcohol recovery house" means the same as defined under section 2311-A of the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929.Section 2. This act shall take effect in 60 days.2025/90NES/SB0635A00798 - 1 -123456789101112131415161718192021222324252627 See A00798 in the context of SB635

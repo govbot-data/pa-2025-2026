@@ -1,0 +1,10 @@
+Title: Amendment 2351 to House Bill 1961 P.N. 2551, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02351
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2351 to House Bill 1961 P.N. 2551, Regular Session 2025-2026 H1961B2551A02351 AJB:CMH 01/23/26 #90 A02351AMENDMENTS TO HOUSE BILL NO. 1961Sponsor: SENATOR STEFANOPrinter's No. 2551Amend Bill, page 36, by inserting between lines 13 and 14(c) Implementation.--The State Board of Medicine and the State Board of Osteopathic Medicine shall have the following duties:(1) Promulgate temporary regulations necessary to implement this act under 63 Pa.C.S. § 3120 (relating to temporary rulemaking authority) within one year of the effective date of this paragraph.(2) Accept compact privilege applications and issue compact privileges under this act within one year of the effective date of this paragraph.Amend Bill, page 36, line 25, by striking out "in 60 days ONE YEAR" and inserting immediately2026/90AJB/HB1961A02351 - 1 -1234567891011121314 See A02351 in the context of HB1961
