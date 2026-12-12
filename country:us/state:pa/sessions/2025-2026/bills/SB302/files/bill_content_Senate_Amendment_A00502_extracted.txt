@@ -1,0 +1,10 @@
+Title: Amendment 502 to Senate Bill 302 P.N. 0236, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00502
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 502 to Senate Bill 302 P.N. 0236, Regular Session 2025-2026 S0302B0236A00502 DMS:JMT 05/05/25 #90 A00502AMENDMENTS TO SENATE BILL NO. 302Sponsor: SENATOR BAKERPrinter's No. 236Amend Bill, page 2, lines 2 through 10, by striking out all of said lines and inserting (1.1) $25 shall be distributed to the sheriff, who shall:(i) forward the amount to the entity that performed service of the petition and order under subsection (f); or(ii) retain the amount if the sheriff performed service of the petition and order under subsection (f).2025/90DMS/SB0302A00502 - 1 -123456789 See A00502 in the context of SB302

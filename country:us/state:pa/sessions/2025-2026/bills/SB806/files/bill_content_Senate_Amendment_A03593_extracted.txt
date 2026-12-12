@@ -1,0 +1,10 @@
+Title: Amendment 3593 to Senate Bill 806 P.N. 1690, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03593
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3593 to Senate Bill 806 P.N. 1690, Regular Session 2025-2026 S0806B1690A03593 NAD:CMH 06/10/26 #90 A03593AMENDMENTS TO SENATE BILL NO. 806Sponsor: SENATOR PISCIOTTANOPrinter's No. 1690Amend Bill, page 5, lines 27 and 28, by striking out "KNOWINGLY, RECKLESSLY OR WILLFULLY"2026/90NAD/SB0806A03593 - 1 -12 See A03593 in the context of SB806

@@ -1,0 +1,10 @@
+Title: Amendment 3647 to House Bill 2544 P.N. 3451, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03647
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3647 to House Bill 2544 P.N. 3451, Regular Session 2025-2026 H2544B3451A03647 NAD:JMT 06/15/26 #90 A03647AMENDMENTS TO HOUSE BILL NO. 2544Sponsor: REPRESENTATIVE ANDERSONPrinter's No. 3451Amend Bill, page 2, by inserting between lines 1 and 2"Employe." As defined in section 1101-A."Employe organization." As defined in section 1101-A.Amend Bill, page 5, by inserting between lines 15 and 16(j) Notwithstanding any other provision of this act, an employe may elect to no longer be represented by an employe organization and instead enter into an agreement under this section.2026/90NAD/HB2544A03647 - 1 -12345678 See A03647 in the context of HB2544
