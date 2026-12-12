@@ -1,0 +1,10 @@
+Title: Amendment 2018 to House Bill 1995 P.N. 2516, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02018
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2018 to House Bill 1995 P.N. 2516, Regular Session 2025-2026 H1995B2516A02018 SFR:AAS 10/28/25 #90 A02018AMENDMENTS TO HOUSE BILL NO. 1995Sponsor: REPRESENTATIVE GROVEPrinter's No. 2516Amend Bill, page 1, lines 19 through 21, by striking out all of said lines and inserting Section 1. Section 404(e)(2)(v) of the act of December 5, 1936 (2nd Sp.Sess., 1937 P.L.2897, No.1), known as the Unemployment Compensation Law, is amended by adding a subparagraph to read:Amend Bill, page 1, line 25, by striking out the bracket before "2025"Amend Bill, page 1, line 25, by striking out "] 2027"Amend Bill, page 2, lines 3 through 30; page 3, lines 1 through 6; by striking out all of said lines on said pages and inserting * * *(C) Notwithstanding the application of an alternative calculation for "highest quarterly wages" required in this clause, the following shall apply:(I) An employe's qualifying wages in Part C of the table for the determination of rate and amount of benefits shall be based on the employe's earnings in the highest quarter in the employe's base year and not the "highest quarterly wages" calculated under this clause.(II) No employe shall be financially eligible for compensation if the employe's earnings in the highest quarter of the employe's base year exceed sixty-three per centum (63%) of the employe's total base year wages.2025/90SFR/HB1995A02018 - 1 -12345678910111213141516171819202122232425 See A02018 in the context of HB1995

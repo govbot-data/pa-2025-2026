@@ -1,0 +1,10 @@
+Title: Amendment 1383 to Senate Bill 246 P.N. 1009, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01383
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1383 to Senate Bill 246 P.N. 1009, Regular Session 2025-2026 S0246B1009A01383 NAD:EJH 06/26/25 #90 A01383AMENDMENTS TO SENATE BILL NO. 246Sponsor: REPRESENTATIVE GLEIMPrinter's No. 1009Amend Bill, page 2, by inserting between lines 15 and 16(a.1) A notification under subsection (a) shall be included in the report required under section 1319-B(b). Failure to comply with the provisions of this subsection shall disqualify a school entity from applying for and receiving a grant under Article XIII-B.Amend Bill, page 5, lines 16 through 18, by striking out "ANY KNIFE, CUTTING INSTRUMENT, CUTTING TOOL," in line 16 and all of lines 17 and 18 and inserting As defined in section 1301-A. 2025/90NAD/SB0246A01383 - 1 -12345678910 See A01383 in the context of SB246

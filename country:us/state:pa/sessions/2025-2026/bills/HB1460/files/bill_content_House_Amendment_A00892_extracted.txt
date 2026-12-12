@@ -1,0 +1,10 @@
+Title: Amendment 892 to House Bill 1460 P.N. 1821, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00892
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 892 to House Bill 1460 P.N. 1821, Regular Session 2025-2026 H1460B1821A00892 PWK:JMT 06/05/25 #90 A00892AMENDMENTS TO HOUSE BILL NO. 1460Sponsor: REPRESENTATIVE ROAEPrinter's No. 1821Amend Bill, page 4, by inserting between lines 19 and 20(3) A not-for-profit entity, nonprofit entity, nonprofit corporation, nonprofit association or similar entity, or an affiliate of a not-for-profit entity, nonprofit entity, nonprofit corporation, nonprofit association or similar entity, that owns, operates or controls or seeks to own, operate or control a health care entity.2025/90PWK/HB1460A00892 - 1 -1234567 See A00892 in the context of HB1460
