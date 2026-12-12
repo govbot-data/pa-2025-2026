@@ -1,0 +1,10 @@
+Title: Amendment 3158 to House Bill 1616 P.N. 1933, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03158
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3158 to House Bill 1616 P.N. 1933, Regular Session 2025-2026 H1616B1933A03158 PWK:EJH 05/01/26 #90 A03158AMENDMENTS TO HOUSE BILL NO. 1616Sponsor: REPRESENTATIVE SHUSTERMANPrinter's No. 1933Amend Bill, page 1, line 1, by striking out "Title" and inserting Titles 18 (Crimes and Offenses) andAmend Bill, page 1, line 2, by inserting after "Statutes," in offenses against the family, further providing for the offense of dealing in infant children; and,Amend Bill, page 1, lines 7 and 8, by striking out all of said lines and inserting Section 1. Section 4305 of Title 18 of the Pennsylvania Consolidated Statutes is amended to read:§ 4305. Dealing in infant children.(a) Offense defined.--A person is guilty of a [misdemeanor] felony of the first degree if he deals in humanity, by trading, bartering, buying, selling, or dealing in infant children.(b) Exclusion.--This section shall not apply to an otherwise legal surrogacy or adoption.(c) Definitions.--As used in this section, the term "infant child" means a child one year of age or younger.Section 2. Title 42 is amended by adding a section to read:Amend Bill, page 3, line 13, by striking out "2" and inserting 32026/90PWK/HB1616A03158 - 1 -12345678910111213141516171819202122 See A03158 in the context of HB1616

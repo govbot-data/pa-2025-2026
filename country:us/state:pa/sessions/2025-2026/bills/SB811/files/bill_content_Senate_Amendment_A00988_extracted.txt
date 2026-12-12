@@ -1,0 +1,10 @@
+Title: Amendment 988 to Senate Bill 811 P.N. 0901, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00988
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 988 to Senate Bill 811 P.N. 0901, Regular Session 2025-2026 S0811B0901A00988 NAD:EJH 06/09/25 #90 A00988AMENDMENTS TO SENATE BILL NO. 811Sponsor: SENATOR FARRYPrinter's No. 901Amend Bill, page 1, line 7, by striking out "Grant"Amend Bill, page 2, line 10, by striking out "The" and inserting In order to foster job creation and economic development in this Commonwealth by supporting small business formation and growth, theAmend Bill, page 2, line 29, by striking out "other sources" and inserting the CommonwealthAmend Bill, page 3, line 17, by inserting after "Administration." Funding may be used for technical and business assistance activities.2025/90NAD/SB0811A00988 - 1 -12345678910111213 See A00988 in the context of SB811

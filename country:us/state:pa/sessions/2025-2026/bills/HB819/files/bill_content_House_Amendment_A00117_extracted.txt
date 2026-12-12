@@ -1,0 +1,10 @@
+Title: Amendment 117 to House Bill 819 P.N. 0926, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00117
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 117 to House Bill 819 P.N. 0926, Regular Session 2025-2026 H0819B0926A00117 AJB:JMT 03/13/25 #90 A00117AMENDMENTS TO HOUSE BILL NO. 819Sponsor: REPRESENTATIVE SCHWEYERPrinter's No. 926Amend Bill, page 7, line 15, by inserting after "period." A school entity that offers less than eight rigorous courses of study shall be deemed an eligible school entity that may apply for an educator training grant under the program. In addition to any other academic areas, a school entity that receives an educator training grant under the program shall offer rigorous courses of study in core academic areas.Amend Bill, page 9, lines 27 through 30; page 10, lines 1 through 6; by striking out all of said lines on said pages and inserting (1) The department shall reimburse school entities 100% of the exam fee for each student at or below 185% of the Federal poverty threshold who completes an exam for a rigorous course of study for which the student may take an exam for college credit.(2) On an annual basis, each school entity shall certify to the department the amount of reimbursement due under paragraph (1) in accordance with guidelines developed by the department and posted on the department's publicly accessible Internet website.2025/90AJB/HB0819A00117 - 1 -123456789101112131415161718192021 See A00117 in the context of HB819

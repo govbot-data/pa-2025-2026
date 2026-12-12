@@ -1,0 +1,10 @@
+Title: Amendment 159 to House Bill 819 P.N. 0987, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00159
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 159 to House Bill 819 P.N. 0987, Regular Session 2025-2026 H0819B0987A00159 MSP:EJH 03/18/25 #90 A00159AMENDMENTS TO HOUSE BILL NO. 819Sponsor: REPRESENTATIVE COOPERPrinter's No. 987Amend Bill, page 10, by inserting between lines 23 and 24(d) Student dual credit subsidy.--Subject to funding appropriated for this purpose, beginning with the 2025-2026 school year, for high school students at or below 185% of the Federal poverty level, the following shall apply:(1) The department shall reimburse a school entity 100% of the tuition rate per credit associated with a high school student who is enrolled in a dual credit course through an agreement entered into in accordance with section 1525.(2) On an annual basis, each school entity shall certify to the department the amount of reimbursement due under paragraph (1) in accordance with guidelines developed by the department and posted on the department's publicly accessible Internet website.2025/90MSP/HB0819A00159 - 1 -1234567891011121314 See A00159 in the context of HB819

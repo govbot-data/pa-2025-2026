@@ -1,0 +1,10 @@
+Title: Amendment 6 to House Bill 190 P.N. 0137, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00006
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 6 to House Bill 190 P.N. 0137, Regular Session 2025-2026 H0190B0137A00006 LKK:CMH 01/21/25 #90 A00006AMENDMENTS TO HOUSE BILL NO. 190Sponsor: REPRESENTATIVE CURRYPrinter's No. 137Amend Bill, page 2, line 3, by striking out "department" and inserting Department of HealthAmend Bill, page 2, lines 3 and 4, by striking out "Department of Health " and inserting department2025/90LKK/HB0190A00006 - 1 -123456 See A00006 in the context of HB190
