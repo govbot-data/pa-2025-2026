@@ -1,0 +1,10 @@
+Title: Amendment 31 to House Bill 409 P.N. 0381, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00031
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 31 to House Bill 409 P.N. 0381, Regular Session 2025-2026 H0409B0381A00031 AJB:EJH 02/03/25 #90 A00031AMENDMENTS TO HOUSE BILL NO. 409Sponsor: REPRESENTATIVE KRUPAPrinter's No. 381Amend Bill, page 5, line 27, by striking out "or" and inserting a commaAmend Bill, page 5, line 27, by inserting after "reports" where it occurs the second time or clinical laboratory testsAmend Bill, page 6, lines 3 and 4, by striking out ", clinical laboratory"Amend Bill, page 6, line 23, by striking out "and clinical laboratories licensed or permitted" and inserting licensed2025/90AJB/HB0409A00031 - 1 -12345678910 See A00031 in the context of HB409

@@ -1,0 +1,10 @@
+Title: Amendment 2863 to Senate Bill 323 P.N. 0254, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02863
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2863 to Senate Bill 323 P.N. 0254, Regular Session 2025-2026 S0323B0254A02863 PWK:JMT 04/10/26 #90 A02863AMENDMENTS TO SENATE BILL NO. 323Sponsor: SENATOR MARTINPrinter's No. 254Amend Bill, page 20, by inserting between lines 16 and 17(4) The Commonwealth shall have no liability for defaults or failures associated with projects, issuers, obligors or related entities, whether located within or outside this Commonwealth.2026/90PWK/SB0323A02863 - 1 -12345 See A02863 in the context of SB323

@@ -1,0 +1,10 @@
+Title: Amendment 289 to House Bill 491 P.N. 0480, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00289
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 289 to House Bill 491 P.N. 0480, Regular Session 2025-2026 H0491B0480A00289 SFR:CMH 04/04/25 #90 A00289AMENDMENTS TO HOUSE BILL NO. 491Sponsor: REPRESENTATIVE KAUFFMANPrinter's No. 480Amend Bill, page 1, line 15, by inserting after "court" or an attorney authorized to make decisions concerning prosecution on behalf of the United States, including a United States Attorney or Judge Advocate General,2025/90SFR/HB0491A00289 - 1 -1234 See A00289 in the context of HB491
