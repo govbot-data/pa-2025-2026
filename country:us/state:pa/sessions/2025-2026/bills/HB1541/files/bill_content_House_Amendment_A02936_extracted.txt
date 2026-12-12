@@ -1,0 +1,10 @@
+Title: Amendment 2936 to House Bill 1541 P.N. 3195, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02936
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2936 to House Bill 1541 P.N. 3195, Regular Session 2025-2026 H1541B3195A02936 MSP:JMT 04/15/26 #90 A02936AMENDMENTS TO HOUSE BILL NO. 1541Sponsor: REPRESENTATIVE BRIGGSPrinter's No. 3195Amend Bill, page 2, lines 5 and 6, by striking out "provisions or terms in a construction contract which are void and unenforceable" and inserting construction contracts2026/90MSP/HB1541A02936 - 1 -1234 See A02936 in the context of HB1541

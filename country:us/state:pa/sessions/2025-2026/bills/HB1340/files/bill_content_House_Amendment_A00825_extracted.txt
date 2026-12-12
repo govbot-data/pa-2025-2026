@@ -1,0 +1,10 @@
+Title: Amendment 825 to House Bill 1340 P.N. 1638, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00825
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 825 to House Bill 1340 P.N. 1638, Regular Session 2025-2026 H1340B1638A00825 AJB:JMT 06/02/25 #90 A00825AMENDMENTS TO HOUSE BILL NO. 1340Sponsor: REPRESENTATIVE STRUZZIPrinter's No. 1638Amend Bill, page 4, lines 25 and 26, by striking out all of said linesAmend Bill, page 5, lines 4 and 5, by striking out all of said lines2025/90AJB/HB1340A00825 - 1 -1234 See A00825 in the context of HB1340

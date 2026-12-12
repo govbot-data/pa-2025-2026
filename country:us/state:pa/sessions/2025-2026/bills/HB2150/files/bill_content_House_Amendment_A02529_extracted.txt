@@ -1,0 +1,10 @@
+Title: Amendment 2529 to House Bill 2150 P.N. 2777, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02529
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2529 to House Bill 2150 P.N. 2777, Regular Session 2025-2026 H2150B2777A02529 NES:CDM 02/24/26 #90 A02529AMENDMENTS TO HOUSE BILL NO. 2150Sponsor: REPRESENTATIVE DONAHUEPrinter's No. 2777Amend Bill, page 1, lines 13 through 17; page 2, line 1; by striking out all of said lines on said pages and inserting "Data center." A facility, campus of facilities or interconnected array of facilities that may be composed of one or more businesses, owners or tenants, that meet all of the following:(1) Are predominantly used to house working servers or similar data storage systems.(2) Have uninterruptible energy supply or generator backup power, cooling systems, towers and other temperature control infrastructure.(3) Have a peak electric demand of 10 megawatts or greater.Amend Bill, page 2, by inserting between lines 3 and 4"Electric distribution company." The term shall mean the same as defined under 66 Pa.C.S. § 2803 (relating to definitions).Amend Bill, page 2, line 22, by inserting after "The" estimatedAmend Bill, page 2, line 22, by inserting after "during" the data center'sAmend Bill, page 3, line 4, by inserting after "on-site" or off-siteAmend Bill, page 3, line 7, by inserting after "on-site" or off-siteAmend Bill, page 3, lines 8 through 10, by striking out all of lines 8 and 9 and "(9)" in line 10 and inserting (8)Amend Bill, page 3, line 15, by striking out "(10) The" and 2026/90NES/HB2150A02529 - 1 -1234567891011121314151617181920212223242526272829 inserting (9) An estimation of theAmend Bill, page 3, line 18, by striking out "(11)" and inserting (10)Amend Bill, page 4, line 26, by striking out "energy" and inserting electricAmend Bill, page 4, line 27, by inserting after "center" in violation2026/90NES/HB2150A02529 - 2 -12345678910 See A02529 in the context of HB2150

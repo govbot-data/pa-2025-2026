@@ -1,0 +1,10 @@
+Title: Amendment 1021 to House Bill 1308 P.N. 1502, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01021
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1021 to House Bill 1308 P.N. 1502, Regular Session 2025-2026 H1308B1502A01021 NAD:JMT 06/10/25 #90 A01021AMENDMENTS TO HOUSE BILL NO. 1308Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 1502Amend Bill, page 1, lines 13 and 14, by striking out all of line 13 and "3302" in line 14 and inserting 3301Amend Bill, page 1, line 15, by striking out "3303" and inserting 3302Amend Bill, page 1, lines 16 through 19; page 2, lines 1 through 26; by striking out all of lines 16 through 19 on page 1, all of lines 1 through 25 and "§ 3302" in line 26 on page 2 and inserting § 3301Amend Bill, page 3, line 10, by striking out "3303" and inserting 33022025/90NAD/HB1308A01021 - 1 -1234567891011121314 See A01021 in the context of HB1308
