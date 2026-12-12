@@ -1,0 +1,10 @@
+Title: Amendment 431 to House Bill 804 P.N. 0832, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00431
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 431 to House Bill 804 P.N. 0832, Regular Session 2025-2026 H0804B0832A00431 MAB:AAS 04/28/25 #90 A00431AMENDMENTS TO HOUSE BILL NO. 804Sponsor: REPRESENTATIVE BURGOSPrinter's No. 832Amend Bill, page 1, line 11, by striking out "definitions" and inserting a definitionAmend Bill, page 2, lines 2 through 26, by striking out all of said linesAmend Bill, page 3, lines 11 through 26, by striking out all of said linesAmend Bill, page 3, line 27, by striking out all of said line and inserting "Recreational vehicle." As defined in section 102 of the act of December 22, 1983 (P.L.306, No.84), known as the Board of Vehicles Act.2025/90MAB/HB0804A00431 - 1 -123456789101112 See A00431 in the context of HB804

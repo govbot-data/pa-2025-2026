@@ -1,0 +1,10 @@
+Title: Amendment 1461 to House Bill 589 P.N. 1069, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01461
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1461 to House Bill 589 P.N. 1069, Regular Session 2025-2026 H0589B1069A01461 MSP:JMT 07/02/25 #90 A01461AMENDMENTS TO HOUSE BILL NO. 589Sponsor: REPRESENTATIVE HAMMPrinter's No. 1069Amend Bill, page 21, lines 18 through 20, by striking out all of said lines and inserting (c) Fund transfer.--(1) The sum of $10,000,000 is transferred from the General Fund to the insurance fund for the fiscal year July 1, 2025, through June 30, 2026.(2) If, upon completion of an annual examination and audit under section 513, the board determines that the total asset value of the insurance fund is at least $20,000,000, the sum of $10,000,000 is transferred from the insurance fund to the General Fund, if the transfer would not impair the solvency of the insurance fund.2025/90MSP/HB0589A01461 - 1 -123456789101112 See A01461 in the context of HB589

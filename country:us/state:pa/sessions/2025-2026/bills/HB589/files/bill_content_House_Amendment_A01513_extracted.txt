@@ -1,0 +1,10 @@
+Title: Amendment 1513 to House Bill 589 P.N. 2096, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01513
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1513 to House Bill 589 P.N. 2096, Regular Session 2025-2026 H0589B2096A01513 MSP:JMT 07/08/25 #90 A01513AMENDMENTS TO HOUSE BILL NO. 589Sponsor: REPRESENTATIVE J. HARRISPrinter's No. 2096Amend Bill, page 21, lines 6 through 21, by striking out all of lines 6 through 20 and "(C)" in line 21 and inserting (a)Amend Bill, page 22, line 1, by striking out "(d)" and inserting (b)2025/90MSP/HB0589A01513 - 1 -123456 See A01513 in the context of HB589

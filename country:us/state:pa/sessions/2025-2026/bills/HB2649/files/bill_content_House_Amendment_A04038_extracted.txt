@@ -1,0 +1,10 @@
+Title: Amendment 4038 to House Bill 2649 P.N. 3663, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04038
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4038 to House Bill 2649 P.N. 3663, Regular Session 2025-2026 H2649B3663A04038 SFR:CMH 06/29/26 #90 A04038AMENDMENTS TO HOUSE BILL NO. 2649Sponsor: REPRESENTATIVE WARRENPrinter's No. 3663Amend Bill, page 4, lines 26 through 29, by striking out ". The term includes an impairment of fertility caused" in line 26 and all of lines 27 through 29 and inserting , including surgery, chemotherapy, radiation or another medical treatment for cancer with a potential side effect of impaired fertility.2026/90SFR/HB2649A04038 - 1 -123456 See A04038 in the context of HB2649
