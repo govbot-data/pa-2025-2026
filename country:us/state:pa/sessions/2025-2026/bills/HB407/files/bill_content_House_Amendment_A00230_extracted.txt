@@ -1,0 +1,10 @@
+Title: Amendment 230 to House Bill 407 P.N. 0379, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00230
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 230 to House Bill 407 P.N. 0379, Regular Session 2025-2026 H0407B0379A00230 NES:AAS 03/25/25 #90 A00230AMENDMENTS TO HOUSE BILL NO. 407Sponsor: REPRESENTATIVE LABSPrinter's No. 379Amend Bill, page 5, by inserting between lines 14 and 15(c.5) Restitution for unauthorized location tracking offense.--The cost to remove any technological device under subsection (c.1) on any person or property shall be imposed on the defendant.2025/90NES/HB0407A00230 - 1 -12345 See A00230 in the context of HB407

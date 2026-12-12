@@ -1,0 +1,10 @@
+Title: Amendment 2095 to House Bill 1522 P.N. 1781, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02095
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2095 to House Bill 1522 P.N. 1781, Regular Session 2025-2026 H1522B1781A02095 IBD:JMT 11/06/25 #90 A02095AMENDMENTS TO HOUSE BILL NO. 1522Sponsor: REPRESENTATIVE BURGOSPrinter's No. 1781Amend Bill, page 3, lines 19 through 21, by striking out all of said lines and inserting Section 6. Municipal enforcement and liability.If a municipality has elected to enforce the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, the municipality shall enforce this act. The municipality shall have the right to inspect buildings and levy penalties for violations of this act. If a municipality has not elected to enforce the Pennsylvania Construction Code Act, the Department of Labor and Industry shall enforce this act. A person shall not have a claim for relief against a municipality that enforces this act in good faith.Amend Bill, page 4, line 5, by striking out "may" and inserting does2025/90IBD/HB1522A02095 - 1 -123456789101112131415 See A02095 in the context of HB1522

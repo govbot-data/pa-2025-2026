@@ -1,0 +1,10 @@
+Title: Amendment 744 to House Bill 853 P.N. 1487, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00744
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 744 to House Bill 853 P.N. 1487, Regular Session 2025-2026 H0853B1487A00744 NAD:AAS 05/14/25 #90 A00744AMENDMENTS TO HOUSE BILL NO. 853Sponsor: REPRESENTATIVE MAKOPrinter's No. 1487Amend Bill, page 1, line 8, by inserting after "penalties,"" further providing for installment payment of taxes; andAmend Bill, page 1, lines 12 through 14, by striking out all of said lines and inserting Section 1. Section 11(a) of the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, is amended to read:Section 11. Installment Payment of Taxes.--(a) Any taxing district shall have power to provide by ordinance or resolution for the collection and payment of its taxes in not more than [four] twelve installments. Where payment of taxes is made on the installment basis, no abatement or discount shall be allowed on said taxes.* * *Section 2. The act is amended by adding a section to read:Amend Bill, page 2, line 26, by striking out "2" and inserting 32025/90NAD/HB0853A00744 - 1 -123456789101112131415161718 See A00744 in the context of HB853

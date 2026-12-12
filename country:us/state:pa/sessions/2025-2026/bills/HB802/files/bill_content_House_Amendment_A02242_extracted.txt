@@ -1,0 +1,10 @@
+Title: Amendment 2242 to House Bill 802 P.N. 0830, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02242
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2242 to House Bill 802 P.N. 0830, Regular Session 2025-2026 H0802B0830A02242 NAD:JMT 12/10/25 #90 A02242AMENDMENTS TO HOUSE BILL NO. 802Sponsor: REPRESENTATIVE MENTZERPrinter's No. 830Amend Bill, page 1, line 11, by inserting after "records"; and, in judicial review, further providing for fee limitationsAmend Bill, page 2, by inserting between lines 23 and 24Section 2. Section 1307 of the act is amended by adding a subsection to read:Section 1307. Fee limitations.* * *(d.1) Electronic records.--If an agency receives a request for a record that is maintained electronically and will be provided to the requester electronically, the agency may impose a fee, not exceeding 15¢ per megabyte, for the preparation of the electronic record.* * *Amend Bill, page 2, line 24, by striking out "2" and inserting 32025/90NAD/HB0802A02242 - 1 -12345678910111213141516 See A02242 in the context of HB802

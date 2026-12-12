@@ -1,0 +1,10 @@
+Title: Amendment 1732 to House Resolution 317 P.N. 2308, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01732
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1732 to House Resolution 317 P.N. 2308, Regular Session 2025-2026 H0317R2308A01732 NAD:AAS 09/19/25 #90 A01732AMENDMENTS TO HOUSE RESOLUTION NO. 317Sponsor: REPRESENTATIVE PASHINSKIPrinter's No. 2308Amend Resolution, page 1, line 1, by striking out "month" and inserting monthsAmend Resolution, page 1, line 1, by inserting after "2025" and September 2026Amend Resolution, page 2, line 22, by striking out "month" and inserting monthsAmend Resolution, page 2, line 22, by inserting after "2025" and September 20262025/90NAD/HR0317A01732 - 1 -12345678910 See A01732 in the context of HR317

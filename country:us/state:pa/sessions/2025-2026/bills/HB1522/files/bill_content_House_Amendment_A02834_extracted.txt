@@ -1,0 +1,10 @@
+Title: Amendment 2834 to House Bill 1522 P.N. 2708, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02834
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2834 to House Bill 1522 P.N. 2708, Regular Session 2025-2026 H1522B2708A02834 NES:EJH 04/09/26 #90 A02834AMENDMENTS TO HOUSE BILL NO. 1522Sponsor: REPRESENTATIVE BURGOSPrinter's No. 2708Amend Bill, page 2, by inserting between lines 20 and 21"State system." The State System of Higher Education established under Article XX-A of the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949.Amend Bill, page 6, by inserting between lines 11 and 12Section 11. State system building requirements.(a) Applicability.--Except as provided under subsection (b), this act shall not apply to the State system and the State system's State-owned and State-affiliated buildings, including residence halls.(b) Requirements of State system.--(1) Within 180 days of the effective date of this subsection, the governing body of the State system shall develop and adopt a comprehensive fuel gas safety policy.(2) The policy developed under paragraph (1) shall, at a minimum:(i) Address the identification, evaluation and mitigation of risks associated with fuel gas systems and fuel gas-fired equipment.(ii) Require State system universities to install or retrofit fuel gas detectors where appropriate in accordance with manufacturer requirements and applicable National Fire Protection Association standards within three years of the effective date of this section.(3) Installation or retrofitting shall not be required in any location where centralized monitoring systems, networked detection systems or other technologies are already in use that meet or exceed performance requirements for fuel gas detection.Amend Bill, page 6, line 12, by striking out "11" and inserting 122026/90NES/HB1522A02834 - 1 -1234567891011121314151617181920212223242526272829303132 See A02834 in the context of HB1522
