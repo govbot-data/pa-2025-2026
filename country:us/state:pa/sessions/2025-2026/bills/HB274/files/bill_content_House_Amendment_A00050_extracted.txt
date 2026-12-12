@@ -1,0 +1,10 @@
+Title: Amendment 50 to House Bill 274 P.N. 0374, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00050
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 50 to House Bill 274 P.N. 0374, Regular Session 2025-2026 H0274B0374A00050 AJB:JMT 02/03/25 #90 A00050AMENDMENTS TO HOUSE BILL NO. 274Sponsor: REPRESENTATIVE DAWKINSPrinter's No. 374Amend Bill, page 3, line 7, by striking out "twenty (120)" and inserting fifty (150)Amend Bill, page 3, line 15, by striking out "twenty (120)" and inserting fifty (150)2025/90AJB/HB0274A00050 - 1 -123456 See A00050 in the context of HB274

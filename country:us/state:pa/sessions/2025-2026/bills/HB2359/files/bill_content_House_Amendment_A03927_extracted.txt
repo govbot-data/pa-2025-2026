@@ -1,0 +1,10 @@
+Title: Amendment 3927 to House Bill 2359 P.N. 3684, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03927
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3927 to House Bill 2359 P.N. 3684, Regular Session 2025-2026 CORRECTIVE REPRINT TO A03831H2359B3684A03927 NAD:EJH 06/24/26 #90 A03927AMENDMENTS TO HOUSE BILL NO. 2359Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 3684Amend Bill, page 10, line 23, by striking out "IN 60 DAYS" and inserting immediately2026/90NAD/HB2359A03927 - 1 -123 See A03927 in the context of HB2359

@@ -1,0 +1,10 @@
+Title: Amendment 1280 to House Bill 593 P.N. 0601, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01280
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1280 to House Bill 593 P.N. 0601, Regular Session 2025-2026 H0593B0601A01280 MAB:CMH 06/24/25 #90 A01280AMENDMENTS TO HOUSE BILL NO. 593Sponsor: REPRESENTATIVE NEILSONPrinter's No. 601Amend Bill, page 1, lines 8 through 10, by striking out all of said lines and inserting Section 1. Section 7305(a) and (c) of Title 75 of the Pennsylvania Consolidated Statutes are amended and the section is amended by adding subsections to read:Amend Bill, page 2, by inserting between lines 9 and 10(d) Additional notice.--In addition to the requirements of subsection (c), a salvor may publish an electronic copy of the notice under subsection (c) on the publicly accessible Internet website of the newspaper under subsection (c) or any other publicly accessible Internet website that has the primary purpose of posting advertisements or notices.(e) Failure to publish.--If written notice is not timely published in a newspaper under subsection (c), notice under subsection (d) shall be valid on the date of publication under subsection (d), if any. Notice under this subsection shall satisfy the requirements of subsection (c).Section 2. Sections 7307 and 7309(a) and (b) of Title 75 are amended to read:Amend Bill, page 3, line 17, by striking out "2" and inserting 32025/90MAB/HB0593A01280 - 1 -12345678910111213141516171819202122 See A01280 in the context of HB593

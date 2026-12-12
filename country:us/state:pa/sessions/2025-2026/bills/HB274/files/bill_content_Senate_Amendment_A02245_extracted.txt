@@ -1,0 +1,10 @@
+Title: Amendment 2245 to House Bill 274 P.N. 2674, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02245
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2245 to House Bill 274 P.N. 2674, Regular Session 2025-2026 H0274B2674A02245 NES:CMH 12/09/25 #90 A02245AMENDMENTS TO HOUSE BILL NO. 274Sponsor: SENATOR ROBINSONPrinter's No. 2674Amend Bill, page 6, line 18, by striking out "2027" and inserting 2028Amend Bill, page 6, line 25, by striking out "2028" and inserting 2029Amend Bill, page 7, line 24, by striking out "2028" and inserting 2029Amend Bill, page 8, line 13, by striking out "The" and inserting Except as provided under paragraph (3), theAmend Bill, page 8, line 13, by inserting after "404(e)(2)(v)" and (vi)Amend Bill, page 8, by inserting between lines 14 and 15(3) The addition of section 404(e)(2)(v)(C) of the act shall take effect in three years.Amend Bill, page 8, line 15, by striking out "(3)" and inserting (4)Amend Bill, page 8, line 16, by striking out "(4)" and inserting (5)2025/90NES/HB0274A02245 - 1 -123456789101112131415161718192021222324 See A02245 in the context of HB274

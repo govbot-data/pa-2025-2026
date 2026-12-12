@@ -1,0 +1,10 @@
+Title: Amendment 2850 to House Bill 711 P.N. 0730, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02850
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2850 to House Bill 711 P.N. 0730, Regular Session 2025-2026 H0711B0730A02850 SFR:AAS 04/08/26 #90 A02850AMENDMENTS TO HOUSE BILL NO. 711Sponsor: REPRESENTATIVE IRVINPrinter's No. 730Amend Bill, page 1, line 19, by striking out "A neurodevelopmental disorder" and inserting Autism spectrum disorder asAmend Bill, page 2, lines 1 and 2, by striking out "(DSM-5) that includes autistic disorder, Asperger's" in line 1 and all of line 2 and inserting , Text Revisions (DSM-5-TR).Amend Bill, page 2, line 18, by striking out "A" and inserting An approvedAmend Bill, page 2, lines 18 through 20, by striking out "home licensed by the" in line 18, all of line 19 and "of Human Services" in line 20 and inserting residenceAmend Bill, page 2, line 22, by inserting after "A" licensed2026/90SFR/HB0711A02850 - 1 -12345678910111213141516 See A02850 in the context of HB711
