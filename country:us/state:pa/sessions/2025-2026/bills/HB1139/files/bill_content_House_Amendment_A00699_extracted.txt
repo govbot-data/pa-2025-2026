@@ -1,0 +1,10 @@
+Title: Amendment 699 to House Bill 1139 P.N. 1259, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00699
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 699 to House Bill 1139 P.N. 1259, Regular Session 2025-2026 H1139B1259A00699 PWK:CDM 05/12/25 #90 A00699AMENDMENTS TO HOUSE BILL NO. 1139Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 1259Amend Bill, page 3, line 23, by striking out "and" and inserting (5) incorporates a third-party certified water filter certified to NSF/ANSI 53 for lead reduction; andAmend Bill, page 3, line 24, by striking out "(5)" and inserting (6)2025/90PWK/HB1139A00699 - 1 -1234567 See A00699 in the context of HB1139

@@ -1,0 +1,10 @@
+Title: Amendment 3840 to Senate Bill 1260 P.N. 1763, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03840
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3840 to Senate Bill 1260 P.N. 1763, Regular Session 2025-2026 S1260B1763A03840 SFR:AAS 06/23/26 #90 A03840AMENDMENTS TO SENATE BILL NO. 1260Sponsor: REPRESENTATIVE T. JONESPrinter's No. 1763Amend Bill, page 13, lines 7 through 10, by striking out all of lines 7 through 9 and "(3)" in line 10 and inserting (2)2026/90SFR/SB1260A03840 - 1 -123 See A03840 in the context of SB1260

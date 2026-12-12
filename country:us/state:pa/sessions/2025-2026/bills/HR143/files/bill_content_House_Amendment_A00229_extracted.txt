@@ -1,0 +1,10 @@
+Title: Amendment 229 to House Resolution 143 P.N. 1123, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00229
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 229 to House Resolution 143 P.N. 1123, Regular Session 2025-2026 H0143R1123A00229 LKK:CMH 03/25/25 #90 A00229AMENDMENTS TO HOUSE RESOLUTION NO. 143Sponsor: REPRESENTATIVE KAUFFMANPrinter's No. 1123Amend Resolution, page 2, lines 9 through 16, by striking out all of said lines2025/90LKK/HR0143A00229 - 1 -12 See A00229 in the context of HR143

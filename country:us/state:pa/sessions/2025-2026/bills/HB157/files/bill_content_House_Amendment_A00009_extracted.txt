@@ -1,0 +1,10 @@
+Title: Amendment 9 to House Bill 157 P.N. 0099, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00009
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 9 to House Bill 157 P.N. 0099, Regular Session 2025-2026 H0157B0099A00009 AJB:EJH 01/24/25 #90 A00009AMENDMENTS TO HOUSE BILL NO. 157Sponsor: REPRESENTATIVE FRANKELPrinter's No. 99Amend Bill, page 2, by inserting between lines 10 and 11"Dental hygienist." As defined in section 2 of the act of May 1, 1933 (P.L.216, No.76), known as The Dental Law."Dentist." An individual licensed in the practice of dentistry under The Dental Law.Amend Bill, page 3, by inserting between lines 11 and 12"Practice of dentistry." As defined in section 2 of The Dental Law.Amend Bill, page 3, line 12, by striking out "or" where it occurs the first time and inserting a commaAmend Bill, page 3, line 13, by inserting after "midwife", dentist or dental hygienist2025/90AJB/HB0157A00009 - 1 -123456789101112 See A00009 in the context of HB157

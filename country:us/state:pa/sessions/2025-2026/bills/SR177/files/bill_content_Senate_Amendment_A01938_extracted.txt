@@ -1,0 +1,10 @@
+Title: Amendment 1938 to Senate Resolution 177 P.N. 1243, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A01938
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1938 to Senate Resolution 177 P.N. 1243, Regular Session 2025-2026 S0177R1243A01938 PWK:EJH 10/20/25 #90 A01938AMENDMENTS TO SENATE RESOLUTION NO. 177Sponsor: SENATOR MASTRIANOPrinter's No. 1243Amend Resolution, page 3, line 14, by striking out "and"Amend Resolution, page 3, line 16, by inserting after "designee;" and(14) The president of the Pennsylvania Career Fire Chiefs Association or a designee;2025/90PWK/SR0177A01938 - 1 -123456 See A01938 in the context of SR177

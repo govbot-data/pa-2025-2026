@@ -1,0 +1,10 @@
+Title: Amendment 958 to House Bill 1431 P.N. 1667, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00958
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 958 to House Bill 1431 P.N. 1667, Regular Session 2025-2026 H1431B1667A00958 MAB:CMH 06/07/25 #90 A00958AMENDMENTS TO HOUSE BILL NO. 1431Sponsor: REPRESENTATIVE SMITHPrinter's No. 1667Amend Bill, page 6, line 10, by inserting after "2314(a)", (b)Amend Bill, page 7, line 4, by striking out all of said line and inserting [(b) Applicability.--This section shall not apply to an unarmed person who enters onto posted property for the sole purpose of retrieving a hunting dog.]2025/90MAB/HB1431A00958 - 1 -1234567 See A00958 in the context of HB1431

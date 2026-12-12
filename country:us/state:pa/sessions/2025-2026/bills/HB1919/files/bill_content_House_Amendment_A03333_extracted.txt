@@ -1,0 +1,10 @@
+Title: Amendment 3333 to House Bill 1919 P.N. 2547, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03333
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3333 to House Bill 1919 P.N. 2547, Regular Session 2025-2026 H1919B2547A03333 MSP:EJH 05/27/26 #90 A03333AMENDMENTS TO HOUSE BILL NO. 1919Sponsor: REPRESENTATIVE FRIELPrinter's No. 2547Amend Bill, page 1, lines 15 and 16, by striking out "in the course of public school employment " and inserting if the injury occurred in the performance of the public school employe's duties authorized by public school policyAmend Bill, page 4, by inserting between lines 6 and 7(c) Nothing in this section, including a determination related to a public school employe's eligibility for injury leave or any related pay or benefits under this section, shall be binding upon the adjudication of the public school employe's eligibility for workers' compensation benefits under the "Workers' Compensation Act."Amend Bill, page 4, line 7, by striking out "(c)" and inserting (d)2026/90MSP/HB1919A03333 - 1 -1234567891011121314 See A03333 in the context of HB1919

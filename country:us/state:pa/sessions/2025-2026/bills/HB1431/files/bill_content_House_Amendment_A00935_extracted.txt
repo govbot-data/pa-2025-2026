@@ -1,0 +1,10 @@
+Title: Amendment 935 to House Bill 1431 P.N. 1667, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00935
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 935 to House Bill 1431 P.N. 1667, Regular Session 2025-2026 H1431B1667A00935 SFR:EJH 06/06/25 #90 A00935AMENDMENTS TO HOUSE BILL NO. 1431Sponsor: REPRESENTATIVE B. MILLERPrinter's No. 1667Amend Bill, page 6, line 10, by inserting after "amended" and the section is amended by adding a subsectionAmend Bill, page 7, by inserting between lines 21 and 22(c.1) Restoration.--Upon the dismissal or dropping of charges under this section against a person, or upon a finding that a person is not guilty of a violation of this section, the person's privilege to hunt or take game or wildlife within this Commonwealth shall immediately be restored.2025/90SFR/HB1431A00935 - 1 -12345678 See A00935 in the context of HB1431
