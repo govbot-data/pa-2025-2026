@@ -1,0 +1,10 @@
+Title: Amendment 3389 to House Bill 2109 P.N. 3172, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03389
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3389 to House Bill 2109 P.N. 3172, Regular Session 2025-2026 H2109B3172A03389 MAB:CMH 06/01/26 #90 A03389AMENDMENTS TO HOUSE BILL NO. 2109Sponsor: REPRESENTATIVE KHANPrinter's No. 3172Amend Bill, page 1, line 3, by striking out "prohibiting"Amend Bill, page 1, lines 8 through 16; page 2, lines 1 through 7; by striking out all of said lines on said pages and inserting § 307. Occupancy limits.(a) Authorization.--Subject to subsection (b), a local government may limit occupancy to five individuals who are not related through blood, marriage, adoption or foster care and who live together in a single dwelling based on:(1) demonstrated health and safety standards, including any applicable building or construction code or standards promulgated by regulation under the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, fire code regulations or wastewater and water quality standards of the Department of Environmental Protection; or(2) whether the individuals are matriculated students at a college or university.(b) Prohibition.--A local government may not limit the number of individuals who live together in a single dwelling based on their familial relationship.(c) Construction.--Nothing in this section shall be construed to affect the authority, under other law, of a local government to limit occupancy of a facility licensed by the Commonwealth.Amend Bill, page 2, line 8, by striking out "(b)" and inserting (d)2026/90MAB/HB2109A03389 - 1 -123456789101112131415161718192021222324252627 See A03389 in the context of HB2109

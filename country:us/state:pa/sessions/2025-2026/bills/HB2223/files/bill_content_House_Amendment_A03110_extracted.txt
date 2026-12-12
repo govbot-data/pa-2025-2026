@@ -1,0 +1,10 @@
+Title: Amendment 3110 to House Bill 2223 P.N. 3177, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03110
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3110 to House Bill 2223 P.N. 3177, Regular Session 2025-2026 H2223B3177A03110 PWK:AAS 04/28/26 #90 A03110AMENDMENTS TO HOUSE BILL NO. 2223Sponsor: REPRESENTATIVE FIEDLERPrinter's No. 3177Amend Bill, page 2, line 28, by striking out "EVIDENCE" and inserting Report Amend Bill, page 2, line 29, by striking out "EVIDENCE" and inserting a report documenting Amend Bill, page 3, lines 9 through 15, by striking out all of said lines and inserting (c) Rebuttable presumption.--Where an applicant includes an analysis of advanced transmission technologies, there shall be a rebuttable presumption that the electric distribution company has considered appropriate advanced transmission technologies for the proposed transmission infrastructure.(d) Conditional approval.--If, upon consideration of record evidence, the commission determines it is in the public interest, the commission may, as a condition of approving an application, and in addition to any other relief granted, order the applicant to integrate advanced transmission technologies to help fully or partially resolve the need identified in the application.( e) Competitive bids.--For each transmission siting application subject to a competitive bid process, the commission shall give full consideration for the regional benefits identified in the application.Amend Bill, page 3, line 16, by striking out "(D)" and inserting ( f ) Amend Bill, page 3, line 21, by striking out "(E)" and inserting ( g ) 2026/90PWK/HB2223A03110 - 1 -123456789101112131415161718192021222324252627282930 Amend Bill, page 3, line 25, by striking out "(F)" and inserting ( h ) 2026/90PWK/HB2223A03110 - 2 -123 See A03110 in the context of HB2223

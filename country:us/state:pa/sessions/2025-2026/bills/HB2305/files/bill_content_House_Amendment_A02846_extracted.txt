@@ -1,0 +1,10 @@
+Title: Amendment 2846 to House Bill 2305 P.N. 3036, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02846
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2846 to House Bill 2305 P.N. 3036, Regular Session 2025-2026 H2305B3036A02846 NAD:CMH 04/10/26 #90 A02846AMENDMENTS TO HOUSE BILL NO. 2305Sponsor: REPRESENTATIVE SAMUELSONPrinter's No. 3036Amend Bill, page 3, line 18, by striking out "in 60 days." and inserting January 1, 2027, or in 90 days, whichever is later.2026/90NAD/HB2305A02846 - 1 -123 See A02846 in the context of HB2305
