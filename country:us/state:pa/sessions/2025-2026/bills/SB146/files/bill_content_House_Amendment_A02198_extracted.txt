@@ -1,0 +1,10 @@
+Title: Amendment 2198 to Senate Bill 146 P.N. 1320, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02198
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2198 to Senate Bill 146 P.N. 1320, Regular Session 2025-2026 S0146B1320A02198 MSP:AAS 11/25/25 #90 A02198AMENDMENTS TO SENATE BILL NO. 146Sponsor: REPRESENTATIVE GILLENPrinter's No. 1320Amend Bill, page 3, line 21, by inserting after "METRICS" in consultation with the Auditor General Amend Bill, page 7, line 10, by striking out "2026" and inserting 20282025/90MSP/SB0146A02198 - 1 -12345 See A02198 in the context of SB146

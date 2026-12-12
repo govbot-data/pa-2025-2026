@@ -1,0 +1,10 @@
+Title: Amendment 2140 to House Bill 144 P.N. 2445, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02140
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2140 to House Bill 144 P.N. 2445, Regular Session 2025-2026 H0144B2445A02140 SFR:JMT 11/12/25 #90 A02140AMENDMENTS TO HOUSE BILL NO. 144Sponsor: REPRESENTATIVE McNEILLPrinter's No. 2445Amend Bill, page 6, line 16, by striking out "involved parties" and inserting victimsAmend Bill, page 6, line 19, by striking out "complaining witness" and inserting victimAmend Bill, page 6, line 21, by striking out "complaining witness's" and inserting victim'sAmend Bill, page 6, line 23, by striking out "witness's" and inserting victim's2025/90SFR/HB0144A02140 - 1 -123456789101112 See A02140 in the context of HB144

@@ -1,0 +1,10 @@
+Title: Amendment 448 to Senate Bill 686 P.N. 0675, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00448
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 448 to Senate Bill 686 P.N. 0675, Regular Session 2025-2026 S0686B0675A00448 NES:JMT 04/30/25 #90 A00448AMENDMENTS TO SENATE BILL NO. 686Sponsor: SENATOR DUSHPrinter's No. 675Amend Bill, page 1, lines 1 through 10, by striking out all of said lines and inserting Amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in falsification and intimidation, further providing for the offense of tampering with public records or information.Amend Bill, page 1, lines 13 through 22, by striking out all of said lines and inserting Section 1. Section 4911(b) of Title 18 of the Pennsylvania Consolidated Statutes is amended to read:§ 4911. Tampering with public records or information.* * *(b) Grading.--An offense under this section is a misdemeanor of the second degree unless the record, document or thing is the subject of a current request or appeal under the act of February 14, 2008 (P.L.6, No.3), known as the Right-to-Know Law, or the intent of the actor is to defraud or injure anyone, in which case the offense is a felony of the third degree.2025/90NES/SB0686A00448 - 1 -123456789101112131415161718 See A00448 in the context of SB686

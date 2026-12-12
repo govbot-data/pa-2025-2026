@@ -1,0 +1,10 @@
+Title: Amendment 777 to Senate Bill 308 P.N. 0324, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00777
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 777 to Senate Bill 308 P.N. 0324, Regular Session 2025-2026 S0308B0324A00777 LKK:JMT 05/29/25 #90 A00777AMENDMENTS TO SENATE BILL NO. 308Sponsor: REPRESENTATIVE KERWINPrinter's No. 324Amend Bill, page 6, line 3, by striking out "medicine" and inserting medicalAmend Bill, page 6, line 10, by striking out "medicine" and inserting medicalAmend Bill, page 6, line 17, by striking out "medicine" and inserting medical2025/90LKK/SB0308A00777 - 1 -123456789 See A00777 in the context of SB308
