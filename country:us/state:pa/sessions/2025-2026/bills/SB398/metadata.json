@@ -530,6 +530,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0398P0345.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -609,6 +620,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-24T09:47:46Z",
     "text_extraction_latest_update": "2026-12-12T15:29:09.791947Z",
-    "text_extraction_from_logs_update": "2026-10-24T09:47:46Z"
+    "text_extraction_from_logs_update": "2026-10-24T09:47:46Z",
+    "content_latest_update": "2026-12-31T14:39:51Z"
   }
 }

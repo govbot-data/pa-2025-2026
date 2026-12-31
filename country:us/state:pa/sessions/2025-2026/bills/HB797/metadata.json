@@ -494,6 +494,28 @@
   ],
   "documents": [
     {
+      "note": "House Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0797P0821.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/HB0797P0821.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Actuarial Note PN0821",
       "links": [
         {
@@ -546,6 +568,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T19:14:21Z",
     "text_extraction_latest_update": "2026-12-12T17:14:09.305824Z",
-    "text_extraction_from_logs_update": "2026-07-21T19:14:21Z"
+    "text_extraction_from_logs_update": "2026-07-21T19:14:21Z",
+    "content_latest_update": "2026-12-31T14:39:53Z"
   }
 }

@@ -208,6 +208,25 @@
       "classification": ""
     },
     {
+      "note": "Senate Amendment A03938",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03938",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03938?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03938?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN1038",
       "links": [
         {
@@ -276,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T19:14:20Z",
     "text_extraction_latest_update": "2026-12-12T16:14:43.928974Z",
-    "text_extraction_from_logs_update": "2026-07-21T19:14:20Z"
+    "text_extraction_from_logs_update": "2026-07-21T19:14:20Z",
+    "content_latest_update": "2026-12-31T14:39:52Z"
   }
 }
