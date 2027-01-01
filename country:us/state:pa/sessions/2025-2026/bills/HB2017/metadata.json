@@ -527,10 +527,6 @@
         {
           "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB2017P3686.pdf",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB2017P2556.pdf",
-          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -601,6 +597,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-24T09:47:46Z",
     "text_extraction_latest_update": "2026-12-12T15:48:07.855371Z",
-    "text_extraction_from_logs_update": "2026-10-24T09:47:46Z"
+    "text_extraction_from_logs_update": "2026-10-24T09:47:46Z",
+    "content_latest_update": "2027-01-01T14:58:36Z"
   }
 }

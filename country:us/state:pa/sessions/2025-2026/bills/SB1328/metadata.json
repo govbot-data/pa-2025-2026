@@ -521,17 +521,6 @@
       ],
       "date": "",
       "classification": ""
-    },
-    {
-      "note": "Senate Fiscal Note",
-      "links": [
-        {
-          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB1328P1983.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
     }
   ],
   "citations": [],
@@ -599,6 +588,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-24T09:47:47Z",
     "text_extraction_latest_update": "2026-12-12T15:14:26.294529Z",
-    "text_extraction_from_logs_update": "2026-10-24T09:47:47Z"
+    "text_extraction_from_logs_update": "2026-10-24T09:47:47Z",
+    "content_latest_update": "2027-01-01T14:58:35Z"
   }
 }

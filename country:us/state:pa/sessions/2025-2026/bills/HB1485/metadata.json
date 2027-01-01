@@ -334,17 +334,6 @@
   ],
   "documents": [
     {
-      "note": "House Fiscal Note",
-      "links": [
-        {
-          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1485P2881.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "Actuarial Note PN2881",
       "links": [
         {
@@ -400,6 +389,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T19:14:10Z",
     "text_extraction_latest_update": "2026-12-12T17:27:24.360828Z",
-    "text_extraction_from_logs_update": "2026-07-21T19:14:10Z"
+    "text_extraction_from_logs_update": "2026-07-21T19:14:10Z",
+    "content_latest_update": "2027-01-01T14:58:36Z"
   }
 }

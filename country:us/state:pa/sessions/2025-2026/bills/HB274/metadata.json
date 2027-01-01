@@ -803,6 +803,10 @@
         {
           "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0274P2683.pdf",
           "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0274P1026.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -898,7 +902,7 @@
     "logs_latest_update": "2026-07-21T19:14:18Z",
     "text_extraction_latest_update": "2026-12-31T14:42:43.948328Z",
     "text_extraction_from_logs_update": "2026-07-21T19:14:18Z",
-    "content_latest_update": "2026-12-31T14:39:53Z",
+    "content_latest_update": "2027-01-01T14:58:32Z",
     "text_extraction_from_content_update": "2026-12-31T14:39:53Z"
   }
 }

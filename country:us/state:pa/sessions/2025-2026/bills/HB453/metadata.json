@@ -670,6 +670,21 @@
         {
           "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0453P4080.pdf",
           "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0453P0435.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/HB0453P0435.pdf",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -730,7 +745,7 @@
     "logs_latest_update": "2026-10-24T09:47:47Z",
     "text_extraction_latest_update": "2026-12-31T14:43:03.131770Z",
     "text_extraction_from_logs_update": "2026-10-24T09:47:47Z",
-    "content_latest_update": "2026-12-31T14:39:51Z",
+    "content_latest_update": "2027-01-01T14:58:36Z",
     "text_extraction_from_content_update": "2026-12-31T14:39:51Z"
   }
 }
