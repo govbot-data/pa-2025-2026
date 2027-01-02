@@ -454,6 +454,8 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T19:14:18Z",
     "text_extraction_latest_update": "2026-12-12T15:06:54.437087Z",
-    "text_extraction_from_logs_update": "2026-07-21T19:14:18Z"
+    "text_extraction_from_logs_update": "2026-07-21T19:14:18Z",
+    "text_extraction_from_content_update": "versions-not-held",
+    "substance_rebuild": "pa/2025-2026:2027-01-02-builder-catch-up"
   }
 }

@@ -507,6 +507,7 @@
     "text_extraction_latest_update": "2026-12-31T14:42:44.948253Z",
     "text_extraction_from_logs_update": "2026-10-24T09:47:47Z",
     "content_latest_update": "2026-12-31T14:39:53Z",
-    "text_extraction_from_content_update": "2026-12-31T14:39:53Z"
+    "text_extraction_from_content_update": "2026-12-31T14:39:53Z",
+    "substance_rebuild": "pa/2025-2026:2027-01-02-builder-catch-up"
   }
 }
