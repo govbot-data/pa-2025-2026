@@ -1,0 +1,10 @@
+Title: Amendment 2965 to House Bill 1286 P.N. 2849, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A02965
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2965 to House Bill 1286 P.N. 2849, Regular Session 2025-2026 H1286B2849A02965 AJB:JMT 04/16/26 #90 A02965AMENDMENTS TO HOUSE BILL NO. 1286Sponsor: SENATOR COLLETTPrinter's No. 2849Amend Bill, page 5, line 16, by inserting after "the" where it occurs the first time Department of Labor and Industry, anAmend Bill, page 11, line 7, by inserting after "3.2." A third-party listing platform shall not be liable for reasonably relying on a representation by a rental operator that the rental operator completed the training required under section 3.2.2026/90AJB/HB1286A02965 - 1 -12345678 See A02965 in the context of HB1286

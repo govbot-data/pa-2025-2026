@@ -1,0 +1,10 @@
+Title: Amendment 1839 to House Bill 1874 P.N. 2328, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A01839
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 1839 to House Bill 1874 P.N. 2328, Regular Session 2025-2026 H1874B2328A01839 SFR:EJH 10/06/25 #90 A01839AMENDMENTS TO HOUSE BILL NO. 1874Sponsor: REPRESENTATIVE TWARDZIKPrinter's No. 2328Amend Bill, page 1, line 20, by inserting after "area" and providing for redevelopment authority use of incremental tax revenue in value capture areaAmend Bill, page 2, by inserting between lines 21 and 22Section 2. The act is amended by adding a section to read:Section 701.1. Redevelopment authority use of incremental tax revenue in value capture area.(a) Use of revenues generally.--If the designated management entity deposits incremental revenues in a separate tax increment fund for the benefit of a redevelopment authority under section 701, the redevelopment authority shall use the revenues within the value capture area.(b) Use of revenues after termination of TRID.--If participating municipalities, school districts and counties continue to deposit a portion of the incremental tax revenue from the value capture area into the separate tax increment fund for the benefit of the redevelopment authority after the termination of a TRID under section 701, the redevelopment authority shall use the revenues within the value capture area.Amend Bill, page 2, line 22, by striking out "2" and inserting 32025/90SFR/HB1874A01839 - 1 -12345678910111213141516171819202122 See A01839 in the context of HB1874

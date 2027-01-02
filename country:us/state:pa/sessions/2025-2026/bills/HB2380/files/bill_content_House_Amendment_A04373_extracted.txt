@@ -1,0 +1,10 @@
+Title: Amendment 4373 to House Bill 2380 P.N. 3630, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04373
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4373 to House Bill 2380 P.N. 3630, Regular Session 2025-2026 H2380B3630A04373 NES:MAC 09/29/26 #90 A04373AMENDMENTS TO HOUSE BILL NO. 2380Sponsor: REPRESENTATIVE MARGETASPrinter's No. 3630Amend Bill, page 13, by inserting between lines 22 and 23(i) the governing bodies of all municipalities in which any energy storage system under the contract is located have provided approval in writing to the commission and operator for the energy storage system to be constructed, installed and operated within the municipality prior to the energy storage system being procured and constructed;Amend Bill, page 13, line 23, by striking out "(i)" and inserting (ii)Amend Bill, page 13, line 25, by striking out "(ii)" and inserting (iii)Amend Bill, page 13, line 29, by striking out "(iii)" and inserting (iv)Amend Bill, page 14, line 2, by striking out "(IV)" and inserting (v) 2026/90NES/HB2380A04373 - 1 -1234567891011121314151617181920 See A04373 in the context of HB2380

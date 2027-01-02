@@ -1,0 +1,10 @@
+Title: Amendment 308 to House Bill 707 P.N. 0726, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A00308
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 308 to House Bill 707 P.N. 0726, Regular Session 2025-2026 H0707B0726A00308 MSP:JMT 04/07/25 #90 A00308AMENDMENTS TO HOUSE BILL NO. 707Sponsor: REPRESENTATIVE HILL-EVANSPrinter's No. 726Amend Bill, page 2, line 17, by striking out "80" and inserting 50Amend Bill, page 3, lines 13 through 19, by striking out all of said lines and inserting "Commonwealth-owned building." The State Capitol, the Governor's Residence, the Pennsylvania Judicial Center, the State Museum and any building titled to the Commonwealth of Pennsylvania in which the public comes to obtain services from the Commonwealth of Pennsylvania.2025/90MSP/HB0707A00308 - 1 -12345678910 See A00308 in the context of HB707

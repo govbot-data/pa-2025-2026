@@ -1,0 +1,10 @@
+Title: Amendment 3192 to Senate Bill 1286 P.N. 1604, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A03192
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3192 to Senate Bill 1286 P.N. 1604, Regular Session 2025-2026 S1286B1604A03192 NAD:JMT 05/04/26 #90 A03192AMENDMENTS TO SENATE BILL NO. 1286Sponsor: SENATOR J. WARDPrinter's No. 1604Amend Bill, page 1, line 2, by inserting after "Statutes," in licensing of drivers, further providing for suspension of operating privilege; and,Amend Bill, page 1, lines 8 and 9, by striking out all of said lines and inserting Section 1. Sections 1532(b)(1) and 3714(b) of Title 75 of the Pennsylvania Consolidated Statutes are amended to read:§ 1532. Suspension of operating privilege.* * *(b) Suspension.--(1) The department shall suspend the operating privilege of any driver for six months upon receiving a certified record of the driver's conviction of or an adjudication of delinquency based on any offense under the following provisions:Section 3367 (relating to racing on highways and trafficways).[Section 3714(b) (relating to careless driving).]Section 3734 (relating to driving without lights to avoid identification or arrest).Section 3736 (relating to reckless driving).Section 3743 (relating to accidents involving damage to attended vehicle or property).* * *Amend Bill, page 1, line 18, by inserting after "years" upon receiving a certified record of the driver's conviction or an adjudication of delinquency2026/90NAD/SB1286A03192 - 1 -123456789101112131415161718192021222324252627 See A03192 in the context of SB1286

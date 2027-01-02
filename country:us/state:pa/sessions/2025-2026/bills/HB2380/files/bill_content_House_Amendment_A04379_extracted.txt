@@ -1,0 +1,10 @@
+Title: Amendment 4379 to House Bill 2380 P.N. 3630, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04379
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4379 to House Bill 2380 P.N. 3630, Regular Session 2025-2026 H2380B3630A04379 NES:CDM 09/29/26 #90 A04379AMENDMENTS TO HOUSE BILL NO. 2380Sponsor: REPRESENTATIVE DAVANZOPrinter's No. 3630Amend Bill, page 3, by inserting between lines 12 and 13(iii) The energy mix required to adequately power the service territory, including the amount of reliable, baseload energy that is necessary.Amend Bill, page 3, line 13, by striking out "(III)" and inserting (iv)Amend Bill, page 3, line 17, by striking out "(IV)" and inserting (v) Amend Bill, page 3, line 22, by striking out "(V)" and inserting (vi) Amend Bill, page 3, line 27, by striking out "(VI)" and inserting (vii) Amend Bill, page 4, by inserting after line 30(4) The electric distribution company shall ensure that the storage systems procured do not discriminate based on the energy generation type and shall be storing energy in proportion to the energy mix currently on the grid, including energy generated from reliable, baseload energy sources.Amend Bill, page 5, line 7, by striking out "(4)" and inserting (5)2026/90NES/HB2380A04379 - 1 -12345678910111213141516171819202122232425 See A04379 in the context of HB2380

@@ -1,0 +1,10 @@
+Title: Amendment 4113 to House Bill 634 P.N. 3675, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04113
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 4113 to House Bill 634 P.N. 3675, Regular Session 2025-2026 H0634B3675A04113 AJB:AAS 07/01/26 #90 A04113AMENDMENTS TO HOUSE BILL NO. 634Sponsor: REPRESENTATIVE PUGHPrinter's No. 3675Amend Bill, page 2, line 4, by inserting after "COMMITTEE." If a school entity utilizes a panic alarm system in a school building, the school entity shall ensure that the panic alarm system is capable of directly transmitting a 911 communication to the public safety answering point that serves the area where the school building is located. If direct transmission to the public safety answering point is not available for the school building, the school entity shall ensure that the panic alarm system is capable of transmitting a 911 communication directly through another method approved by the public safety answering point.Amend Bill, page 2, line 27, by inserting after "ENFORCEMENT." The terms "911 communication" and "public safety answering point" shall have the meanings given to them in 35 Pa.C.S. § 5302 (relating to definitions).2026/90AJB/HB0634A04113 - 1 -12345678910111213141516 See A04113 in the context of HB634

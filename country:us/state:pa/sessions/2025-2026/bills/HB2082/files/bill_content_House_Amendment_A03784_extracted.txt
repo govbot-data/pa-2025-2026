@@ -1,0 +1,10 @@
+Title: Amendment 3784 to House Bill 2082 P.N. 2671, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03784
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3784 to House Bill 2082 P.N. 2671, Regular Session 2025-2026 H2082B2671A03784 SFR:AAS 06/22/26 #90 A03784AMENDMENTS TO HOUSE BILL NO. 2082Sponsor: REPRESENTATIVE DALEYPrinter's No. 2671Amend Bill, page 2, line 30, by striking out "monthly" and inserting quarterlyAmend Bill, page 3, lines 2 through 7, by striking out all of said lines and inserting (i) The address of each hotel or operator on behalf of which rents were collected.(ii) The amount of rent, including any accommodation fee, discount room charge or other taxable receipt and the amount of taxes remitted for each hotel or operator.Amend Bill, page 3, by inserting between lines 12 and 13(5) A county that enacts an ordinance shall post the ordinance and the accompanying regulations or forms, if any, on the publicly accessible Internet website of the county.(6) Information reported under this section shall be considered confidential taxpayer information and subject to 53 Pa.C.S. § 8437 (relating to confidentiality of tax information).2026/90SFR/HB2082A03784 - 1 -1234567891011121314151617 See A03784 in the context of HB2082

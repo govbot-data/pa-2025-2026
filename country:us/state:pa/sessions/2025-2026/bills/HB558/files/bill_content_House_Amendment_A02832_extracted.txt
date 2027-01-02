@@ -1,0 +1,10 @@
+Title: Amendment 2832 to House Bill 558 P.N. 0562, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A02832
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 2832 to House Bill 558 P.N. 0562, Regular Session 2025-2026 H0558B0562A02832 MAB:JMT 04/07/26 #90 A02832AMENDMENTS TO HOUSE BILL NO. 558Sponsor: REPRESENTATIVE MARKOSEKPrinter's No. 562Amend Bill, page 1, lines 14 through 19; page 2, line 1; by striking out "not charge a rental application fee of more" in line 14, all of lines 15 through 19 on page 1 and all of line 1 on page 2 and inserting only charge a fee that is reasonably related to the actual administrative expenses incurred and may not use fees as a general revenue source.Amend Bill, page 2, line 2, by striking out "(c)" and inserting (b)Amend Bill, page 2, line 3, by inserting after "charging" or require a person to chargeAmend Bill, page 2, line 4, by inserting after "commercial", residential2026/90MAB/HB0558A02832 - 1 -1234567891011121314 See A02832 in the context of HB558

@@ -1,0 +1,10 @@
+Title: Amendment 856 to Senate Bill 333 P.N. 0302, Regular Session 2025-2026 
+Official Title: 
+Source: versions - Senate Amendment A00856
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 856 to Senate Bill 333 P.N. 0302, Regular Session 2025-2026 S0333B0302A00856 PWK:JSL 06/03/25 #90 A00856AMENDMENTS TO SENATE BILL NO. 333Sponsor: SENATOR KEEFERPrinter's No. 302Amend Bill, page 1, line 17, by striking out "definitions" and inserting a definitionAmend Bill, page 2, lines 6 through 8, by striking out all of said linesAmend Bill, page 3, line 20, by inserting after "a"proposed Amend Bill, page 3, lines 24 through 26, by striking out all of said lines2025/90PWK/SB0333A00856 - 1 -123456789 See A00856 in the context of SB333

@@ -1,0 +1,10 @@
+Title: Amendment 3875 to House Bill 2652 P.N. 3661, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A03875
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+Amendment 3875 to House Bill 2652 P.N. 3661, Regular Session 2025-2026 H2652B3661A03875 LKK:JSL 06/23/26 #90 A03875AMENDMENTS TO HOUSE BILL NO. 2652Sponsor: REPRESENTATIVE WARRENPrinter's No. 3661Amend Bill, page 8, by inserting between lines 2 and 3(b) Loss of exemption.--A prescription drug coverage administrator that no longer qualifies for the exemption under this section shall comply with all applicable requirements of this chapter within 60 days after the date on which the prescription drug coverage administrator fails to meet the requirements for the exemption, which may be extended at the discretion of the commissioner.Amend Bill, page 8, line 3, by striking out "(b)" and inserting (c)2026/90LKK/HB2652A03875 - 1 -1234567891011 See A03875 in the context of HB2652
