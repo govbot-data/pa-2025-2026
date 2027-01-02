@@ -519,9 +519,9 @@
   },
   "_processing": {
     "logs_latest_update": "2026-10-24T09:47:47Z",
-    "text_extraction_latest_update": "2026-12-12T14:50:52.332075Z",
+    "text_extraction_latest_update": "2027-01-02T17:47:06.363476Z",
     "text_extraction_from_logs_update": "2026-10-24T09:47:47Z",
-    "text_extraction_from_content_update": "versions-not-held",
-    "substance_rebuild": "pa/2025-2026:2027-01-02-builder-catch-up"
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "pa/2025-2026:2027-01-02-pa-pdf-link-html"
   }
 }

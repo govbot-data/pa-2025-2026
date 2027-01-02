@@ -255,6 +255,6 @@
     "logs_latest_update": "2026-11-28T13:51:45Z",
     "text_extraction_latest_update": "2026-12-12T15:38:31.584249Z",
     "text_extraction_from_logs_update": "2026-11-28T13:51:45Z",
-    "substance_rebuild": "pa/2025-2026:2027-01-02-builder-catch-up"
+    "substance_rebuild": "pa/2025-2026:2027-01-02-pa-pdf-link-html"
   }
 }
